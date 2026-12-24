@@ -1,7 +1,6 @@
-// Åtte spørsmål per nivå fra 100 til 500. Første alternativ er fasiten før stokking.
-const bank = {
-"Jul i Norge": [
-// 100 poeng
+// Åtte spørsmål per nivå. Fasiten står først før stokking.
+const bank={
+"Jul i Norge":[
 ["Hva gjemmer mange i julegrøten?", "En mandel", "Et kirsebær", "En hasselnøtt", "En rosin"],
 ["Hva kalles dagen før julaften?", "Lille julaften", "Første juledag", "Trettendedagen", "Nyttårsaften"],
 ["Hvilken dato er julaften i Norge?", "24. desember", "25. desember", "23. desember", "31. desember"],
@@ -10,16 +9,6 @@ const bank = {
 ["Hva kalles perioden som starter fire søndager før første juledag?", "Advent", "Fasten", "Pinsen", "Romjulen"],
 ["Hva slags grøt er det vanlig å sette ut til fjøsnissen i julen?", "Risgrøt", "Maisgrøt", "Chiapudding", "Byggrynssuppe"],
 ["Hvilket av disse trærne har barnåler og brukes som juletre?", "Gran", "Bjørk", "Eik", "Lønn"],
-// 200 poeng
-["Hvilken dato går barn i Norge vanligvis i luciatog?", "13. desember", "1. desember", "6. desember", "21. desember"],
-["Hvor mange søndager er det i advent?", "Fire", "Tre", "Fem", "Seks"],
-["Hva kalles dagene mellom julehelgen og nyttår?", "Romjulen", "Påskeuken", "Fellesferien", "Førjulstiden"],
-["Hvilket dyr kommer vanlig norsk juleribbe fra?", "Gris", "Ku", "Hjort", "Geit"],
-["Hva slags figur er Tøfflus i «Jul i Skomakergata»?", "En tøffel", "En katt", "En nisse", "En støvel"],
-["Hva er en vanlig premie for mandelen i grøten?", "En marsipangris", "Et påskeegg", "En fastelavnsbolle", "En kransekakering"],
-["Hvor mange slag julekaker skal man bake ifølge det gamle uttrykket?", "Sju", "Fire", "Ni", "Tolv"],
-["Hva kalles det når barn kler seg ut og besøker naboer i romjulen?", "Å gå julebukk", "Å gå i tog", "Å gå påskekrim", "Å gå knask eller knep"],
-// 300 poeng
 ["Hvilken norsk by sender hvert år et juletre til Trafalgar Square i London?", "Oslo", "Bergen", "Trondheim", "Stavanger"],
 ["Hvilket dyr kommer tradisjonelt pinnekjøtt fra?", "Sau", "Gris", "Rein", "Storfe"],
 ["Hvilket råstoff bruker man tradisjonelt til lutefisk?", "Tørrfisk", "Røkelaks", "Spekesild", "Fersk makrell"],
@@ -28,7 +17,6 @@ const bank = {
 ["Hva slags frukt stikker man nellikspiker i til en klassisk adventskalender?", "Appelsin", "Plomme", "Pære", "Banan"],
 ["Hvilken dag holder den norske kongen tradisjonelt sin nyttårstale?", "Nyttårsaften", "Første nyttårsdag", "Julaften", "Andre juledag"],
 ["Hvilken farge har adventstiden i Den norske kirkes liturgi?", "Fiolett", "Grønn", "Rød", "Hvit"],
-// 400 poeng
 ["På hvilken dato faller trettende dag jul?", "6. januar", "5. januar", "7. januar", "13. januar"],
 ["Hva består et tradisjonelt norsk julenek av?", "Kornaks", "Grankvister", "Einebær", "Tørkede epler"],
 ["Hvilken by er kjent for Pepperkakebyen som åpner før jul på Vestlandet?", "Bergen", "Kristiansand", "Tønsberg", "Hamar"],
@@ -37,7 +25,6 @@ const bank = {
 ["Hvilken norsk julekake lages i et flatt, rektangulært jern med mønster?", "Goro", "Smultring", "Serinakake", "Peppernøtt"],
 ["Hvilken helligdag er 26. desember i Norge?", "Andre juledag", "Første juledag", "Nyttårsdag", "Trettendedag jul"],
 ["Hva er det tradisjonelle underlaget i gryta som har gitt pinnekjøttet navnet sitt ifølge én forklaring?", "Bjørkepinner", "Eikeblader", "Furunåler", "Spon av gran"],
-// 500 poeng
 ["Hvilket år startet den årlige tradisjonen med norsk julegran på Trafalgar Square?", "1947", "1905", "1939", "1964"],
 ["Hvilken dato er tjuendedag jul, også kalt «tjuendedag Knut»?", "13. januar", "10. januar", "14. januar", "20. januar"],
 ["I hvilket år ble «Jul i Blåfjell» først sendt på NRK?", "1999", "1994", "2002", "2006"],
@@ -45,10 +32,17 @@ const bank = {
 ["Hvem skrev fortellingen «Snekker Andersen og julenissen»?", "Alf Prøysen", "Kjell Aukrust", "Anne-Cath. Vestly", "Tor Åge Bringsværd"],
 ["Hva heter helgenen som har gitt navn til den kirkelige merkedagen andre juledag?", "Stefanus", "Nikolaus", "Olav", "Johannes døperen"],
 ["Hvilket år ble «Jul på Månetoppen» sendt første gang?", "2002", "1997", "2005", "2009"],
-["Hvilket år ble «Jul i Skomakergata» sendt første gang?", "1979", "1969", "1984", "1989"]
+["Hvilket år ble «Jul i Skomakergata» sendt første gang?", "1979", "1969", "1984", "1989"],
+["Hvilket år hadde NRK premiere på «Jul i Svingen»?", "2006", "2005", "2003", "2008"],
+["Hvilket år hadde NRK premiere på «Amalies jul»?", "1995", "1994", "1992", "1997"],
+["Hvilket år hadde NRK premiere på «Snøfall 2»?", "2023", "2022", "2020", "2025"],
+["Hvilket år hadde NRK premiere på «Julekongen»?", "2012", "2014", "2011", "2009"],
+["Hvilket år hadde NRK premiere på «Snøfall»?", "2016", "2018", "2013", "2015"],
+["Hvilket år hadde NRK premiere på «Stjernestøv»?", "2020", "2017", "2019", "2022"],
+["Hvilket år hadde NRK premiere på «Kristiania magiske tivolitheater»?", "2021", "2018", "2020", "2023"],
+["Hvilket år hadde NRK premiere på «24-stjerners julekalender»?", "2022", "2021", "2024", "2019"]
 ],
-"Julefilmer": [
-// 100 poeng
+"Julefilmer":[
 ["Hva heter gutten som blir glemt hjemme i «Alene hjemme»?", "Kevin", "Harry", "Charlie", "Ben"],
 ["Hvor mange nøtter får Askepott i tittelen på den kjente julefilmen?", "Tre", "To", "Fire", "Sju"],
 ["Hvilken høytid prøver Grinchen å stjele?", "Julen", "Påsken", "Halloween", "Nyttår"],
@@ -57,16 +51,6 @@ const bank = {
 ["Hvor er Kevin når han våkner alene i den første «Alene hjemme»?", "I familiens hus", "På et hotell", "På et fly", "I en togkupé"],
 ["Hvor er toget i «Polarekspressen» på vei?", "Nordpolen", "Sørpolen", "London", "Månen"],
 ["Hvilket værfenomen ønsker bygda seg i «Solan og Ludvig – Jul i Flåklypa»?", "Snø", "Torden", "Tåke", "Regn"],
-// 200 poeng
-["Hvilken farge har Grinchen i filmen med Jim Carrey?", "Grønn", "Blå", "Rød", "Lilla"],
-["Hvilket transportmiddel tar barna i «Polarekspressen»?", "Tog", "Fly", "Båt", "Luftballong"],
-["Hvem prøver å bryte seg inn hos Kevin i «Alene hjemme»?", "Harry og Marv", "Tom og Jerry", "Ole og Dole", "Chip og Dale"],
-["Hva heter den snakkende snømannen i «Frost»?", "Olaf", "Sven", "Hans", "Kristoffer"],
-["Hvilken type skapning vokser mennesket Buddy opp blant i «Elf»?", "Alver", "Troll", "Vampyrer", "Havfruer"],
-["Hva slags dyr er Sven i «Frost»?", "Reinsdyr", "Hest", "Elg", "Hjort"],
-["Hvilket dyr er Ludvig i Flåklypa-filmene?", "Pinnsvin", "Grevling", "Mus", "Ekorn"],
-["Hva slags dyr trekker sleden i den første flyturen i «Julenissen» med Tim Allen?", "Reinsdyr", "Hester", "Hunder", "Elger"],
-// 300 poeng
 ["Hvilken by flyr familien til i den første «Alene hjemme»-filmen?", "Paris", "Roma", "Miami", "London"],
 ["Hvor havner Kevin i «Alene hjemme 2»?", "New York", "Boston", "Los Angeles", "Chicago"],
 ["Hvem spilte Kevin i de to første «Alene hjemme»-filmene?", "Macaulay Culkin", "Elijah Wood", "Daniel Radcliffe", "Ryan Gosling"],
@@ -75,7 +59,6 @@ const bank = {
 ["Hvilken farge har den magiske billetten i «Polarekspressen»?", "Gull", "Blå", "Sølv", "Grønn"],
 ["Hva heter den gjerrige hovedpersonen i «En julefortelling» til etternavn?", "Scrooge", "Cratchit", "Marley", "Twist"],
 ["Hvem finner opp snømaskinen i «Jul i Flåklypa»?", "Reodor Felgen", "Solan Gundersen", "Ludvig", "Rudolf Blodstrupmoen"],
-// 400 poeng
 ["Hvem spiller Sonja i «Reisen til julestjernen» fra 1976?", "Hanne Krogh", "Wenche Myhre", "Elisabeth Andreassen", "Anita Skorgan"],
 ["Hva heter hovedpersonen som Will Ferrell spiller i julefilmen «Elf»?", "Buddy", "Billy", "Bobby", "Benny"],
 ["Hvilken by ligger Nakatomi Plaza i i «Die Hard»?", "Los Angeles", "New York", "Seattle", "Las Vegas"],
@@ -84,7 +67,6 @@ const bank = {
 ["Hva bytter Iris og Amanda i «The Holiday» i juleferien?", "Bolig", "Bil", "Jobb", "Koffert"],
 ["Hvem har originalstemmen til konduktøren i «Polarekspressen»?", "Tom Hanks", "Robin Williams", "Jim Carrey", "Eddie Murphy"],
 ["Hvilken by er Jack Skellington konge av i «Et førjulsmareritt»?", "Halloween Town", "Christmas Town", "Gotham City", "Emerald City"],
-// 500 poeng
 ["Hvilket år kom den tsjekkoslovakisk-østtyske filmen «Tre nøtter til Askepott»?", "1973", "1963", "1978", "1983"],
 ["Hvem skrev skuespillet som filmen «Reisen til julestjernen» bygger på?", "Sverre Brandt", "Thorbjørn Egner", "Kjell Aukrust", "Alf Prøysen"],
 ["Hvem regisserte den første «Alene hjemme»?", "Chris Columbus", "John Hughes", "Steven Spielberg", "Robert Zemeckis"],
@@ -92,10 +74,17 @@ const bank = {
 ["Hvilket år kom den første «Die Hard» på kino?", "1988", "1982", "1991", "1995"],
 ["Hvilken skuespiller spiller George Bailey i «Livet er vidunderlig» fra 1946?", "James Stewart", "Cary Grant", "Gregory Peck", "Humphrey Bogart"],
 ["Hva heter byen der Jesper får jobb i «Klaus» i originalversjonen?", "Smeerensburg", "Arendelle", "Whoville", "Bergen"],
-["Hvem regisserte «Love Actually» fra 2003?", "Richard Curtis", "Nancy Meyers", "Chris Columbus", "Garry Marshall"]
+["Hvem regisserte «Love Actually» fra 2003?", "Richard Curtis", "Nancy Meyers", "Chris Columbus", "Garry Marshall"],
+["Hvem regisserte «Tre nøtter til Askepott» fra 1973?", "Václav Vorlíček", "Nancy Meyers", "John McTiernan", "Jon Favreau"],
+["Hvem regisserte «Reisen til julestjernen» fra 1976?", "Ola Solum", "Nancy Meyers", "Robert Zemeckis", "Václav Vorlíček"],
+["Hvem regisserte «Polarekspressen»?", "Robert Zemeckis", "Václav Vorlíček", "John McTiernan", "Ola Solum"],
+["Hvem regisserte «Grinchen» med Jim Carrey?", "Ron Howard", "Jon Favreau", "Robert Zemeckis", "Václav Vorlíček"],
+["Hvem regisserte «Elf» fra 2003?", "Jon Favreau", "Ola Solum", "Robert Zemeckis", "Henry Selick"],
+["Hvem regisserte «Die Hard» fra 1988?", "John McTiernan", "Ron Howard", "Ola Solum", "Henry Selick"],
+["Hvem regisserte «The Holiday»?", "Nancy Meyers", "Václav Vorlíček", "Jon Favreau", "Ola Solum"],
+["Hvem regisserte «Et førjulsmareritt»?", "Henry Selick", "Jon Favreau", "Ron Howard", "John McTiernan"]
 ],
-"Julemusikk": [
-// 100 poeng
+"Julemusikk":[
 ["Hvilket dyr er Rudolf i den kjente julesangen om den røde nesen?", "Et reinsdyr", "En elg", "En hest", "En rev"],
 ["Hvilket instrument nevnes i tittelen «Jingle Bells»?", "Bjeller", "Trommer", "Fløyter", "Trompeter"],
 ["Hvilken farge har nesen til Rudolf i julesangen?", "Rød", "Grønn", "Blå", "Hvit"],
@@ -104,16 +93,6 @@ const bank = {
 ["Hvilket instrument spiller gutten i «The Little Drummer Boy»?", "Tromme", "Fiolin", "Piano", "Fløyte"],
 ["Hvilket tall står i tittelen «The Twelve Days of Christmas»?", "12", "7", "24", "10"],
 ["Hvem er det som sitter på låven i tittelen på den kjente norske julesangen?", "Nissen", "Smeden", "Reven", "Bonden"],
-// 200 poeng
-["Hvem synger originalinnspillingen av «All I Want for Christmas Is You» fra 1994?", "Mariah Carey", "Adele", "Britney Spears", "Rihanna"],
-["Hvilket språk er tittelen «Feliz Navidad» skrevet på?", "Spansk", "Fransk", "Portugisisk", "Italiensk"],
-["Hvilken artist ga ut julealbumet «Christmas» i 2011 og er kjent for «Haven’t Met You Yet»?", "Michael Bublé", "Ed Sheeran", "Bruno Mars", "Justin Timberlake"],
-["Hvilket land kommer artisten Sissel Kyrkjebø fra?", "Norge", "Sverige", "Island", "Finland"],
-["Hvilket språk er tittelen «O Tannenbaum» skrevet på?", "Tysk", "Spansk", "Italiensk", "Nederlandsk"],
-["Hvilken by nevnes i tittelen på The Pogues’ kjente julelåt?", "New York", "Paris", "London", "Dublin"],
-["Hva er «Silent Night» kjent som på norsk i den vanlige salmeversjonen?", "Glade jul", "Deilig er jorden", "Et barn er født i Betlehem", "Mitt hjerte alltid vanker"],
-["Hvilket språk er tittelen «Petit Papa Noël» skrevet på?", "Fransk", "Italiensk", "Tysk", "Dansk"],
-// 300 poeng
 ["Hvilken duo ga ut «Last Christmas» i 1984?", "Wham!", "Roxette", "Pet Shop Boys", "Eurythmics"],
 ["Hvem skrev teksten til «Musevisa»?", "Alf Prøysen", "Thorbjørn Egner", "Knut Hamsun", "Inger Hagerup"],
 ["Hvem skrev og sang «Feliz Navidad» i originalversjonen?", "José Feliciano", "Julio Iglesias", "Ricky Martin", "Enrique Iglesias"],
@@ -122,7 +101,6 @@ const bank = {
 ["Hvilken gruppe spilte inn «Thank God It’s Christmas» i 1984?", "Queen", "ABBA", "The Beatles", "U2"],
 ["Hvem ga ut «Mistletoe» i 2011?", "Justin Bieber", "Shawn Mendes", "Harry Styles", "Justin Timberlake"],
 ["Hvilken artist ga ut «Snowman» på albumet «Everyday Is Christmas»?", "Sia", "Adele", "Beyoncé", "Lorde"],
-// 400 poeng
 ["Hvilket land ble «Stille Nacht», melodien til «Glade jul», først fremført i?", "Østerrike", "Tyskland", "Sveits", "Danmark"],
 ["Hvem synger duett med Shane MacGowan på The Pogues’ «Fairytale of New York» fra 1987?", "Kirsty MacColl", "Sinéad O’Connor", "Kate Bush", "Annie Lennox"],
 ["Hvilken artist ga ut «Underneath the Tree» i 2013?", "Kelly Clarkson", "Miley Cyrus", "Kesha", "Pink"],
@@ -131,7 +109,6 @@ const bank = {
 ["Hvem skrev «Last Christmas»?", "George Michael", "Andrew Ridgeley", "Paul McCartney", "Freddie Mercury"],
 ["Hvem spilte inn «Wonderful Christmastime» i 1979?", "Paul McCartney", "John Lennon", "George Harrison", "Ringo Starr"],
 ["Hvilken veldedighetsgruppe sto bak «Do They Know It’s Christmas?» i 1984?", "Band Aid", "USA for Africa", "Live Nation", "The Traveling Wilburys"],
-// 500 poeng
 ["Hvem komponerte «Juleoratoriet» som ble fremført i Leipzig i 1734 og 1735?", "Johann Sebastian Bach", "Wolfgang Amadeus Mozart", "Georg Friedrich Händel", "Antonio Vivaldi"],
 ["Hvem skrev melodien til «Stille Nacht» i 1818?", "Franz Xaver Gruber", "Joseph Mohr", "Franz Schubert", "Ludwig van Beethoven"],
 ["Hvem skrev sangen «White Christmas»?", "Irving Berlin", "George Gershwin", "Cole Porter", "Richard Rodgers"],
@@ -139,10 +116,17 @@ const bank = {
 ["Hvilken sanger gjorde «White Christmas» kjent i filmen «Holiday Inn» fra 1942?", "Bing Crosby", "Frank Sinatra", "Elvis Presley", "Dean Martin"],
 ["Hvilket land kommer den opprinnelige melodien til «Carol of the Bells», «Sjtsjedryk», fra?", "Ukraina", "Polen", "Estland", "Tyskland"],
 ["Hvem sang inn originalversjonen av «Jingle Bell Rock» i 1957?", "Bobby Helms", "Chuck Berry", "Jerry Lee Lewis", "Buddy Holly"],
-["Hvor mange kantater består Bachs «Juleoratoriet» av?", "Seks", "Fire", "Åtte", "Tolv"]
+["Hvor mange kantater består Bachs «Juleoratoriet» av?", "Seks", "Fire", "Åtte", "Tolv"],
+["Hvem skrev originalteksten til «Mitt hjerte alltid vanker»?", "Hans Adolph Brorson", "Marie Wexelsen", "Jakob Sande", "Johan Krohn"],
+["Hvem skrev originalteksten til «Deilig er jorden»?", "Bernhard Severin Ingemann", "Johan Krohn", "Jakob Sande", "N.F.S. Grundtvig"],
+["Hvem skrev originalteksten til «Jeg er så glad hver julekveld»?", "Marie Wexelsen", "N.F.S. Grundtvig", "Jakob Sande", "Hans Adolph Brorson"],
+["Hvem skrev originalteksten til «Du grønne, glitrende tre god dag»?", "Johan Krohn", "Alf Prøysen", "Bernhard Severin Ingemann", "Hans Adolph Brorson"],
+["Hvem skrev originalteksten til «Det lyser i stille grender»?", "Jakob Sande", "Marie Wexelsen", "Hans Adolph Brorson", "Bernhard Severin Ingemann"],
+["Hvem skrev originalteksten til «Romjulsdrøm»?", "Alf Prøysen", "Bernhard Severin Ingemann", "Jakob Sande", "Johan Krohn"],
+["Hvem skrev originalteksten til «Det kimer nå til julefest»?", "N.F.S. Grundtvig", "Jakob Sande", "Marie Wexelsen", "Bernhard Severin Ingemann"],
+["Hvem skrev originalteksten til «Julekveldsvisa»?", "Alf Prøysen", "Johan Krohn", "Hans Adolph Brorson", "Jakob Sande"]
 ],
-"Jul i verden": [
-// 100 poeng
+"Jul i verden":[
 ["Hvilken årstid er det i Sydney i Australia på julaften?", "Sommer", "Vinter", "Vår", "Høst"],
 ["Hva kalles julenissen på amerikansk engelsk?", "Santa Claus", "Easter Bunny", "Tooth Fairy", "Jack Frost"],
 ["Hva betyr «Merry Christmas»?", "God jul", "God påske", "God natt", "God sommer"],
@@ -151,16 +135,6 @@ const bank = {
 ["Hvilken måned er det når britene feirer «Christmas Eve»?", "Desember", "Januar", "November", "Oktober"],
 ["Hva trekker tradisjonelt sleden til Santa Claus i amerikanske julefortellinger?", "Reinsdyr", "Kameler", "Alpakkaer", "Sebrahester"],
 ["Hvilken pol bor Santa Claus på i mange amerikanske julefortellinger?", "Nordpolen", "Sørpolen", "Den sørlige magnetpolen", "Ingen av polene"],
-// 200 poeng
-["I hvilket land heter julen «Weihnachten» på landets hovedspråk?", "Tyskland", "Frankrike", "Hellas", "Italia"],
-["Hvilken dato er «Christmas Day» i Storbritannia?", "25. desember", "23. desember", "24. desember", "26. desember"],
-["I hvilket land passer julehilsenen «Joyeux Noël» til landets hovedspråk?", "Frankrike", "Spania", "Polen", "Italia"],
-["I hvilket land passer julehilsenen «Buon Natale» til landets hovedspråk?", "Italia", "Spania", "Sverige", "Frankrike"],
-["I hvilket land er «God jul och gott nytt år» en hilsen på landets hovedspråk?", "Sverige", "Norge", "Island", "Tyskland"],
-["Hvilken norsk hilsen tilsvarer «Feliz Año Nuevo»?", "Godt nytt år", "God jul", "God helg", "God påske"],
-["I hvilket land passer julehilsenen «Hyvää joulua» til landets hovedspråk?", "Finland", "Polen", "Sverige", "Frankrike"],
-["I hvilket land passer julehilsenen «Wesołych Świąt» til landets hovedspråk?", "Polen", "Finland", "Italia", "Frankrike"],
-// 300 poeng
 ["I hvilket land ligger julenisselandsbyen i Rovaniemi?", "Finland", "Sverige", "Canada", "Island"],
 ["Hva heter 26. desember i Storbritannia?", "Boxing Day", "Pancake Day", "Banking Day", "Giving Day"],
 ["I hvilket land er julebukken i Gävle en kjent figur av halm?", "Sverige", "Island", "Finland", "Danmark"],
@@ -169,7 +143,6 @@ const bank = {
 ["Hvilket land forbindes med julekaken stollen fra Dresden?", "Tyskland", "Sverige", "Frankrike", "Danmark"],
 ["Hvilket land forbindes med julebord med risalamande og kirsebærsaus?", "Danmark", "Frankrike", "Sverige", "Tyskland"],
 ["Hvilket land forbindes med tradisjonen med en julebadstue kalt «joulusauna»?", "Finland", "Danmark", "Sverige", "Tyskland"],
-// 400 poeng
 ["Hvor mange julesveiner har Island i dagens juletradisjon?", "13", "7", "12", "24"],
 ["Hvilket land kommer det tradisjonelle julebrødet panettone fra?", "Italia", "Portugal", "Mexico", "Belgia"],
 ["Hvilken frukt spiser mange i Spania ved de tolv klokkeslagene på nyttårsaften?", "Druer", "Fiken", "Epler", "Kirsebær"],
@@ -178,7 +151,6 @@ const bank = {
 ["Hvilken dato er den tradisjonelle nikolausdagen i Vest-Europa?", "6. desember", "1. desember", "13. desember", "21. desember"],
 ["Hvilken italiensk øy kom helgenen Lucia fra?", "Sicilia", "Sardinia", "Elba", "Capri"],
 ["Hvilken by har julemarkedet Christkindlesmarkt på Hauptmarkt i Bayern?", "Nürnberg", "Berlin", "Hamburg", "Köln"],
-// 500 poeng
 ["I hvilken finsk by leses den tradisjonelle erklæringen om julefred fra Brinkkalahuset?", "Åbo (Turku)", "Helsingfors", "Rovaniemi", "Tammerfors"],
 ["Hva heter den italienske skikkelsen som ifølge tradisjonen flyr på en kost og gir barn gaver natt til 6. januar?", "La Befana", "La Scala", "La Dolce Vita", "La Gioconda"],
 ["I hvilket nåværende land ligger Myra der den hellige Nikolaus var biskop?", "Tyrkia", "Italia", "Spania", "Israel"],
@@ -186,10 +158,17 @@ const bank = {
 ["Hvilken italiensk by forbindes med opprinnelsen til julekaken pandoro?", "Verona", "Roma", "Napoli", "Genova"],
 ["Hvilket land kommer den kommersielt trykte adventskalenderen fra?", "Tyskland", "Canada", "Portugal", "Sverige"],
 ["Hvilken fransk region ligger julemarkedsbyen Strasbourg i historisk sett?", "Alsace", "Bretagne", "Normandie", "Provence"],
-["Hva heter den islandske julekatten på islandsk?", "Jólakötturinn", "Jólasveinn", "Grýla", "Laufabrauð"]
+["Hva heter den islandske julekatten på islandsk?", "Jólakötturinn", "Jólasveinn", "Grýla", "Laufabrauð"],
+["Hvilket land forbindes med juletradisjonen Las Posadas, der man gjenskaper letingen etter husly?", "Mexico", "Wales", "Polen", "Filippinene"],
+["Hvilket land forbindes med juletradisjonen Jólabókaflóð, et rush av bokutgivelser før jul?", "Island", "Filippinene", "Wales", "Etiopia"],
+["Hvilket land forbindes med juletradisjonen Tió de Nadal, en vedkubbe som gir barn gaver i Catalonia?", "Spania", "Island", "Filippinene", "Mexico"],
+["Hvilket land forbindes med juletradisjonen Wigilia, julemåltidet med tynne oblater kalt opłatek?", "Polen", "Etiopia", "Spania", "Wales"],
+["Hvilket land forbindes med juletradisjonen Simbang Gabi, ni messer i dagene før jul?", "Filippinene", "Spania", "Polen", "Island"],
+["Hvilket land forbindes med juletradisjonen Mari Lwyd, der en hesteskalle bæres fra dør til dør?", "Wales", "Polen", "Mexico", "Filippinene"],
+["Hvilket land forbindes med juletradisjonen parol, stjerneformede lykter av blant annet bambus?", "Filippinene", "Spania", "Wales", "Polen"],
+["Hvilket land forbindes med juletradisjonen Ganna, julefeiringen som blant annet markeres i Lalibela?", "Etiopia", "Filippinene", "Polen", "Mexico"]
 ],
-"Geografi": [
-// 100 poeng
+"Geografi":[
 ["Hva er hovedstaden i Sverige?", "Stockholm", "Göteborg", "Malmö", "Uppsala"],
 ["I hvilket land ligger Eiffeltårnet?", "Frankrike", "Tyskland", "Belgia", "Italia"],
 ["I hvilket land finner du Roma?", "Italia", "Danmark", "Tyskland", "Japan"],
@@ -198,16 +177,6 @@ const bank = {
 ["I hvilket land finner du Madrid?", "Spania", "Italia", "Storbritannia", "Japan"],
 ["I hvilket land finner du Tokyo?", "Japan", "Danmark", "Tyskland", "Storbritannia"],
 ["I hvilket land finner du København?", "Danmark", "Storbritannia", "Japan", "Spania"],
-// 200 poeng
-["Hvilket hav ligger mellom Europa og Nord-Amerika?", "Atlanterhavet", "Stillehavet", "Indiahavet", "Sørishavet"],
-["Hvilket land har et rødt lønneblad på flagget?", "Canada", "Japan", "Danmark", "Sveits"],
-["Hvilken verdensdel ligger Thailand i?", "Asia", "Nord-Amerika", "Sør-Amerika", "Oseania"],
-["Hvilken verdensdel ligger Kenya i?", "Afrika", "Nord-Amerika", "Asia", "Europa"],
-["Hvilken verdensdel ligger Argentina i?", "Sør-Amerika", "Europa", "Asia", "Nord-Amerika"],
-["Hvilken verdensdel ligger Canada i?", "Nord-Amerika", "Europa", "Sør-Amerika", "Asia"],
-["Hvilken verdensdel ligger Portugal i?", "Europa", "Afrika", "Nord-Amerika", "Sør-Amerika"],
-["Hvilken verdensdel ligger Fiji i?", "Oseania", "Afrika", "Asia", "Nord-Amerika"],
-// 300 poeng
 ["Hva er hovedstaden i Australia?", "Canberra", "Sydney", "Melbourne", "Perth"],
 ["Hvilken elv renner gjennom London?", "Themsen", "Seinen", "Rhinen", "Donau"],
 ["Hva er hovedstaden i Canada?", "Ottawa", "Wien", "Kairo", "Ankara"],
@@ -216,7 +185,6 @@ const bank = {
 ["Hva er hovedstaden i Egypt?", "Kairo", "Brasília", "Wien", "Ankara"],
 ["Hva er hovedstaden i Hellas?", "Aten", "Wien", "Brasília", "Ankara"],
 ["Hva er hovedstaden i Østerrike?", "Wien", "Ottawa", "Brasília", "Ankara"],
-// 400 poeng
 ["Hvilket land ligger Machu Picchu i?", "Peru", "Chile", "Brasil", "Bolivia"],
 ["Hvilken norsk innsjø er størst i areal?", "Mjøsa", "Femunden", "Tyrifjorden", "Røssvatnet"],
 ["Hvilken elv renner gjennom Paris?", "Seinen", "Elben", "Vltava", "Donau"],
@@ -225,18 +193,24 @@ const bank = {
 ["Hvilken elv renner gjennom Kairo?", "Nilen", "Seinen", "Elben", "Donau"],
 ["Hvilken elv renner gjennom Hamburg?", "Elben", "Nilen", "Tiberen", "Seinen"],
 ["Hvilken elv renner gjennom Praha?", "Vltava", "Tiberen", "Elben", "Donau"],
-// 500 poeng
-["Hva heter hovedstaden på New Zealand?", "Wellington", "Auckland", "Christchurch", "Queenstown"],
-["Hvilket av disse landene ligger på ekvator?", "Uganda", "Egypt", "India", "Thailand"],
-["Hvilket land grenser til både Vietnam og India?", "Kina", "Nepal", "Pakistan", "Kambodsja"],
-["Hvilket land grenser til både Latvia og Polen?", "Litauen", "Malaysia", "Tunisia", "Østerrike"],
-["Hvilket land grenser til både Frankrike og Portugal?", "Spania", "Kina", "Litauen", "Malaysia"],
-["Hvilket land består av en del sør for Thailand og en del på øya Borneo?", "Malaysia", "Litauen", "Kina", "Spania"],
-["Hvilket land grenser til både Slovenia og Liechtenstein?", "Østerrike", "Sveits", "Ungarn", "Italia"],
-["Hvilket land grenser til Algerie i vest og Libya i sørøst?", "Tunisia", "Spania", "Kina", "Østerrike"]
+["Hva heter hovedstaden på New Zealand?", "Wellington", "Auckland", "Christchurch", "Dunedin"],
+["Hvilket av disse landene ligger på ekvator?", "Uganda", "Rwanda", "Etiopia", "Zambia"],
+["Hvilket land grenser til både Vietnam og India?", "Kina", "Mongolia", "Myanmar", "Nepal"],
+["Hvilket land grenser til både Latvia og Polen?", "Litauen", "Estland", "Slovakia", "Ungarn"],
+["Hvilket land grenser til både Frankrike og Portugal?", "Spania", "Andorra", "Italia", "Belgia"],
+["Hvilket land består av en del sør for Thailand og en del på øya Borneo?", "Malaysia", "Indonesia", "Brunei", "Filippinene"],
+["Hvilket land grenser til både Slovenia og Liechtenstein?", "Østerrike", "Ungarn", "Slovakia", "Tsjekkia"],
+["Hvilket land grenser til Algerie i vest og Libya i sørøst?", "Tunisia", "Marokko", "Egypt", "Mauritania"],
+["Hva er hovedstaden i Kirgisistan?", "Bisjkek", "Tbilisi", "Ulan Bator", "Dusjanbe"],
+["Hva er hovedstaden i Usbekistan?", "Tasjkent", "Jerevan", "Dusjanbe", "Tbilisi"],
+["Hva er hovedstaden i Tadsjikistan?", "Dusjanbe", "Jerevan", "Ulan Bator", "Tasjkent"],
+["Hva er hovedstaden i Turkmenistan?", "Asjkhabad", "Jerevan", "Ulan Bator", "Bisjkek"],
+["Hva er hovedstaden i Mongolia?", "Ulan Bator", "Tasjkent", "Bisjkek", "Jerevan"],
+["Hva er hovedstaden i Kasakhstan?", "Astana", "Dusjanbe", "Tbilisi", "Asjkhabad"],
+["Hva er hovedstaden i Georgia?", "Tbilisi", "Bisjkek", "Jerevan", "Tasjkent"],
+["Hva er hovedstaden i Armenia?", "Jerevan", "Tbilisi", "Dusjanbe", "Ulan Bator"]
 ],
-"Historie": [
-// 100 poeng
+"Historie":[
 ["Hvilken dato feirer Norge grunnlovsdagen?", "17. mai", "8. mai", "7. juni", "1. mai"],
 ["Hvilket folk bygde pyramidene på Giza-platået?", "Egypterne", "Romerne", "Vikingene", "Mayaene"],
 ["Hvilken sivilisasjon hadde gladiatorkamper i Colosseum?", "Romerne", "Aztekerne", "Vikingene", "Inkaene"],
@@ -245,25 +219,14 @@ const bank = {
 ["Hva ble herskerne i oldtidens Egypt kalt?", "Faraoer", "Jarler", "Sultaner", "Tsarer"],
 ["Hvilket av disse dyrene er utdødd?", "Mammut", "Elg", "Moskus", "Neshorn"],
 ["Hvilken tysk by ble delt av en mur fra 1961 til 1989?", "Berlin", "Moskva", "Paris", "Praha"],
-// 200 poeng
-["I hvilket år fikk Norge Grunnloven på Eidsvoll?", "1814", "1800", "1905", "1945"],
-["Hvem var det første mennesket som gikk på månen?", "Neil Armstrong", "Buzz Aldrin", "Jurij Gagarin", "John Glenn"],
-["I hvilket land ble Bastillen stormet i 1789?", "Frankrike", "Italia", "USA", "Storbritannia"],
-["Hvilket land ble angrepet ved Pearl Harbor i 1941?", "USA", "Norge", "Hellas", "Storbritannia"],
-["I hvilket land ble de første moderne olympiske lekene arrangert i 1896?", "Hellas", "Storbritannia", "Frankrike", "Italia"],
-["I hvilket land ble Elizabeth II kronet i 1953?", "Storbritannia", "Hellas", "Norge", "USA"],
-["I hvilket nåværende land ligger ruinene etter byen Pompeii?", "Italia", "USA", "Frankrike", "Hellas"],
-["I hvilket land ligger Eidsvoll, der grunnloven ble vedtatt i 1814?", "Norge", "USA", "Hellas", "Italia"],
-// 300 poeng
-["Hvilket år ble unionen mellom Norge og Sverige oppløst?", "1905", "1814", "1914", "1940"],
-["Hva het skipet som sank på sin jomfrutur i april 1912 etter å ha truffet et isfjell?", "Titanic", "Fram", "Vasa", "Kon-Tiki"],
-["Hvilket år sluttet andre verdenskrig i Europa?", "1945", "1914", "1969", "1789"],
-["Hvilket år startet første verdenskrig?", "1914", "1969", "1789", "1945"],
-["Hvilket år landet mennesker på månen for første gang?", "1969", "1945", "1914", "1789"],
-["Hvilket år startet den franske revolusjonen?", "1789", "1914", "1940", "1969"],
-["Hvilket år ble FN grunnlagt?", "1945", "1969", "1789", "1940"],
-["Hvilket år ble Norge invadert 9. april?", "1940", "1945", "1914", "1789"],
-// 400 poeng
+["Hvilket år ble unionen mellom Norge og Sverige oppløst?", "1905", "1895", "1910", "1918"],
+["Hva het skipet som sank på sin jomfrutur i april 1912 etter å ha truffet et isfjell?", "Titanic", "Lusitania", "Oceanic", "Britannic"],
+["Hvilket år sluttet andre verdenskrig i Europa?", "1945", "1944", "1946", "1943"],
+["Hvilket år startet første verdenskrig?", "1914", "1912", "1916", "1918"],
+["Hvilket år landet mennesker på månen for første gang?", "1969", "1966", "1971", "1973"],
+["Hvilket år startet den franske revolusjonen?", "1789", "1776", "1799", "1812"],
+["Hvilket år ble FN grunnlagt?", "1945", "1919", "1949", "1952"],
+["Hvilket år ble Norge invadert 9. april?", "1940", "1939", "1941", "1942"],
 ["Hvilket år falt Berlinmuren?", "1989", "1985", "1991", "1993"],
 ["Hvem ledet ekspedisjonen som først nådde Sørpolen i 1911?", "Roald Amundsen", "Fridtjof Nansen", "Robert Scott", "Ernest Shackleton"],
 ["Hvem var USAs første president?", "George Washington", "Thomas Jefferson", "John Adams", "Abraham Lincoln"],
@@ -272,7 +235,6 @@ const bank = {
 ["Hvem var Indias kjente forkjemper for ikkevold og ble kalt Mahatma?", "Mohandas Gandhi", "Winston Churchill", "Martin Luther King jr.", "Nelson Mandela"],
 ["Hvem ble Sør-Afrikas president i 1994?", "Nelson Mandela", "Desmond Tutu", "Thabo Mbeki", "F.W. de Klerk"],
 ["Hvem var USAs president da den amerikanske borgerkrigen brøt ut?", "Abraham Lincoln", "Ulysses S. Grant", "Andrew Johnson", "Andrew Jackson"],
-// 500 poeng
 ["Hvilken norsk konge falt i slaget på Stiklestad i 1030?", "Olav den hellige", "Harald Hardråde", "Olav Tryggvason", "Håkon den gode"],
 ["Hvilket år tapte Napoleon slaget ved Waterloo?", "1815", "1789", "1805", "1821"],
 ["Hvilket år sto slaget ved Hastings?", "1066", "1215", "1492", "1453"],
@@ -280,10 +242,17 @@ const bank = {
 ["Hvilket år nåddes Karibia av Columbus på hans første atlanterhavsreise?", "1492", "1453", "1215", "1917"],
 ["Hvilket år ble Magna Carta beseglet første gang?", "1215", "1492", "1453", "1066"],
 ["Hvilket år begynte den russiske oktoberrevolusjonen?", "1917", "1215", "1492", "1066"],
-["Hvilket år ble Kalmarunionen formelt inngått?", "1397", "1066", "1917", "1215"]
+["Hvilket år ble Kalmarunionen formelt inngått?", "1397", "1066", "1917", "1215"],
+["Hvilken fredsavtale forbindes med slutten på trettiårskrigen i 1648?", "Freden i Westfalen", "Freden i Brömsebro", "Freden i Roskilde", "Freden i Portsmouth"],
+["Hvilken fredsavtale forbindes med at Norge måtte avstå Jemtland og Herjedalen i 1645?", "Freden i Brömsebro", "Freden i Nystad", "Versaillestraktaten", "Freden i Portsmouth"],
+["Hvilken fredsavtale forbindes med avståelsen av Skåne og Trøndelag i 1658?", "Freden i Roskilde", "Freden i Brömsebro", "Freden i Portsmouth", "Freden i Westfalen"],
+["Hvilken fredsavtale forbindes med avståelsen av Norge fra Danmark til Sverige i 1814?", "Kielfreden", "Freden i Brömsebro", "Freden i Westfalen", "Freden i Nystad"],
+["Hvilken fredsavtale forbindes med Tysklands fred med de allierte etter første verdenskrig i 1919?", "Versaillestraktaten", "Freden i Nystad", "Freden i Roskilde", "Freden i Portsmouth"],
+["Hvilken fredsavtale forbindes med Russlands uttreden av første verdenskrig i 1918?", "Freden i Brest-Litovsk", "Kielfreden", "Freden i Brömsebro", "Freden i Portsmouth"],
+["Hvilken fredsavtale forbindes med slutten på den store nordiske krig i 1721?", "Freden i Nystad", "Kielfreden", "Freden i Portsmouth", "Freden i Westfalen"],
+["Hvilken fredsavtale forbindes med slutten på den russisk-japanske krigen i 1905?", "Freden i Portsmouth", "Freden i Nystad", "Freden i Westfalen", "Versaillestraktaten"]
 ],
-"Natur": [
-// 100 poeng
+"Natur":[
 ["Hva blir en sommerfugllarve til rett før den blir sommerfugl?", "Puppe", "Egg", "Rumpetroll", "Frø"],
 ["Hvilket av disse dyrene er et pattedyr?", "Delfin", "Torsk", "Abbor", "Gjedde"],
 ["Hva kalles vann i form av frosne krystaller som faller fra skyene?", "Snø", "Hagl", "Regn", "Is"],
@@ -292,16 +261,6 @@ const bank = {
 ["Hva kalles vann i form av en sky helt nede ved bakken?", "Tåke", "Is", "Regn", "Dugg"],
 ["Hva kalles vann i form av dråper som dannes på kaldt gress uten regn?", "Dugg", "Is", "Tåke", "Hagl"],
 ["Hva kalles vann i form av et fast lag på en frossen innsjø?", "Is", "Tåke", "Dugg", "Hagl"],
-// 200 poeng
-["Hva heter prosessen der planter bruker lys for å lage sukker fra vann og karbondioksid?", "Fotosyntese", "Fordamping", "Gjæring", "Bestøvning"],
-["Hvor mange bein har en edderkopp normalt?", "Åtte", "Seks", "Ti", "Tolv"],
-["Hvilken måleenhet kan brukes for temperatur?", "Grad celsius", "Kilogram", "Joule", "Meter"],
-["Hvilken måleenhet kan brukes for lengde?", "Meter", "Kilogram", "Sekund", "Joule"],
-["Hvilken måleenhet kan brukes for masse?", "Kilogram", "Grad celsius", "Joule", "Sekund"],
-["Hvilken måleenhet kan brukes for tid?", "Sekund", "Joule", "Kilogram", "Liter"],
-["Hvilken måleenhet kan brukes for volum?", "Liter", "Grad celsius", "Sekund", "Meter"],
-["Hvilken måleenhet kan brukes for energi?", "Joule", "Grad celsius", "Meter", "Sekund"],
-// 300 poeng
 ["Hvilket grunnstoff har kjemisk symbol O?", "Oksygen", "Osmium", "Gull", "Sølv"],
 ["Hvilket dyr er det største som lever på jorda i dag, målt i vekt?", "Blåhval", "Afrikansk savanneelefant", "Hvalhai", "Spekkhogger"],
 ["Hvilket grunnstoff har symbolet H?", "Hydrogen", "Jern", "Karbon", "Sølv"],
@@ -310,7 +269,6 @@ const bank = {
 ["Hvilket grunnstoff har symbolet Ag?", "Sølv", "Jern", "Karbon", "Gull"],
 ["Hvilket grunnstoff har symbolet Cu?", "Kobber", "Sølv", "Hydrogen", "Jern"],
 ["Hvilket grunnstoff har symbolet Au?", "Gull", "Kobber", "Sølv", "Jern"],
-// 400 poeng
 ["Hvilken gass utgjør størstedelen av jordas atmosfære?", "Nitrogen", "Oksygen", "Karbondioksid", "Hydrogen"],
 ["Hvilket av disse pattedyrene legger egg?", "Nebbdyr", "Koala", "Flaggermus", "Oter"],
 ["Hva kalles overgangen fra fast stoff direkte til gass?", "Sublimasjon", "Kondensasjon", "Størkning", "Smelting"],
@@ -319,7 +277,6 @@ const bank = {
 ["Hva kalles overgangen fra fast stoff til væske?", "Smelting", "Fordamping", "Kondensasjon", "Størkning"],
 ["Hva kalles overgangen fra væske til fast stoff?", "Størkning", "Smelting", "Fordamping", "Kondensasjon"],
 ["Hva kalles overgangen fra vanndamp direkte til is?", "Desublimasjon", "Sublimasjon", "Smelting", "Kondensasjon"],
-// 500 poeng
 ["Hvilket grunnstoff har kjemisk symbol W?", "Wolfram", "Vanadium", "Kvikksølv", "Vismut"],
 ["Hvilken del av øret inneholder kroppens minste knokkel, stigbøylen?", "Mellomøret", "Det indre øret", "Øregangen", "Øremuslingen"],
 ["Hvilket mineral er det hardeste på Mohs skala?", "Diamant", "Pyritt", "Kvarts", "Kalsitt"],
@@ -327,10 +284,17 @@ const bank = {
 ["Hvilket mineral har den kjemiske formelen SiO₂ og finnes i bergkrystall?", "Kvarts", "Diamant", "Pyritt", "Grafitt"],
 ["Hvilket mineral er kjent som narregull?", "Pyritt", "Grafitt", "Talk", "Diamant"],
 ["Hvilket mineral er hovedbestanddelen i vanlig kritt?", "Kalsitt", "Kvarts", "Talk", "Grafitt"],
-["Hvilket mineral er karbon i lag og brukes i blyantstifter?", "Grafitt", "Diamant", "Pyritt", "Kvarts"]
+["Hvilket mineral er karbon i lag og brukes i blyantstifter?", "Grafitt", "Diamant", "Pyritt", "Kvarts"],
+["Hva er SI-enheten for elektrisk kapasitans?", "Farad", "Henry", "Siemens", "Coulomb"],
+["Hva er SI-enheten for magnetisk fluks?", "Weber", "Becquerel", "Siemens", "Tesla"],
+["Hva er SI-enheten for induktans?", "Henry", "Siemens", "Tesla", "Gray"],
+["Hva er SI-enheten for elektrisk ladning?", "Coulomb", "Becquerel", "Tesla", "Henry"],
+["Hva er SI-enheten for elektrisk konduktans?", "Siemens", "Becquerel", "Coulomb", "Weber"],
+["Hva er SI-enheten for magnetisk flukstetthet?", "Tesla", "Henry", "Farad", "Siemens"],
+["Hva er SI-enheten for absorbert stråledose?", "Gray", "Coulomb", "Henry", "Tesla"],
+["Hva er SI-enheten for radioaktiv aktivitet?", "Becquerel", "Farad", "Siemens", "Gray"]
 ],
-"Sport": [
-// 100 poeng
+"Sport":[
 ["Hvor mange spillere stiller et fullt lag med på banen i VM i fotball for menn?", "Elleve", "Ti", "Tolv", "Ni"],
 ["Hvilken idrett bruker en puck?", "Ishockey", "Håndball", "Tennis", "Golf"],
 ["Hvilken idrett bruker racket og fjærball?", "Badminton", "Turn", "Skiskyting", "Curling"],
@@ -339,25 +303,14 @@ const bank = {
 ["Hvilken idrett bruker ski og gevær i samme løp?", "Skiskyting", "Curling", "Turn", "Badminton"],
 ["Hvilken idrett har apparatene skranke, bom og hopp?", "Turn", "Skiskyting", "Curling", "Golf"],
 ["Hvilken idrett bruker en tung stein og koster på isen?", "Curling", "Basketball", "Badminton", "Skiskyting"],
-// 200 poeng
-["Hvor mange ringer har OL-symbolet?", "Fem", "Fire", "Seks", "Sju"],
-["Hvilken idrett forbindes med den gule ledertrøya i Tour de France?", "Sykling", "Langrenn", "Friidrett", "Svømming"],
-["Hvor mange spillere har hvert lag på banen i vanlig innendørs volleyball?", "Seks", "Fem", "Sju", "Fire"],
-["Hvor mange spillere har hvert lag på banen i basketball?", "Fem", "Fire", "Tre", "Sju"],
-["Hvor mange spillere har hvert lag på banen i håndball inkludert målvakt?", "Sju", "Fem", "Tre", "Fire"],
-["Hvor mange utøvere løper på ett lag i en 4 × 100 meter stafett?", "Fire", "To", "Fem", "Tre"],
-["Hvor mange utøvere er det på hver side i tennisdouble?", "To", "Sju", "Fire", "Fem"],
-["Hvor mange øvelser er det i en triatlon?", "Tre", "Sju", "Fem", "Seks"],
-// 300 poeng
 ["Hvor lang er en maraton?", "42,195 km", "40 km", "41,195 km", "42,5 km"],
-["Hvilken norsk by arrangerte vinter-OL i 1994?", "Lillehammer", "Oslo", "Trondheim", "Tromsø"],
-["Hvilken idrett er Usain Bolt mest kjent for?", "Sprintløp", "Svømming", "Golf", "Sjakk"],
-["Hvilken idrett er Michael Phelps mest kjent for?", "Svømming", "Golf", "Sjakk", "Sprintløp"],
-["Hvilken idrett er Magnus Carlsen mest kjent for?", "Sjakk", "Langrenn", "Golf", "Sprintløp"],
-["Hvilken idrett er Marit Bjørgen mest kjent for?", "Langrenn", "Golf", "Sjakk", "Sprintløp"],
-["Hvilken idrett er Tiger Woods mest kjent for?", "Golf", "Svømming", "Sjakk", "Tennis"],
-["Hvilken idrett er Roger Federer mest kjent for?", "Tennis", "Sjakk", "Langrenn", "Golf"],
-// 400 poeng
+["Hvilken nordmann vant 1500 meter under Tokyo-OL?", "Jakob Ingebrigtsen", "Filip Ingebrigtsen", "Henrik Ingebrigtsen", "Karsten Warholm"],
+["Hvilken øvelse løp Usain Bolt på 9,58 sekunder i Berlin i 2009?", "100 meter", "110 meter hekk", "60 meter", "200 meter"],
+["Hvilket land representerer svømmeren Michael Phelps?", "USA", "Australia", "Storbritannia", "Canada"],
+["Hvilken nordmann ble verdensmester i langsjakk i 2013?", "Magnus Carlsen", "Aryan Tari", "Simen Agdestein", "Jon Ludvig Hammer"],
+["Hvilken idrett forbinder vi med Therese Johaug og Charlotte Kalla?", "Langrenn", "Skiskyting", "Alpint", "Skøyter"],
+["Hva kalles ett slag under par i golf?", "Birdie", "Eagle", "Bogey", "Albatross"],
+["Hvilket underlag spiller man på i Wimbledon?", "Gress", "Grus", "Hardcourt", "Parkett"],
 ["Hvor mange poeng gir et straffekast som går i kurven i basketball?", "Ett", "To", "Tre", "Fire"],
 ["Hvor langt er det fra standplass til blinkene i olympisk skiskyting?", "50 meter", "25 meter", "75 meter", "100 meter"],
 ["Hvilken by arrangerte sommer-OL i 1992?", "Barcelona", "London", "Beijing", "Rio de Janeiro"],
@@ -366,18 +319,24 @@ const bank = {
 ["Hvilken by arrangerte sommer-OL i 2008?", "Beijing", "Aten", "Barcelona", "Rio de Janeiro"],
 ["Hvilken by arrangerte sommer-OL i 2012?", "London", "Sydney", "Barcelona", "Rio de Janeiro"],
 ["Hvilken by arrangerte sommer-OL i 2016?", "Rio de Janeiro", "London", "Barcelona", "Beijing"],
-// 500 poeng
 ["Hvor ble de første olympiske vinterlekene arrangert i 1924?", "Chamonix", "St. Moritz", "Oslo", "Innsbruck"],
 ["Hvilken løpsøvelse avslutter en olympisk tikamp for menn?", "1500 meter", "800 meter", "400 meter", "3000 meter"],
-["Hva er den offisielle lengden på en langbane i svømming?", "50 meter", "1,5 meter", "25 meter", "100 meter"],
-["Hva er den offisielle høyden på et herrevolleyballnett?", "2,43 meter", "2,24 meter", "2,54 meter", "2,61 meter"],
-["Hva er den offisielle lengden på én runde på en standard utendørs friidrettsbane i innerste bane?", "400 meter", "200 meter", "300 meter", "500 meter"],
-["Hva er den offisielle lengden på en standard håndballbane?", "40 meter", "30 meter", "45 meter", "50 meter"],
-["Hva er den offisielle høyden på overkanten av en basketballring?", "3,05 meter", "2,85 meter", "3,25 meter", "3,50 meter"],
-["Hvor lang er en strafferunde i olympisk skiskyting på sprinten?", "150 meter", "100 meter", "200 meter", "250 meter"]
+["Hva er den lengste individuelle distansen i bassengsvømming under sommer-OL?", "1500 meter", "800 meter", "400 meter", "3000 meter"],
+["Hva er den offisielle høyden på et herrevolleyballnett?", "2,43 meter", "2,24 meter", "2,35 meter", "2,55 meter"],
+["Hva er den offisielle lengden på én runde på en standard utendørs friidrettsbane i innerste bane?", "400 meter", "300 meter", "450 meter", "500 meter"],
+["Hva er den offisielle lengden på en standard håndballbane?", "40 meter", "36 meter", "42 meter", "44 meter"],
+["Hva er den offisielle høyden på overkanten av en basketballring?", "3,05 meter", "2,95 meter", "3,15 meter", "3,25 meter"],
+["Hvor lang er en strafferunde i olympisk skiskyting på sprinten?", "150 meter", "100 meter", "125 meter", "200 meter"],
+["Hvor ble vinter-OL arrangert i 1952?", "Oslo", "Sapporo", "Lake Placid", "Grenoble"],
+["Hvor ble vinter-OL arrangert i 1956?", "Cortina d’Ampezzo", "Sarajevo", "Oslo", "Calgary"],
+["Hvor ble vinter-OL arrangert i 1964?", "Innsbruck", "Cortina d’Ampezzo", "Grenoble", "Sapporo"],
+["Hvor ble vinter-OL arrangert i 1968?", "Grenoble", "Sapporo", "Cortina d’Ampezzo", "Lake Placid"],
+["Hvor ble vinter-OL arrangert i 1972?", "Sapporo", "Sarajevo", "Cortina d’Ampezzo", "Grenoble"],
+["Hvor ble vinter-OL arrangert i 1980?", "Lake Placid", "Innsbruck", "Cortina d’Ampezzo", "Grenoble"],
+["Hvor ble vinter-OL arrangert i 1984?", "Sarajevo", "Calgary", "Cortina d’Ampezzo", "Innsbruck"],
+["Hvor ble vinter-OL arrangert i 1988?", "Calgary", "Oslo", "Lake Placid", "Grenoble"]
 ],
-"Verdensrommet": [
-// 100 poeng
+"Verdensrommet":[
 ["Hvilken planet bor vi på?", "Jorda", "Mars", "Venus", "Jupiter"],
 ["Hva er sola?", "En stjerne", "En planet", "En måne", "En komet"],
 ["Hva kalles himmellegemet som går rundt jorda og gir måneskinn?", "Månen", "Mars", "Sola", "Venus"],
@@ -386,25 +345,14 @@ const bank = {
 ["Hva bruker vi for å se fjerne stjerner forstørret?", "Teleskop", "Stetoskop", "Termometer", "Mikrofon"],
 ["Hvilken kraft holder oss på bakken?", "Tyngdekraften", "Vindkraften", "Vannkraften", "Muskelkraften"],
 ["Hva faller på jorda når månen dekker sola under en solformørkelse?", "Månens skygge", "En stjerne", "Månens ringer", "En komet"],
-// 200 poeng
-["Hvilken planet kalles den røde planeten?", "Mars", "Saturn", "Neptun", "Merkur"],
-["Hva heter galaksen vår?", "Melkeveien", "Andromedagalaksen", "Karlsvogna", "Orion"],
-["Hva kaller vi en enorm samling stjerner som holdes sammen av tyngdekraften?", "Galakse", "Komet", "Svart hull", "Meteoritt"],
-["Hva kaller vi en månefase der hele siden mot oss er opplyst?", "Fullmåne", "Galakse", "Komet", "Svart hull"],
-["Hva kaller vi et lysglimt fra en liten partikkel som treffer atmosfæren?", "Stjerneskudd", "Komet", "Meteoritt", "Fullmåne"],
-["Hva kaller vi en stein fra verdensrommet som har landet på bakken?", "Meteoritt", "Fullmåne", "Stjerneskudd", "Galakse"],
-["Hva kaller vi et himmellegeme av is og støv som kan få en lang hale?", "Komet", "Fullmåne", "Svart hull", "Stjerneskudd"],
-["Hva kaller vi et område der tyngdekraften er så sterk at selv lys ikke slipper ut?", "Svart hull", "Komet", "Meteoritt", "Fullmåne"],
-// 300 poeng
-["Hvilken planet er størst i solsystemet?", "Jupiter", "Saturn", "Uranus", "Neptun"],
-["Hvor mange planeter er det i solsystemet når vi ikke regner med dvergplaneter?", "Åtte", "Sju", "Ni", "Ti"],
+["Hvilken planet roterer så sakte at én rotasjon tar mer tid enn en tur rundt sola?", "Venus", "Mars", "Merkur", "Neptun"],
+["Hvilken planet er den eneste som er oppkalt etter en gresk himmelgud i stedet for hans romerske motstykke?", "Uranus", "Neptun", "Jupiter", "Saturn"],
 ["Hvilken planet har det mest synlige ringsystemet fra jorda?", "Saturn", "Uranus", "Jupiter", "Mars"],
 ["Hvilken planet er den andre fra sola?", "Venus", "Uranus", "Neptun", "Mars"],
 ["Hvilken planet er den åttende fra sola?", "Neptun", "Saturn", "Jupiter", "Uranus"],
 ["Hvilken planet har den store røde flekken?", "Jupiter", "Venus", "Saturn", "Neptun"],
 ["Hvilken planet har månene Phobos og Deimos?", "Mars", "Jupiter", "Saturn", "Uranus"],
 ["Hvilken planet er den sjuende fra sola?", "Uranus", "Neptun", "Jupiter", "Mars"],
-// 400 poeng
 ["Omtrent hvor lang tid bruker lyset fra sola til jorda?", "8 minutter", "8 sekunder", "8 timer", "8 døgn"],
 ["Hvilken planet ligger nærmest sola?", "Merkur", "Venus", "Mars", "Jorda"],
 ["Hva heter romteleskopet som ble skutt opp i 1990?", "Hubble", "James Webb", "Kepler", "Spitzer"],
@@ -413,7 +361,6 @@ const bank = {
 ["Hva er det engelske navnet på romstasjonen som forkortes ISS?", "International Space Station", "Interstellar Space Station", "International Satellite System", "Interplanetary Space Station"],
 ["Hvilken Mars-rover landet i Jezero-krateret i 2021?", "Perseverance", "Curiosity", "Spirit", "Opportunity"],
 ["Hvilken romsonde fløy forbi Pluto i 2015?", "New Horizons", "Voyager 1", "Cassini", "Galileo"],
-// 500 poeng
 ["Hvilken planet går månen Titan i bane rundt?", "Saturn", "Jupiter", "Neptun", "Uranus"],
 ["Hva heter den største månen i solsystemet, målt i diameter?", "Ganymedes", "Titan", "Europa", "Triton"],
 ["Hvilken måne går baklengs rundt Neptun og er planetens største?", "Triton", "Io", "Phobos", "Enceladus"],
@@ -421,10 +368,17 @@ const bank = {
 ["Hvilken måne er den minste av de to marsmånene?", "Deimos", "Europa", "Enceladus", "Io"],
 ["Hvilken måne er den største av de to marsmånene?", "Phobos", "Io", "Enceladus", "Europa"],
 ["Hvilken måne går rundt Saturn og spruter vann fra sørpolen?", "Enceladus", "Europa", "Deimos", "Io"],
-["Hvilken måne går rundt Jupiter og har samme navn som vår verdensdel?", "Europa", "Phobos", "Triton", "Io"]
+["Hvilken måne går rundt Jupiter og har samme navn som vår verdensdel?", "Europa", "Phobos", "Triton", "Io"],
+["Hvilket stjernebilde finner vi stjernen Sirius i?", "Store hund", "Ørnen", "Løven", "Tyren"],
+["Hvilket stjernebilde finner vi stjernen Vega i?", "Lyren", "Svanen", "Skorpionen", "Orion"],
+["Hvilket stjernebilde finner vi stjernen Betelgeuse i?", "Orion", "Lyren", "Store hund", "Tyren"],
+["Hvilket stjernebilde finner vi stjernen Aldebaran i?", "Tyren", "Løven", "Svanen", "Orion"],
+["Hvilket stjernebilde finner vi stjernen Antares i?", "Skorpionen", "Løven", "Orion", "Lyren"],
+["Hvilket stjernebilde finner vi stjernen Deneb i?", "Svanen", "Løven", "Orion", "Store hund"],
+["Hvilket stjernebilde finner vi stjernen Altair i?", "Ørnen", "Orion", "Store hund", "Skorpionen"],
+["Hvilket stjernebilde finner vi stjernen Regulus i?", "Løven", "Store hund", "Ørnen", "Lyren"]
 ],
-"Mat og drikke": [
-// 100 poeng
+"Mat og drikke":[
 ["Hvilken frukt er hovedingrediensen i guacamole?", "Avokado", "Pære", "Mango", "Banan"],
 ["Hvilken råvare blir til rosiner når den tørkes?", "Druer", "Plommer", "Kirsebær", "Blåbær"],
 ["Hvilken råvare er viktigst for å lage eplemost?", "Epler", "Havregryn", "Gulrøtter", "Mais"],
@@ -433,16 +387,6 @@ const bank = {
 ["Hvilken råvare er viktigst i en klassisk omelett?", "Egg", "Epler", "Gulrøtter", "Havregryn"],
 ["Hvilken råvare er viktigst for å lage popkorn?", "Mais", "Epler", "Egg", "Kakaobønner"],
 ["Hva er hovedingrediensen i grøten som på engelsk kalles «oatmeal»?", "Havregryn", "Gulrøtter", "Epler", "Egg"],
-// 200 poeng
-["Hva heter den varme krydderdrikken mange serverer med rosiner og mandler i julen?", "Gløgg", "Kakao", "Kaffe", "Solbærtoddy"],
-["Hva er hovedingrediensen i pommes frites av tradisjonell type?", "Poteter", "Gulrøtter", "Ris", "Mais"],
-["Hvilket land forbindes med sushi?", "Japan", "Hellas", "Thailand", "Italia"],
-["Hvilket land forbindes med pizza napoletana?", "Italia", "Spania", "Mexico", "Hellas"],
-["Hvilket land forbindes med taco al pastor?", "Mexico", "Italia", "Spania", "Hellas"],
-["Hvilket land forbindes med paella?", "Spania", "Thailand", "Hellas", "Japan"],
-["Hvilket land forbindes med retten gyros og tzatziki?", "Hellas", "Thailand", "Spania", "Mexico"],
-["Hvilket land forbindes med pad thai?", "Thailand", "Hellas", "Japan", "Spania"],
-// 300 poeng
 ["Hvilken belgfrukt brukes i tradisjonell hummus?", "Kikerter", "Grønne erter", "Soyabønner", "Røde linser"],
 ["Hvilket krydder gir tradisjonelle svenske lussekatter gulfarge?", "Safran", "Kardemomme", "Ingefær", "Muskat"],
 ["Hva er hovedråvaren i tofu?", "Soyabønner", "Kikerter", "Hodekål", "Sesamfrø"],
@@ -451,7 +395,6 @@ const bank = {
 ["Hva er hovedingrediensen i klassisk norsk surkål?", "Hodekål", "Rosenkål", "Grønnkål", "Blomkål"],
 ["Hva er hovedråvaren i røsti?", "Potet", "Sesamfrø", "Soyabønner", "Mais"],
 ["Hva er hovedråvaren i falafel laget på klassisk levantinsk vis?", "Kikerter", "Hodekål", "Potet", "Sesamfrø"],
-// 400 poeng
 ["Hva lages marsipan tradisjonelt av i tillegg til sukker?", "Mandler", "Kokos", "Peanøtter", "Havre"],
 ["Hvilken italiensk ost er vanlig i tiramisu?", "Mascarpone", "Mozzarella", "Parmesan", "Gorgonzola"],
 ["Hvilken ost er gresk og lagres i saltlake?", "Feta", "Gorgonzola", "Camembert", "Mozzarella"],
@@ -460,7 +403,6 @@ const bank = {
 ["Hvilken ost er en italiensk blåmuggost fra Nord-Italia?", "Gorgonzola", "Feta", "Camembert", "Mozzarella"],
 ["Hvilken ost har store hull og navn etter en dal i Sveits?", "Emmentaler", "Mozzarella", "Feta", "Camembert"],
 ["Hvilken ost er en engelsk ost oppkalt etter en landsby i Somerset?", "Cheddar", "Mozzarella", "Gorgonzola", "Emmentaler"],
-// 500 poeng
 ["Hvilken plantefamilie tilhører vaniljeplanten?", "Orkidéfamilien", "Rosefamilien", "Gressfamilien", "Erteblomstfamilien"],
 ["Hva brukes tradisjonelt i pesto alla genovese sammen med basilikum?", "Pinjekjerner", "Peanøtter", "Cashewnøtter", "Pistasjnøtter"],
 ["Hvilken del av planten bruker man for å lage kanel?", "Barken", "Jordstengelen", "Blomsterknoppene", "Fruktene"],
@@ -468,10 +410,17 @@ const bank = {
 ["Hvilken del av planten bruker man for å lage ekte safran fra krokus?", "Arrene i blomsten", "Bladene", "Barken", "Blomsterknoppene"],
 ["Hvilken del av planten bruker man for å lage ingefærkrydder?", "Jordstengelen", "Barken", "Blomsterknoppene", "Bladene"],
 ["Hvilken del av planten bruker man for å lage sort pepper?", "Fruktene", "Bladene", "Blomsterknoppene", "Arrene i blomsten"],
-["Hvilken del av planten bruker man for å lage laurbærkrydder?", "Bladene", "Arrene i blomsten", "Jordstengelen", "Barken"]
+["Hvilken del av planten bruker man for å lage laurbærkrydder?", "Bladene", "Arrene i blomsten", "Jordstengelen", "Barken"],
+["Hva heter en hvit grunnsaus av melk og lys jevning i klassisk fransk kjøkkenterminologi?", "Béchamel", "Choron", "Béarnaise", "Mornay"],
+["Hva heter en grunnsaus av lys kraft og lys jevning i klassisk fransk kjøkkenterminologi?", "Velouté", "Mousseline", "Béarnaise", "Béchamel"],
+["Hva heter en emulsjon av eggeplomme, smør og sitron uten estragon i klassisk fransk kjøkkenterminologi?", "Hollandaise", "Béchamel", "Mousseline", "Choron"],
+["Hva heter en smørsaus med estragon og eddikreduksjon i klassisk fransk kjøkkenterminologi?", "Béarnaise", "Choron", "Béchamel", "Maltaise"],
+["Hva heter en béchamel tilsatt ost i klassisk fransk kjøkkenterminologi?", "Mornay", "Béarnaise", "Maltaise", "Velouté"],
+["Hva heter en hollandaise med pisket krem i klassisk fransk kjøkkenterminologi?", "Mousseline", "Hollandaise", "Béarnaise", "Maltaise"],
+["Hva heter en hollandaise med blodappelsin i klassisk fransk kjøkkenterminologi?", "Maltaise", "Velouté", "Béarnaise", "Mornay"],
+["Hva heter en béarnaise tilsatt tomat i klassisk fransk kjøkkenterminologi?", "Choron", "Mornay", "Maltaise", "Béchamel"]
 ],
-"Norge": [
-// 100 poeng
+"Norge":[
 ["Hvilken norsk by er hovedstaden vår?", "Oslo", "Stavanger", "Kristiansand", "Bergen"],
 ["Hvilken norsk by er kjent for Bryggen og Fløibanen?", "Bergen", "Oslo", "Stavanger", "Trondheim"],
 ["Hvilken norsk by har Nidarosdomen?", "Trondheim", "Oslo", "Stavanger", "Fredrikstad"],
@@ -480,16 +429,6 @@ const bank = {
 ["Hvilken norsk by er kjent for Norsk Oljemuseum og Fargegata?", "Stavanger", "Oslo", "Kristiansand", "Trondheim"],
 ["Hvilken by kalles «plankebyen» og ligger ved Glommas utløp?", "Fredrikstad", "Oslo", "Bergen", "Kristiansand"],
 ["Hvilken norsk by er kjent for jugendstil etter en bybrann i 1904?", "Ålesund", "Fredrikstad", "Oslo", "Kristiansand"],
-// 200 poeng
-["Hvilket av disse stedene ligger i Rogaland og er kjent for lange sandstrender langs Jærkysten?", "Klepp", "Flåm", "Svolvær", "Risør"],
-["Hvilken bygd i Aurland er endestasjon for jernbanen ned fra Myrdal?", "Flåm", "Klepp", "Hamar", "Risør"],
-["Hvilket av disse stedene ligger i Nordland og er en del av Lofoten?", "Svolvær", "Risør", "Kirkenes", "Hamar"],
-["Hvilket av disse stedene ligger i Finnmark og har grense mot Russland i nærheten?", "Kirkenes", "Svolvær", "Røros", "Risør"],
-["Hvilket av disse stedene ligger i Agder og har en kjent hvit trehusbebyggelse ved Skagerrak?", "Risør", "Klepp", "Flåm", "Svolvær"],
-["Hvilket av disse stedene ligger i Trøndelag og er kjent for kobberverket?", "Røros", "Hamar", "Svolvær", "Klepp"],
-["Hvilket av disse stedene ligger i Østfold og har Fredriksten festning?", "Halden", "Klepp", "Røros", "Flåm"],
-["Hvilket av disse stedene ligger i Innlandet og er kjent for skøytehallen Vikingskipet?", "Hamar", "Klepp", "Røros", "Kirkenes"],
-// 300 poeng
 ["Hva heter Norges høyeste fjell?", "Galdhøpiggen", "Glittertind", "Snøhetta", "Gaustatoppen"],
 ["Hva heter Norges lengste elv?", "Glomma", "Drammenselva", "Lågen", "Tana"],
 ["Hva heter Norges lengste fjord?", "Sognefjorden", "Hardangerfjorden", "Oslofjorden", "Trondheimsfjorden"],
@@ -498,7 +437,6 @@ const bank = {
 ["Hva heter det høyeste fjellet på Jan Mayen?", "Beerenberg", "Store Skagastølstind", "Jiehkkevárri", "Hårteigen"],
 ["Hva heter den største øya på Svalbard?", "Spitsbergen", "Nordaustlandet", "Edgeøya", "Barentsøya"],
 ["Hva heter det høyeste fjellet i Nord-Norge?", "Oksskolten", "Kebnekaise", "Stetind", "Snøhetta"],
-// 400 poeng
 ["Hvem malte «Skrik»?", "Edvard Munch", "Theodor Kittelsen", "Christian Krohg", "Nikolai Astrup"],
 ["Hvem skrev «Et dukkehjem»?", "Henrik Ibsen", "Alexander Kielland", "Bjørnstjerne Bjørnson", "Jonas Lie"],
 ["Hvem komponerte «I Dovregubbens hall»?", "Edvard Grieg", "Ole Bull", "Johan Svendsen", "Harald Sæverud"],
@@ -507,7 +445,6 @@ const bank = {
 ["Hvem skrev «Kristin Lavransdatter»?", "Sigrid Undset", "Bjørnstjerne Bjørnson", "Edvard Munch", "Thor Heyerdahl"],
 ["Hvem var Norges første kvinnelige statsminister?", "Gro Harlem Brundtland", "Kirsti Kolle Grøndahl", "Erna Solberg", "Kåre Willoch"],
 ["Hvem ledet Kon-Tiki-ekspedisjonen?", "Thor Heyerdahl", "Gro Harlem Brundtland", "Sigrid Undset", "Edvard Munch"],
-// 500 poeng
 ["Hvilken norsk by var fødestedet til Henrik Ibsen?", "Skien", "Oslo", "Larvik", "Bodø"],
 ["Hvilken norsk by har Nordlyskatedralen?", "Alta", "Ålesund", "Larvik", "Bodø"],
 ["Hvilken norsk by ligger ved utløpet av Numedalslågen?", "Larvik", "Ålesund", "Trondheim", "Oslo"],
@@ -515,10 +452,17 @@ const bank = {
 ["Hvilken norsk by fikk navnet Christiania i 1624?", "Oslo", "Alta", "Skien", "Bodø"],
 ["Hvilken norsk by har byfjellet Aksla?", "Ålesund", "Bodø", "Skien", "Larvik"],
 ["Hvilken norsk by har bydelen Bakklandet?", "Trondheim", "Larvik", "Bodø", "Alta"],
-["Hvilken norsk by har Norsk Luftfartsmuseum?", "Bodø", "Trondheim", "Larvik", "Ålesund"]
+["Hvilken norsk by har Norsk Luftfartsmuseum?", "Bodø", "Trondheim", "Larvik", "Ålesund"],
+["I hvilken kommune ligger Rjukan og Vemork?", "Tinn", "Brønnøy", "Hol", "Nordkapp"],
+["I hvilken kommune ligger Geiranger?", "Stranda", "Rauma", "Tinn", "Nordkapp"],
+["I hvilken kommune ligger Åndalsnes?", "Rauma", "Nordkapp", "Stranda", "Aurland"],
+["I hvilken kommune ligger Flåm?", "Aurland", "Nordkapp", "Hol", "Brønnøy"],
+["I hvilken kommune ligger Honningsvåg?", "Nordkapp", "Tinn", "Stranda", "Vågan"],
+["I hvilken kommune ligger Geilo?", "Hol", "Tinn", "Stranda", "Aurland"],
+["I hvilken kommune ligger Svolvær?", "Vågan", "Rauma", "Hol", "Tinn"],
+["I hvilken kommune ligger Brønnøysund?", "Brønnøy", "Stranda", "Tinn", "Vågan"]
 ],
-"Film og TV": [
-// 100 poeng
+"Film og TV":[
 ["I hvilken film synger Elsa «La den gå»?", "Frost", "Ratatouille", "Løvenes konge", "Toy Story"],
 ["I hvilken film er Woody og Buzz leker på rommet til Andy?", "Toy Story", "Alene hjemme", "Løvenes konge", "Se opp"],
 ["I hvilken film er Simba en ung løve?", "Løvenes konge", "Frost", "Se opp", "Shrek"],
@@ -527,16 +471,6 @@ const bank = {
 ["I hvilken film løfter en gammel mann huset sitt med ballonger?", "Se opp", "Shrek", "Løvenes konge", "Toy Story"],
 ["I hvilken film lager en rotte mat i Paris?", "Ratatouille", "Løvenes konge", "Alene hjemme", "Shrek"],
 ["I hvilken film er det en grønn trollfigur og et snakkende esel?", "Shrek", "Oppdrag Nemo", "Toy Story", "Alene hjemme"],
-// 200 poeng
-["Hvilken TV-serie har en kafé som heter Central Perk?", "Friends", "Game of Thrones", "The Office", "Breaking Bad"],
-["Hvilken TV-serie foregår i Hawkins og har en parallell verden kalt «The Upside Down»?", "Stranger Things", "The Office", "Skam", "Game of Thrones"],
-["Hvilken TV-serie handler om en kjemilærer ved navn Walter White?", "Breaking Bad", "Skam", "The Office", "Stranger Things"],
-["Hvilken TV-serie har en familie som bor i Springfield og har gule ansikter?", "The Simpsons", "Wednesday", "Breaking Bad", "The Office"],
-["Hvilken TV-serie handler om en papirbedrift i Scranton i den amerikanske versjonen?", "The Office", "Skam", "Friends", "Stranger Things"],
-["Hvilken TV-serie handler om adelsslektene Stark og Lannister?", "Game of Thrones", "Breaking Bad", "Skam", "Friends"],
-["Hvilken TV-serie har en skole som heter Nevermore Academy?", "Wednesday", "Skam", "Stranger Things", "The Office"],
-["Hvilken TV-serie har hovedpersonene Isak, Noora og Eva på Hartvig Nissens skole?", "Skam", "The Simpsons", "Game of Thrones", "The Office"],
-// 300 poeng
 ["Hvem spilte Jack i «Titanic» fra 1997?", "Leonardo DiCaprio", "Johnny Depp", "Jennifer Lawrence", "Tom Hanks"],
 ["Hvem spilte Rose i «Titanic» fra 1997?", "Kate Winslet", "Johnny Depp", "Tom Hanks", "Emma Watson"],
 ["Hvem spilte Jack Sparrow i «Pirates of the Caribbean»?", "Johnny Depp", "Robert Downey Jr.", "Tom Hanks", "Margot Robbie"],
@@ -545,7 +479,6 @@ const bank = {
 ["Hvem spilte Katniss i «The Hunger Games»?", "Jennifer Lawrence", "Kate Winslet", "Emma Watson", "Leonardo DiCaprio"],
 ["Hvem spilte Iron Man i filmen fra 2008?", "Robert Downey Jr.", "Leonardo DiCaprio", "Jennifer Lawrence", "Johnny Depp"],
 ["Hvem spilte Barbie i hovedrollen i filmen fra 2023?", "Margot Robbie", "Leonardo DiCaprio", "Johnny Depp", "Tom Hanks"],
-// 400 poeng
 ["Hvem regisserte «Jurassic Park» fra 1993?", "Steven Spielberg", "Alfred Hitchcock", "Martin Scorsese", "James Cameron"],
 ["Hvem regisserte «Inception»?", "Christopher Nolan", "Peter Jackson", "Martin Scorsese", "Alfred Hitchcock"],
 ["Hvem regisserte «Pulp Fiction»?", "Quentin Tarantino", "Alfred Hitchcock", "Steven Spielberg", "James Cameron"],
@@ -554,7 +487,6 @@ const bank = {
 ["Hvem regisserte «Barbie» fra 2023?", "Greta Gerwig", "James Cameron", "Peter Jackson", "Christopher Nolan"],
 ["Hvem regisserte «Goodfellas»?", "Martin Scorsese", "Peter Jackson", "Christopher Nolan", "Alfred Hitchcock"],
 ["Hvem regisserte «Psycho» fra 1960?", "Alfred Hitchcock", "Peter Jackson", "James Cameron", "Greta Gerwig"],
-// 500 poeng
 ["I hvilket land ble Oscar-vinneren «Parasitt» fra 2019 produsert?", "Sør-Korea", "USA", "New Zealand", "Italia"],
 ["I hvilket land ble animasjonsstudioet Studio Ghibli grunnlagt?", "Japan", "Sverige", "New Zealand", "Sør-Korea"],
 ["I hvilket land ligger filmfestivalbyen Cannes?", "Frankrike", "Sverige", "Sør-Korea", "USA"],
@@ -562,10 +494,17 @@ const bank = {
 ["I hvilket land ble nesten hele «Ringenes herre»-trilogien til Peter Jackson spilt inn?", "New Zealand", "Frankrike", "Japan", "USA"],
 ["I hvilket land ble filmfestivalen Sundance grunnlagt?", "USA", "Frankrike", "Sør-Korea", "Italia"],
 ["I hvilket land ble regissøren Pedro Almodóvar født?", "Spania", "Frankrike", "Italia", "Sverige"],
-["I hvilket land ble regissøren Ingmar Bergman født?", "Sverige", "Spania", "Japan", "Sør-Korea"]
+["I hvilket land ble regissøren Ingmar Bergman født?", "Sverige", "Spania", "Japan", "Sør-Korea"],
+["Hvilken film vant Oscar for beste film på utdelingen i 1994?", "Schindlers liste", "Ringenes herre – Atter en konge", "Gladiator", "Kongens tale"],
+["Hvilken film vant Oscar for beste film på utdelingen i 1995?", "Forrest Gump", "Gladiator", "The Departed", "Parasitt"],
+["Hvilken film vant Oscar for beste film på utdelingen i 1998?", "Titanic", "Gladiator", "Kongens tale", "Parasitt"],
+["Hvilken film vant Oscar for beste film på utdelingen i 2001?", "Gladiator", "Kongens tale", "Parasitt", "Schindlers liste"],
+["Hvilken film vant Oscar for beste film på utdelingen i 2004?", "Ringenes herre – Atter en konge", "Kongens tale", "Gladiator", "The Departed"],
+["Hvilken film vant Oscar for beste film på utdelingen i 2007?", "The Departed", "Gladiator", "Ringenes herre – Atter en konge", "Kongens tale"],
+["Hvilken film vant Oscar for beste film på utdelingen i 2011?", "Kongens tale", "Ringenes herre – Atter en konge", "Gladiator", "Schindlers liste"],
+["Hvilken film vant Oscar for beste film på utdelingen i 2020?", "Parasitt", "Gladiator", "Ringenes herre – Atter en konge", "Titanic"]
 ],
-"Musikk": [
-// 100 poeng
+"Musikk":[
 ["Hvilket instrument har vanligvis seks strenger og spilles ofte med plekter?", "Gitar", "Fiolin", "Trekkspill", "Ukulele"],
 ["Hvilket instrument har normalt 88 tangenter og hammere som slår på strenger?", "Piano", "Trombone", "Harpe", "Ukulele"],
 ["Hvilket instrument har fire strenger, holdes under haken og er minst i den vanlige strykerfamilien?", "Fiolin", "Piano", "Ukulele", "Harpe"],
@@ -574,16 +513,6 @@ const bank = {
 ["Hvilket instrument har en lang, bevegelig bøyle som kalles sleide?", "Trombone", "Piano", "Trommesett", "Harpe"],
 ["Hvilket instrument er et lite firestrenget instrument fra Hawaii?", "Ukulele", "Harpe", "Gitar", "Trombone"],
 ["Hvilket instrument har strenger spent i en stor trekantet ramme og spilles med fingrene?", "Harpe", "Trommesett", "Ukulele", "Piano"],
-// 200 poeng
-["Hvem ga ut låten «Shape of You»?", "Ed Sheeran", "Lady Gaga", "Miley Cyrus", "Harry Styles"],
-["Hvem ga ut låten «Bad Guy»?", "Billie Eilish", "Taylor Swift", "Harry Styles", "Miley Cyrus"],
-["Hvem ga ut låten «Rolling in the Deep»?", "Adele", "Miley Cyrus", "The Weeknd", "Taylor Swift"],
-["Hvem ga ut låten «Shake It Off»?", "Taylor Swift", "The Weeknd", "Harry Styles", "Billie Eilish"],
-["Hvem ga ut låten «Blinding Lights»?", "The Weeknd", "Lady Gaga", "Billie Eilish", "Adele"],
-["Hvem ga ut låten «Poker Face»?", "Lady Gaga", "Taylor Swift", "Adele", "The Weeknd"],
-["Hvem ga ut låten «As It Was»?", "Harry Styles", "Miley Cyrus", "Billie Eilish", "The Weeknd"],
-["Hvem ga ut låten «Flowers»?", "Miley Cyrus", "Taylor Swift", "The Weeknd", "Lady Gaga"],
-// 300 poeng
 ["Hvilken gruppe ga ut «Bohemian Rhapsody» i originalversjon?", "Queen", "AC/DC", "Nirvana", "a-ha"],
 ["Hvilken gruppe ga ut «Dancing Queen» i originalversjon?", "ABBA", "AC/DC", "Coldplay", "Queen"],
 ["Hvilken gruppe ga ut «Take On Me» i originalversjon?", "a-ha", "Eagles", "Nirvana", "AC/DC"],
@@ -592,7 +521,6 @@ const bank = {
 ["Hvilken gruppe ga ut «Hey Jude» i originalversjon?", "The Beatles", "Eagles", "a-ha", "Nirvana"],
 ["Hvilken gruppe ga ut «Thunderstruck» i originalversjon?", "AC/DC", "ABBA", "The Beatles", "Queen"],
 ["Hvilken gruppe ga ut «Hotel California» i originalversjon?", "Eagles", "Queen", "ABBA", "a-ha"],
-// 400 poeng
 ["Hvilket land kommer bandet U2 fra?", "Irland", "Tyskland", "Colombia", "Italia"],
 ["Hvilket land kommer artisten Björk fra?", "Island", "Sør-Korea", "Tyskland", "Canada"],
 ["Hvilket land kommer gruppen Måneskin fra?", "Italia", "Tyskland", "Canada", "Sverige"],
@@ -601,7 +529,6 @@ const bank = {
 ["Hvilket land kommer DJ-en Avicii fra?", "Sverige", "Italia", "Tyskland", "Island"],
 ["Hvilket land kommer bandet BTS fra?", "Sør-Korea", "Tyskland", "Island", "Colombia"],
 ["Hvilket land kommer sangeren Shakira fra?", "Colombia", "Sør-Korea", "Irland", "Italia"],
-// 500 poeng
 ["Hvem komponerte «De fire årstider»?", "Antonio Vivaldi", "Jean Sibelius", "Claude Debussy", "Ludwig van Beethoven"],
 ["Hvem komponerte operaen «Tryllefløyten»?", "Wolfgang Amadeus Mozart", "Claude Debussy", "Ludwig van Beethoven", "Maurice Ravel"],
 ["Hvem komponerte «Måneskinnssonaten»?", "Ludwig van Beethoven", "Maurice Ravel", "Jean Sibelius", "Igor Stravinskij"],
@@ -609,10 +536,17 @@ const bank = {
 ["Hvem komponerte «Finlandia»?", "Jean Sibelius", "Claude Debussy", "Antonio Vivaldi", "Igor Stravinskij"],
 ["Hvem komponerte «Clair de lune» fra «Suite bergamasque»?", "Claude Debussy", "Ludwig van Beethoven", "Antonio Vivaldi", "Maurice Ravel"],
 ["Hvem komponerte balletten «Vårofferet»?", "Igor Stravinskij", "Johann Strauss den yngre", "Ludwig van Beethoven", "Jean Sibelius"],
-["Hvem komponerte «På den skjønne blå Donau»?", "Johann Strauss den yngre", "Maurice Ravel", "Claude Debussy", "Igor Stravinskij"]
+["Hvem komponerte «På den skjønne blå Donau»?", "Johann Strauss den yngre", "Maurice Ravel", "Claude Debussy", "Igor Stravinskij"],
+["Hvem komponerte operaen «Carmen»?", "Georges Bizet", "Benjamin Britten", "Gioacchino Rossini", "Ludwig van Beethoven"],
+["Hvem komponerte operaen «La traviata»?", "Giuseppe Verdi", "Gioacchino Rossini", "Georges Bizet", "Ludwig van Beethoven"],
+["Hvem komponerte operaen «Tosca»?", "Giacomo Puccini", "Benjamin Britten", "Gioacchino Rossini", "Georges Bizet"],
+["Hvem komponerte operaen «Barbereren i Sevilla»?", "Gioacchino Rossini", "Benjamin Britten", "Richard Wagner", "Ludwig van Beethoven"],
+["Hvem komponerte operaen «Lohengrin»?", "Richard Wagner", "Benjamin Britten", "Ludwig van Beethoven", "Wolfgang Amadeus Mozart"],
+["Hvem komponerte operaen «Don Giovanni»?", "Wolfgang Amadeus Mozart", "Giuseppe Verdi", "Richard Wagner", "Georges Bizet"],
+["Hvem komponerte operaen «Fidelio»?", "Ludwig van Beethoven", "Giacomo Puccini", "Georges Bizet", "Richard Wagner"],
+["Hvem komponerte operaen «Peter Grimes»?", "Benjamin Britten", "Ludwig van Beethoven", "Giuseppe Verdi", "Gioacchino Rossini"]
 ],
-"Dyr": [
-// 100 poeng
+"Dyr":[
 ["Hvilket dyr har en lang snabel og store støttenner?", "Elefant", "Katt", "Baktriakamel", "Sjiraff"],
 ["Hvilket dyr er kjent for svart og hvit pels og spiser bambus?", "Kjempepanda", "Elefant", "Kenguru", "Katt"],
 ["Hvilket dyr har lang hals og flekkete pels på savannen?", "Sjiraff", "Sau", "Elefant", "Baktriakamel"],
@@ -621,16 +555,6 @@ const bank = {
 ["Hvilket dyr har ull og breker?", "Sau", "Katt", "Kjempepanda", "Baktriakamel"],
 ["Hvilket dyr er et lite husdyr som maler og mjauer?", "Katt", "Kenguru", "Sebra", "Kjempepanda"],
 ["Hvilket dyr har to pukler på ryggen?", "Baktriakamel", "Kenguru", "Sebra", "Elefant"],
-// 200 poeng
-["Hva kalles ungen til en hest?", "Føll", "Valp", "Kalv", "Rumpetroll"],
-["Hva kalles ungen til en sau?", "Lam", "Rumpetroll", "Grisunge", "Kylling"],
-["Hva kalles ungen til en geit?", "Kje", "Lam", "Valp", "Grisunge"],
-["Hva kalles ungen til en ku?", "Kalv", "Rumpetroll", "Føll", "Valp"],
-["Hva kalles ungen til en høne?", "Kylling", "Grisunge", "Lam", "Føll"],
-["Hva kalles ungen til en hund?", "Valp", "Lam", "Føll", "Kalv"],
-["Hva kalles ungen til en frosk før den får bein?", "Rumpetroll", "Grisunge", "Valp", "Lam"],
-["Hva kalles ungen til en gris?", "Grisunge", "Føll", "Rumpetroll", "Kylling"],
-// 300 poeng
 ["Hvilket dyr er den raskeste landlevende løperen?", "Gepard", "Flodsvin", "Tiger", "Hvalhai"],
 ["Hvilket dyr er verdens største nålevende fugl?", "Struts", "Gepard", "Sjiraff", "Tiger"],
 ["Hvilket dyr er verdens største nålevende gnager?", "Flodsvin", "Komodovaran", "Sjiraff", "Struts"],
@@ -639,7 +563,6 @@ const bank = {
 ["Hvilket dyr er verdens høyeste nålevende landdyr?", "Sjiraff", "Flodsvin", "Hvalhai", "Tiger"],
 ["Hvilket dyr er den største nålevende øglen?", "Komodovaran", "Keiserpingvin", "Struts", "Flodsvin"],
 ["Hvilket dyr er verdens største nålevende pingvinart?", "Keiserpingvin", "Sjiraff", "Flodsvin", "Hvalhai"],
-// 400 poeng
 ["Hvilken dyregruppe tilhører en blekksprut?", "Bløtdyr", "Amfibier", "Edderkoppdyr", "Pigghuder"],
 ["Hvilken dyregruppe tilhører en sjøstjerne?", "Pigghuder", "Krypdyr", "Bløtdyr", "Krepsdyr"],
 ["Hvilken dyregruppe tilhører en salamander?", "Amfibier", "Krepsdyr", "Bruskfisk", "Pigghuder"],
@@ -648,7 +571,6 @@ const bank = {
 ["Hvilken dyregruppe tilhører en hummer?", "Krepsdyr", "Krypdyr", "Pattedyr", "Bruskfisk"],
 ["Hvilken dyregruppe tilhører en flaggermus?", "Pattedyr", "Amfibier", "Pigghuder", "Bløtdyr"],
 ["Hvilken dyregruppe tilhører en havskilpadde?", "Krypdyr", "Bruskfisk", "Bløtdyr", "Pattedyr"],
-// 500 poeng
 ["Hvilket dyr har en lang spiralformet tann som kan se ut som et horn i Arktis?", "Narhval", "Koala", "Aksolotl", "Spekkhogger"],
 ["Hvilket dyr er et australsk pattedyr som graver og lager terningformet avføring?", "Vombat", "Narhval", "Fennek", "Okapi"],
 ["Hvilket dyr er en meksikansk salamander som normalt beholder ytre gjeller som voksen?", "Aksolotl", "Koala", "Vombat", "Fennek"],
@@ -656,10 +578,17 @@ const bank = {
 ["Hvilket dyr er en afrikansk slektning av sjiraffen med sebrastriper på beina?", "Okapi", "Spekkhogger", "Vombat", "Aksolotl"],
 ["Hvilket dyr har det vitenskapelige navnet Orcinus orca?", "Spekkhogger", "Narhval", "Blåhval", "Knølhval"],
 ["Hvilket dyr er et australsk pungdyr som nesten bare spiser eukalyptusblader?", "Koala", "Skjelldyr", "Narhval", "Okapi"],
-["Hvilket dyr er et lite, langøret hundedyr fra Sahara, også kalt ørkenrev?", "Fennek", "Spekkhogger", "Vombat", "Narhval"]
+["Hvilket dyr er et lite, langøret hundedyr fra Sahara, også kalt ørkenrev?", "Fennek", "Spekkhogger", "Vombat", "Narhval"],
+["Hva heter arten ulv på latin?", "Canis lupus", "Alces alces", "Cervus elaphus", "Rangifer tarandus"],
+["Hva heter arten rødrev på latin?", "Vulpes vulpes", "Cervus elaphus", "Ursus arctos", "Canis lupus"],
+["Hva heter arten brunbjørn på latin?", "Ursus arctos", "Cervus elaphus", "Rangifer tarandus", "Capreolus capreolus"],
+["Hva heter arten jerv på latin?", "Gulo gulo", "Capreolus capreolus", "Cervus elaphus", "Ursus arctos"],
+["Hva heter arten elg på latin?", "Alces alces", "Gulo gulo", "Capreolus capreolus", "Rangifer tarandus"],
+["Hva heter arten rein på latin?", "Rangifer tarandus", "Gulo gulo", "Ursus arctos", "Alces alces"],
+["Hva heter arten rådyr på latin?", "Capreolus capreolus", "Vulpes vulpes", "Gulo gulo", "Alces alces"],
+["Hva heter arten hjort på latin?", "Cervus elaphus", "Capreolus capreolus", "Ursus arctos", "Rangifer tarandus"]
 ],
-"Fotball": [
-// 100 poeng
+"Fotball":[
 ["Hvilken kroppsdel er det normalt forbudt for en utespiller å bruke med vilje for å spille ballen?", "Hånden", "Hodet", "Brystet", "Kneet"],
 ["Hvilket kort gir direkte utvisning?", "Rødt", "Gult", "Grønt", "Hvitt"],
 ["Hva kalles spilleren som vokter målet?", "Keeper", "Spiss", "Ving", "Midtstopper"],
@@ -668,16 +597,6 @@ const bank = {
 ["Hva starter kampen med på midtpunktet?", "Avspark", "Straffespark", "Hjørnespark", "Innkast"],
 ["Hva kalles det når ballen går i eget mål og scoringen føres på en forsvarer?", "Selvmål", "Frispark", "Målspark", "Utligning"],
 ["Hva får motstanderen når en spiller sparker ballen helt over sidelinjen langs banen?", "Innkast", "Straffe", "Hjørnespark", "Målspark"],
-// 200 poeng
-["Hvilket landslag har Erling Braut Haaland spilt for på seniornivå?", "Norge", "England", "Egypt", "Argentina"],
-["Hvilket landslag har Lionel Messi spilt for på seniornivå?", "Argentina", "Frankrike", "Portugal", "Egypt"],
-["Hvilket landslag har Cristiano Ronaldo spilt for på seniornivå?", "Portugal", "England", "Egypt", "Brasil"],
-["Hvilket landslag har Kylian Mbappé spilt for på seniornivå?", "Frankrike", "Sverige", "Egypt", "Argentina"],
-["Hvilket landslag har Neymar spilt for på seniornivå?", "Brasil", "England", "Egypt", "Argentina"],
-["Hvilket landslag har Harry Kane spilt for på seniornivå?", "England", "Sverige", "Norge", "Egypt"],
-["Hvilket landslag har Zlatan Ibrahimović spilt for på seniornivå?", "Sverige", "Egypt", "Portugal", "England"],
-["Hvilket landslag har Mohamed Salah spilt for på seniornivå?", "Egypt", "Argentina", "Sverige", "England"],
-// 300 poeng
 ["Hvilken klubb spiller hjemmekampene sine på Anfield?", "Liverpool", "Chelsea", "Manchester United", "Arsenal"],
 ["Hvilken klubb spiller hjemmekampene sine på Emirates Stadium?", "Arsenal", "Manchester United", "Bayern München", "Chelsea"],
 ["Hvilken klubb spiller hjemmekampene sine på Old Trafford?", "Manchester United", "Real Madrid", "Bayern München", "Arsenal"],
@@ -686,7 +605,6 @@ const bank = {
 ["Hvilken klubb spiller hjemmekampene sine på Signal Iduna Park?", "Borussia Dortmund", "Manchester City", "Chelsea", "Real Madrid"],
 ["Hvilken klubb spiller hjemmekampene sine på Allianz Arena i München?", "Bayern München", "Chelsea", "Manchester United", "Manchester City"],
 ["Hvilken klubb spiller hjemmekampene sine på Etihad Stadium i England?", "Manchester City", "Real Madrid", "Chelsea", "Borussia Dortmund"],
-// 400 poeng
 ["Hvilket land vant fotball-VM for menn i 1998?", "Frankrike", "Brasil", "Spania", "Uruguay"],
 ["Hvilket land arrangerte fotball-VM for menn sammen med Japan i 2002?", "Sør-Korea", "Kina", "Thailand", "Australia"],
 ["Hvilket land vant fotball-VM for menn i 2006?", "Italia", "Tyskland", "England", "Spania"],
@@ -695,7 +613,6 @@ const bank = {
 ["Hvilket land tapte VM-finalen for menn mot Argentina på straffer i 2022?", "Frankrike", "Brasil", "Nederland", "Kroatia"],
 ["Hvilket land vant fotball-VM for menn i 1966?", "England", "Spania", "Tyskland", "Brasil"],
 ["Hva kalles den brasilianske stadionen der Uruguay slo Brasil i den avgjørende kampen i 1950?", "Maracanã", "Wembley", "San Siro", "Azteca"],
-// 500 poeng
 ["Hvilket land vant fotball-EM for menn i 1992?", "Danmark", "Spania", "Tsjekkoslovakia", "Italia"],
 ["Hvilket land vant fotball-EM for menn i 2004?", "Hellas", "Italia", "Nederland", "Tsjekkoslovakia"],
 ["Hvilken nederlender scoret på en berømt volley i EM-finalen i 1988?", "Marco van Basten", "Ruud Gullit", "Frank Rijkaard", "Ronald Koeman"],
@@ -703,10 +620,17 @@ const bank = {
 ["Hvilket land vant fotball-EM for menn i 2016?", "Portugal", "Hellas", "Nederland", "Danmark"],
 ["Hvem scoret ni mål for Frankrike under fotball-EM for menn i 1984?", "Michel Platini", "Zinédine Zidane", "Thierry Henry", "Didier Deschamps"],
 ["Hvilket land vant fotball-EM for menn i 1968?", "Italia", "Spania", "Portugal", "Frankrike"],
-["Hvilket landslag vant det første europamesterskapet i fotball for menn i 1960?", "Sovjetunionen", "Spania", "Jugoslavia", "Frankrike"]
+["Hvilket landslag vant det første europamesterskapet i fotball for menn i 1960?", "Sovjetunionen", "Spania", "Jugoslavia", "Frankrike"],
+["Hvilket lag tapte mot Borussia Dortmund i Champions League-finalen for menn i 1997?", "Juventus", "Monaco", "Bayern München", "Liverpool"],
+["Hvilket lag tapte mot Manchester United i Champions League-finalen for menn i 1999?", "Bayern München", "Juventus", "Liverpool", "Arsenal"],
+["Hvilket lag tapte mot Porto i Champions League-finalen for menn i 2004?", "Monaco", "Real Madrid", "Manchester United", "Arsenal"],
+["Hvilket lag tapte mot Liverpool i Champions League-finalen for menn i 2005?", "Milan", "Arsenal", "Monaco", "Porto"],
+["Hvilket lag tapte mot Inter i Champions League-finalen for menn i 2010?", "Bayern München", "Liverpool", "Monaco", "Milan"],
+["Hvilket lag tapte mot Chelsea i Champions League-finalen for menn i 2012?", "Bayern München", "Real Madrid", "Arsenal", "Borussia Dortmund"],
+["Hvilket lag tapte mot Bayern München i Champions League-finalen for menn i 2013?", "Borussia Dortmund", "Chelsea", "Monaco", "Liverpool"],
+["Hvilket lag tapte mot Barcelona i Champions League-finalen for menn i 2015?", "Juventus", "Manchester United", "Bayern München", "Porto"]
 ],
-"Spill": [
-// 100 poeng
+"Spill":[
 ["I hvilket spill flytter du løpere, tårn og springere?", "Sjakk", "Scrabble", "Fire på rad", "Jenga"],
 ["I hvilket spill skal du kjøpe gater og kreve inn leie?", "Monopol", "Scrabble", "Yatzy", "Fire på rad"],
 ["I hvilket spill forsøker du å få fem like med terninger?", "Yatzy", "Jenga", "Monopol", "Ludo"],
@@ -715,16 +639,6 @@ const bank = {
 ["I hvilket spill prøver du å få fire brikker på rad i et loddrett stativ?", "Fire på rad", "Monopol", "Uno", "Ludo"],
 ["I hvilket spill sender du brikker fra en base i ett av fire hjørner rundt brettet til mål?", "Ludo", "Uno", "Jenga", "Scrabble"],
 ["I hvilket spill roper du vanligvis spillets navn når du har ett kort igjen?", "Uno", "Monopol", "Yatzy", "Sjakk"],
-// 200 poeng
-["Hvor mange felter er det på et vanlig sjakkbrett?", "64", "16", "5", "52"],
-["Hvor mange kort er det i en standard kortstokk uten jokere?", "52", "9", "6", "16"],
-["Hvor mange sider har en vanlig terning?", "6", "9", "8", "64"],
-["Hvor mange konger er det i en vanlig kortstokk?", "4", "16", "8", "5"],
-["Hvor mange bønder starter hver spiller med i sjakk?", "8", "64", "52", "9"],
-["Hvor mange terninger bruker man i vanlig skandinavisk Yatzy?", "5", "16", "9", "64"],
-["Hvor mange ruter er det i et klassisk tre på rad-brett?", "9", "4", "5", "64"],
-["Hvor mange brikker starter hver spiller med i sjakk?", "16", "9", "5", "8"],
-// 300 poeng
 ["I hvilket spill leter du etter en morder, et våpen og et rom?", "Cluedo", "Carcassonne", "Ticket to Ride", "Catan"],
 ["I hvilket spill bygger du togruter mellom byer med fargede vognkort?", "Ticket to Ride", "Minecraft", "Catan", "Tetris"],
 ["I hvilket spill samler du blant annet murstein, ull og korn for å bygge bosetninger?", "Catan", "Ticket to Ride", "Carcassonne", "Domino"],
@@ -733,7 +647,6 @@ const bank = {
 ["I hvilket spill kan du møte en grønn og eksplosiv «creeper»?", "Minecraft", "Senk slagskip", "Cluedo", "Catan"],
 ["I hvilket spill prøver du å senke motstanderens skjulte flåte?", "Senk slagskip", "Catan", "Cluedo", "Domino"],
 ["I hvilket spill legger du brikker med prikker mot like mange prikker i en kjede?", "Domino", "Senk slagskip", "Tetris", "Minecraft"],
-// 400 poeng
 ["Hva kalles det i sjakk når kongen er truet og ikke kan reddes?", "Sjakk matt", "Rokade", "Forvandling", "Patt"],
 ["Hva kalles det i sjakk når spilleren i trekket ikke er i sjakk, men mangler lovlige trekk?", "Patt", "Sjakk matt", "Remis", "Forvandling"],
 ["Hva kalles det i sjakk når kongen og tårnet flyttes i samme trekk?", "Rokade", "Gaffel", "Sjakk matt", "Remis"],
@@ -742,7 +655,6 @@ const bank = {
 ["Hva kalles det i sjakk når én brikke angriper to fiendtlige brikker samtidig i et dobbeltangrep?", "Gaffel", "Forvandling", "Remis", "Patt"],
 ["Hva kalles det i sjakk når en brikke ikke kan flytte fordi den da ville blottlegge egen konge?", "Absolutt binding", "Sjakk matt", "Gaffel", "Rokade"],
 ["Hva kalles det i sjakk når partiet ender uavgjort, uansett årsak?", "Remis", "Forvandling", "Sjakk matt", "En passant"],
-// 500 poeng
 ["Hva kalles pokerhånden med fire konger og en nier?", "Fire like", "Fullt hus", "Tre like", "Straight"],
 ["Hva kalles pokerhånden med tre damer og to sjuere?", "Fullt hus", "Ett par", "Fire like", "Straight flush"],
 ["Hva kalles pokerhånden med fem kort i hjerter med verdiene 2, 4, 6, 8 og 10?", "Flush", "Fire like", "Ett par", "Fullt hus"],
@@ -750,10 +662,17 @@ const bank = {
 ["Hva er den høyest rangerte pokerhånden med 8, 9, 10, knekt og dame i spar?", "Straight flush", "Flush", "Tre like", "Ett par"],
 ["Hva kalles pokerhånden med to ess, to tiere og en knekt?", "To par", "Fire like", "Fullt hus", "Straight"],
 ["Hva kalles pokerhånden med tre åttere, en firer og en toer?", "Tre like", "Ett par", "To par", "Flush"],
-["Hva kalles pokerhånden med to seksere, en konge, en nier og en treer?", "Ett par", "Flush", "Fire like", "Fullt hus"]
+["Hva kalles pokerhånden med to seksere, en konge, en nier og en treer?", "Ett par", "Flush", "Fire like", "Fullt hus"],
+["Hvor mange ulike førstetrekk har hvit fra startstillingen i sjakk?", "20", "22", "19", "18"],
+["Hvor mange felter totalt angriper en springer fra d4 på et tomt sjakkbrett?", "8", "10", "7", "6"],
+["Hvor mange felter totalt angriper et tårn fra d4 på et ellers tomt brett?", "14", "16", "13", "12"],
+["Hvor mange felter totalt angriper en løper fra d4 på et ellers tomt brett?", "13", "11", "15", "12"],
+["Hvor mange felter totalt angriper en dronning fra d4 på et ellers tomt brett?", "27", "25", "29", "26"],
+["Hvor mange svar har svart etter 1. e4 i sjakk?", "20", "19", "22", "18"],
+["Hvor mange lovlige trekk har en konge i et hjørne på et ellers tomt brett?", "3", "4", "5", "1"],
+["Hvor mange ulike typer brikker kan en bonde forvandles til i sjakk?", "4", "5", "3", "2"]
 ],
-"Språk": [
-// 100 poeng
+"Språk":[
 ["Hva betyr det engelske ordet «snow» på norsk?", "Snø", "Gave", "Bjelle", "Tre"],
 ["Hva betyr det engelske ordet «gift» på norsk?", "Gave", "Stjerne", "Snø", "Hjerte"],
 ["Hva betyr det engelske ordet «tree» på norsk?", "Tre", "Gave", "Bjelle", "Lys"],
@@ -762,16 +681,6 @@ const bank = {
 ["Hva betyr det engelske ordet «candle» på norsk?", "Lys", "Vinter", "Bjelle", "Gave"],
 ["Hva betyr det engelske ordet «bell» på norsk?", "Bjelle", "Tre", "Lys", "Vinter"],
 ["Hva betyr det engelske ordet «winter» på norsk?", "Vinter", "Lys", "Gave", "Bjelle"],
-// 200 poeng
-["Hvilket språk er «bonjour» en vanlig hilsen på?", "Fransk", "Japansk", "Polsk", "Portugisisk"],
-["Hvilket språk er «hola» en vanlig hilsen på?", "Spansk", "Italiensk", "Finsk", "Tysk"],
-["Hvilket språk er «hallo, guten Tag» en vanlig hilsen på?", "Tysk", "Spansk", "Portugisisk", "Italiensk"],
-["Hvilket språk er «ciao» en vanlig hilsen på?", "Italiensk", "Fransk", "Portugisisk", "Spansk"],
-["Hvilket språk er «konnichiwa» en vanlig hilsen på?", "Japansk", "Spansk", "Fransk", "Polsk"],
-["Hvilket språk er «hei, hyvää päivää» en vanlig hilsen på?", "Finsk", "Portugisisk", "Spansk", "Italiensk"],
-["Hvilket språk er «dzień dobry» en vanlig hilsen på?", "Polsk", "Spansk", "Italiensk", "Portugisisk"],
-["Hvilket språk er «olá» en vanlig hilsen på?", "Portugisisk", "Fransk", "Finsk", "Polsk"],
-// 300 poeng
 ["Hvilken ordklasse tilhører «grønne» i «Det grønne lyset blinker»?", "Adjektiv", "Konjunksjon", "Preposisjon", "Substantiv"],
 ["Hvilken ordklasse tilhører «kanel» i «Vi trenger kanel til grøten»?", "Substantiv", "Preposisjon", "Verb", "Adverb"],
 ["Hvilken ordklasse tilhører «danser» i «Alle danser rundt treet»?", "Verb", "Preposisjon", "Substantiv", "Konjunksjon"],
@@ -780,7 +689,6 @@ const bank = {
 ["Hvilken ordklasse tilhører «aldri» i «Han kommer aldri for sent»?", "Adverb", "Substantiv", "Preposisjon", "Adjektiv"],
 ["Hvilken ordklasse tilhører «fant» i «Vi fant mandelen»?", "Verb", "Preposisjon", "Substantiv", "Adjektiv"],
 ["Hvilken ordklasse tilhører «sneen» i «Sporene i sneen forsvant»?", "Substantiv", "Adverb", "Preposisjon", "Verb"],
-// 400 poeng
 ["Hva betyr uttrykket «å kaste inn håndkleet»?", "Å gi opp", "Å følge etter en som har prestert svært godt", "Å være involvert", "Å løpe av gårde"],
 ["Hva betyr uttrykket «å snakke rett fra leveren»?", "Å si sin mening rett ut", "Å ta grundig feil", "Å unngå hovedsaken", "Å være involvert"],
 ["Hva betyr uttrykket «å ha en finger med i spillet»?", "Å være involvert", "Å gi opp", "Å følge etter en som har prestert svært godt", "Å ta grundig feil"],
@@ -789,7 +697,6 @@ const bank = {
 ["Hva betyr uttrykket «å ta beina på nakken»?", "Å løpe av gårde", "Å si sin mening rett ut", "Å gi opp", "Å være involvert"],
 ["Hva betyr uttrykket «å gå rundt grøten»?", "Å unngå hovedsaken", "Å løpe av gårde", "Å kjøpe noe uten å undersøke det først", "Å gi opp"],
 ["Hva betyr uttrykket «å være på bærtur»?", "Å ta grundig feil", "Å kjøpe noe uten å undersøke det først", "Å løpe av gårde", "Å unngå hovedsaken"],
-// 500 poeng
 ["Hva kalles et ord som leses likt begge veier, som «radar»?", "Palindrom", "Onomatopoetikon", "Synonym", "Allitterasjon"],
 ["Hva kalles et nytt ord dannet ved å stokke bokstavene i et annet ord?", "Anagram", "Hyperbol", "Antonym", "Synonym"],
 ["Hva kalles et ord med motsatt betydning av et annet?", "Antonym", "Hyperbol", "Allitterasjon", "Synonym"],
@@ -797,10 +704,17 @@ const bank = {
 ["Hva kalles en språklig overdrivelse som «jeg har ventet i tusen år»?", "Hyperbol", "Anagram", "Synonym", "Palindrom"],
 ["Hva kalles et ord som etterligner en lyd, som «mjau»?", "Onomatopoetikon", "Synonym", "Palindrom", "Antonym"],
 ["Hva kalles gjentakelse av samme begynnelseslyd i ord som står nær hverandre?", "Allitterasjon", "Antonym", "Hyperbol", "Anagram"],
-["Hva kalles en mildere omskriving som «sovne inn» for å dø?", "Eufemisme", "Antonym", "Onomatopoetikon", "Allitterasjon"]
+["Hva kalles en mildere omskriving som «sovne inn» for å dø?", "Eufemisme", "Antonym", "Onomatopoetikon", "Allitterasjon"],
+["Hvilket språk er opphavet til ordet «smørgåsbord»?", "Svensk", "Sanskrit", "Japansk", "Finsk"],
+["Hvilket språk er opphavet til ordet «robot»?", "Tsjekkisk", "Italiensk", "Svensk", "Norrønt"],
+["Hvilket språk er opphavet til ordet «karaoke»?", "Japansk", "Finsk", "Arabisk", "Svensk"],
+["Hvilket språk er det direkte opphavet til det moderne norske ordet «fjord»?", "Norrønt", "Sanskrit", "Svensk", "Finsk"],
+["Hvilket språk er opphavet til ordet «sauna»?", "Finsk", "Italiensk", "Sanskrit", "Japansk"],
+["Hvilket språk er opphavet til ordet «algebra»?", "Arabisk", "Japansk", "Norrønt", "Svensk"],
+["Hvilket språk er opphavet til ordet «yoga»?", "Sanskrit", "Norrønt", "Svensk", "Finsk"],
+["Hvilket språk er opphavet til ordet «paparazzi»?", "Italiensk", "Arabisk", "Japansk", "Norrønt"]
 ],
-"Kroppen": [
-// 100 poeng
+"Kroppen":[
 ["Hvilken kroppsdel bruker du først og fremst til å se?", "Øynene", "Ørene", "Foten", "Fingrene"],
 ["Hvilken kroppsdel bruker du først og fremst til å høre?", "Ørene", "Tungen", "Foten", "Øynene"],
 ["Hvilken kroppsdel bruker du først og fremst til å lukte?", "Nesen", "Tennene", "Øynene", "Foten"],
@@ -809,16 +723,6 @@ const bank = {
 ["Hvilken kroppsdel bruker du først og fremst til å blunke?", "Øyelokkene", "Foten", "Tungen", "Tennene"],
 ["Hvilken kroppsdel bruker du først og fremst til å gripe en blyant?", "Fingrene", "Ørene", "Foten", "Tennene"],
 ["Hvilken kroppsdel bruker du først og fremst til å sparke en fotball?", "Foten", "Nesen", "Fingrene", "Øyelokkene"],
-// 200 poeng
-["Hvilket organ pumper blod gjennom kroppen?", "Hjertet", "Galleblæren", "Hjernen", "Magesekken"],
-["Hvilket organ styrer blant annet tanker og hukommelse?", "Hjernen", "Leveren", "Galleblæren", "Bukspyttkjertelen"],
-["Hvilket organ dekker utsiden av kroppen og beskytter oss mot omgivelsene?", "Huden", "Hjertet", "Leveren", "Urinblæren"],
-["Hvilket organ lagrer urin før vi går på do?", "Urinblæren", "Huden", "Bukspyttkjertelen", "Leveren"],
-["Hvilket organ inneholder magesyre?", "Magesekken", "Galleblæren", "Bukspyttkjertelen", "Leveren"],
-["Hvilket organ lager galle?", "Leveren", "Hjertet", "Bukspyttkjertelen", "Hjernen"],
-["Hvilket organ lagrer galle?", "Galleblæren", "Leveren", "Hjertet", "Magesekken"],
-["Hvilket organ produserer insulin?", "Bukspyttkjertelen", "Urinblæren", "Huden", "Magesekken"],
-// 300 poeng
 ["Hva heter kroppens lengste knokkel?", "Lårbeinet", "Skinnebeinet", "Brystbeinet", "Kragebeinet"],
 ["Hva heter skjelettdelen som omslutter og beskytter hjernen?", "Hodeskallen", "Kragebeinet", "Skulderbladet", "Skinnebeinet"],
 ["Hva heter den lille knokkelen foran kneleddet?", "Kneskålen", "Skinnebeinet", "Underkjeven", "Skulderbladet"],
@@ -827,7 +731,6 @@ const bank = {
 ["Hva heter knokkelen som forbinder brystbeinet og skulderbladet?", "Kragebeinet", "Kneskålen", "Brystbeinet", "Lårbeinet"],
 ["Hva heter den brede, flate knokkelen bak på skulderen?", "Skulderbladet", "Kneskålen", "Hodeskallen", "Brystbeinet"],
 ["Hva heter den største av de to knoklene i leggen?", "Skinnebeinet", "Skulderbladet", "Kragebeinet", "Underkjeven"],
-// 400 poeng
 ["Hva er den viktigste oppgaven til røde blodceller?", "Å frakte oksygen", "Å forsvare kroppen mot smittestoffer", "Å fokusere lys på netthinnen", "Å hjelpe oss med å puste"],
 ["Hva er den viktigste oppgaven til hvite blodceller?", "Å forsvare kroppen mot smittestoffer", "Å registrere hodets bevegelser og stilling", "Å ta opp næringsstoffer", "Å hjelpe oss med å puste"],
 ["Hva er den viktigste oppgaven til blodplater?", "Å bidra til å stanse blødninger", "Å registrere hodets bevegelser og stilling", "Å frakte oksygen", "Å hjelpe oss med å puste"],
@@ -836,7 +739,6 @@ const bank = {
 ["Hva er den viktigste oppgaven til mellomgulvet?", "Å hjelpe oss med å puste", "Å ta opp næringsstoffer", "Å fokusere lys på netthinnen", "Å filtrere blod og danne urin"],
 ["Hva er den viktigste oppgaven til tynntarmen?", "Å ta opp næringsstoffer", "Å hjelpe oss med å puste", "Å bidra til å stanse blødninger", "Å registrere hodets bevegelser og stilling"],
 ["Hva er den viktigste oppgaven til balanseorganet i det indre øret?", "Å registrere hodets bevegelser og stilling", "Å filtrere blod og danne urin", "Å frakte oksygen", "Å hjelpe oss med å puste"],
-// 500 poeng
 ["Hvilken kroppsdel heter «femur» på latin?", "Lårbeinet", "Kragebeinet", "Overarmsbeinet", "Skinnebeinet"],
 ["Hvilken kroppsdel heter «patella» på latin?", "Kneskålen", "Kragebeinet", "Brystbeinet", "Skinnebeinet"],
 ["Hvilken kroppsdel heter «clavicula» på latin?", "Kragebeinet", "Skinnebeinet", "Brystbeinet", "Lårbeinet"],
@@ -844,10 +746,17 @@ const bank = {
 ["Hvilken kroppsdel heter «sternum» på latin?", "Brystbeinet", "Lårbeinet", "Overarmsbeinet", "Kragebeinet"],
 ["Hvilken kroppsdel heter «humerus» på latin?", "Overarmsbeinet", "Kragebeinet", "Kneskålen", "Brystbeinet"],
 ["Hvilken kroppsdel heter «tibia» på latin?", "Skinnebeinet", "Leggbeinet", "Overarmsbeinet", "Brystbeinet"],
-["Hvilken knokkel er fibula?", "Den tynne knokkelen på utsiden av leggen", "Lårbeinet", "Kneskålen", "Kragebeinet"]
+["Hvilken knokkel er fibula?", "Den tynne knokkelen på utsiden av leggen", "Lårbeinet", "Kneskålen", "Kragebeinet"],
+["Hvilket vitamin kalles også tiamin?", "B1", "B2", "B12", "B3"],
+["Hvilket vitamin kalles også riboflavin?", "B2", "B3", "B9", "B1"],
+["Hvilket vitamin kalles også niacin?", "B3", "B5", "B1", "B9"],
+["Hvilket vitamin kalles også pantotensyre?", "B5", "B3", "B9", "B2"],
+["Hvilket vitamin kalles også pyridoksin?", "B6", "B9", "B1", "B3"],
+["Hvilket vitamin kalles også biotin?", "B7", "B3", "B1", "B6"],
+["Hvilket vitamin kalles også folat?", "B9", "B6", "B2", "B7"],
+["Hvilket vitamin kalles også kobalamin?", "B12", "B2", "B6", "B9"]
 ],
-"Teknologi": [
-// 100 poeng
+"Teknologi":[
 ["Hva bruker man vanligvis for å skrive bokstaver på en stasjonær PC?", "Tastatur", "Lader", "Mikrofon", "Webkamera"],
 ["Hva bruker man vanligvis for å flytte musepekeren med en enhet som glir på bordet?", "Datamus", "Tastatur", "Projektor", "Lader"],
 ["Hva kalles enheten som gjør lydbølger fra stemmen din om til et elektrisk signal?", "Mikrofon", "Tastatur", "Projektor", "Datamus"],
@@ -856,16 +765,6 @@ const bank = {
 ["Hva bruker man vanligvis for å lytte til lyd uten å forstyrre andre?", "Hodetelefoner", "Webkamera", "Tastatur", "Projektor"],
 ["Hva bruker man vanligvis for å vise en film på en stor, hvit vegg?", "Projektor", "Hodetelefoner", "Tastatur", "Webkamera"],
 ["Hva bruker man vanligvis for å lade opp mobilbatteriet fra en stikkontakt?", "Lader", "Hodetelefoner", "Mikrofon", "Datamus"],
-// 200 poeng
-["Hvilket selskap står bak iPhone?", "Apple", "Nintendo", "Sony", "Samsung"],
-["Hvilket selskap står bak Windows?", "Microsoft", "OpenAI", "Nintendo", "Samsung"],
-["Hvilket selskap står bak PlayStation?", "Sony", "Amazon", "Google", "Nintendo"],
-["Hvilket selskap står bak spillkonsollen Switch?", "Nintendo", "Amazon", "OpenAI", "Apple"],
-["Hvilket selskap står bak Galaxy S-serien?", "Samsung", "Apple", "Nintendo", "Amazon"],
-["Hvilket selskap står bak nettleseren Chrome?", "Google", "Sony", "Amazon", "Microsoft"],
-["Hvilket selskap står bak ChatGPT?", "OpenAI", "Apple", "Google", "Samsung"],
-["Hvilket selskap står bak lesebrettet Kindle?", "Amazon", "Samsung", "Apple", "Nintendo"],
-// 300 poeng
 ["Hva står CPU for i datasammenheng?", "Central Processing Unit", "Central Program Unit", "Computer Processing Utility", "Core Processing User"],
 ["Hva står RAM for i datasammenheng?", "Random Access Memory", "Rapid Access Module", "Read Active Memory", "Random Archive Mode"],
 ["Hva står USB for i datasammenheng?", "Universal Serial Bus", "Universal Storage Block", "Unified System Bus", "User Signal Board"],
@@ -874,27 +773,32 @@ const bank = {
 ["Hva står PDF for i datasammenheng?", "Portable Document Format", "Print Data File", "Portable Design Form", "Public Document Folder"],
 ["Hva står GPS for i datasammenheng?", "Global Positioning System", "Global Planning Service", "Geographic Position Signal", "Global Position Standard"],
 ["Hva står SSD for i datasammenheng?", "Solid State Drive", "System Storage Device", "Static Software Disk", "Serial State Drive"],
-// 400 poeng
-["Hvilken av disse filtypene er laget for komprimerte fotografier?", ".jpg", ".mp3", ".txt", ".wav"],
-["Hvilken filendelse brukes vanligvis til komprimert musikk?", ".mp3", ".xlsx", ".svg", ".jpg"],
-["Hvilken filendelse er vanlig for en nettside som kan åpnes direkte i nettleseren?", ".html", ".mp3", ".xlsx", ".zip"],
-["Hvilken filendelse bruker en moderne Excel-arbeidsbok uten makroer?", ".xlsx", ".py", ".jpg", ".pdf"],
-["Hvilken filendelse brukes for et komprimert arkiv med flere filer?", ".zip", ".xlsx", ".py", ".jpg"],
-["Hvilken filtype kan lagre skalerbar vektorgrafikk basert på XML?", ".svg", ".jpg", ".py", ".zip"],
-["Hvilken filendelse har en vanlig kildefil i Python?", ".py", ".zip", ".html", ".xlsx"],
-["Hvilken filendelse brukes til dokumenter som skal beholde sideoppsettet på tvers av maskiner?", ".pdf", ".wav", ".mp3", ".zip"],
-// 500 poeng
-["Hvem fant opp World Wide Web ved CERN?", "Tim Berners-Lee", "Bjarne Stroustrup", "Bill Gates", "Dennis Ritchie"],
-["Hvem utviklet operativsystemkjernen Linux?", "Linus Torvalds", "Charles Babbage", "Ada Lovelace", "Bjarne Stroustrup"],
-["Hvem skapte programmeringsspråket Python?", "Guido van Rossum", "Tim Berners-Lee", "Dennis Ritchie", "Bjarne Stroustrup"],
-["Hvem skrev noter om den analytiske maskinen og en metode for å beregne Bernoulli-tall?", "Ada Lovelace", "Linus Torvalds", "Dennis Ritchie", "Charles Babbage"],
-["Hvem designet den analytiske maskinen på 1800-tallet?", "Charles Babbage", "Bill Gates", "Linus Torvalds", "Ada Lovelace"],
-["Hvem var med på å grunnlegge Microsoft sammen med Paul Allen?", "Bill Gates", "Ada Lovelace", "Bjarne Stroustrup", "Linus Torvalds"],
+["Hva heter Apples funksjon for å sende filer direkte mellom to iPhoner i nærheten?", "AirDrop", "AirPlay", "FaceTime", "iCloud Drive"],
+["Hva slags data lagres i en WAV-fil?", "Lyd", "Regneark", "Skrifttyper", "Vektorgrafikk"],
+["Hva brukes CSS først og fremst til på en nettside?", "Utseende og layout", "Lagring av data", "Domeneregistrering", "Videokomprimering"],
+["Hva skiller CSV fra et vanlig Excel-arbeidsark?", "Verdiene lagres som ren tekst", "Filen krever alltid Excel", "Filen inneholder flere ark", "Alle verdier må være heltall"],
+["Hvilket bildeformat har vanligvis tapsfri komprimering og støtter gjennomsiktighet?", "PNG", "JPEG", "MPEG-4", "MP3"],
+["Hvilket format beskriver et bilde med geometriske figurer i XML?", "SVG", "TIFF", "PNG", "GIF"],
+["Hva er verdien av 17 % 5 i Python?", "2", "3", "3,4", "12"],
+["Hva kalles det lille minnet i en prosessor som gir rask tilgang til ofte brukte data?", "Hurtigbuffer", "SSD", "Optisk minne", "Virtuell disk"],
+["Hvem oppfant World Wide Web ved CERN?", "Tim Berners-Lee", "Vint Cerf", "Robert Kahn", "Alan Kay"],
+["Hvem skapte Linux-kjernen?", "Linus Torvalds", "Ken Thompson", "Richard Stallman", "Dennis Ritchie"],
+["Hvem utviklet Python?", "Guido van Rossum", "James Gosling", "Brendan Eich", "Anders Hejlsberg"],
+["Hvem skrev en algoritme for Bernoulli-tall til Babbages analytiske maskin?", "Ada Lovelace", "Grace Hopper", "Hedy Lamarr", "Katherine Johnson"],
+["Hvem konstruerte tegningene til differansemaskinen på 1800-tallet?", "Charles Babbage", "Alan Turing", "George Boole", "Gottfried Leibniz"],
+["Hvem skapte programmeringsspråket Java ved Sun Microsystems?", "James Gosling", "Brendan Eich", "Ken Thompson", "John McCarthy"],
 ["Hvem utviklet programmeringsspråket C ved Bell Labs?", "Dennis Ritchie", "Linus Torvalds", "Charles Babbage", "Tim Berners-Lee"],
-["Hvem skapte programmeringsspråket C++?", "Bjarne Stroustrup", "Linus Torvalds", "Charles Babbage", "Bill Gates"]
+["Hvem skapte programmeringsspråket C++?", "Bjarne Stroustrup", "Linus Torvalds", "Charles Babbage", "Bill Gates"],
+["Hva er den desimale verdien av det binære tallet 101101?", "45", "43", "51", "53"],
+["Hva er den desimale verdien av det binære tallet 110110?", "54", "43", "51", "53"],
+["Hva er den desimale verdien av det binære tallet 101011?", "43", "54", "53", "57"],
+["Hva er den desimale verdien av det binære tallet 111001?", "57", "53", "39", "46"],
+["Hva er den desimale verdien av det binære tallet 100111?", "39", "53", "57", "43"],
+["Hva er den desimale verdien av det binære tallet 110011?", "51", "39", "45", "46"],
+["Hva er den desimale verdien av det binære tallet 101110?", "46", "39", "53", "54"],
+["Hva er den desimale verdien av det binære tallet 110101?", "53", "57", "46", "45"]
 ],
-"Tall og logikk": [
-// 100 poeng
+"Tall og logikk":[
 ["Hva er 7 + 8?", "15", "20", "21", "18"],
 ["Hva er 20 − 9?", "11", "20", "12", "18"],
 ["Hva er 4 × 5?", "20", "15", "6", "11"],
@@ -903,34 +807,22 @@ const bank = {
 ["Hva er dobbelt så mye som 9?", "18", "15", "25", "21"],
 ["Hva er 3 × 7?", "21", "15", "6", "18"],
 ["Hva er 100 − 75?", "25", "11", "15", "6"],
-// 200 poeng
-["Hvilket tall kommer etter 2, 5, 8, 11 når mønsteret fortsetter med samme differanse?", "14", "12", "15", "17"],
-["Hva er tallet hvis det dobbelte av det pluss 6 er 66?", "30", "33", "36", "28"],
-["Hvilket tall kommer etter 4, 10, 16, 22 når mønsteret fortsetter med samme differanse?", "28", "26", "29", "31"],
-["Hvilket tall kommer etter 1, 8, 15, 22 når mønsteret fortsetter med samme differanse?", "29", "27", "30", "32"],
-["Hvilket tall kommer etter 60, 51, 42, 33 når mønsteret fortsetter med samme differanse?", "24", "22", "25", "27"],
-["Hvilket tall kommer etter 11, 15, 19, 23 når mønsteret fortsetter med samme differanse?", "27", "25", "28", "30"],
-["Hvilket tall kommer etter 3, 11, 19, 27 når mønsteret fortsetter med samme differanse?", "35", "33", "36", "38"],
-["En halvtime er hvor mange sekunder?", "1 800", "300", "3 600", "1 200"],
-// 300 poeng
-["Hvor mye er 15 % av 200?", "30", "72", "40", "25"],
-["Du kjøper en gave til 160 kr og får 25 % rabatt. Hvor mange kroner sparer du?", "40", "90", "25", "45"],
-["Hvor mye er 75 % av 80?", "60", "90", "45", "40"],
-["Hvor mye er 10 % av 450?", "45", "50", "40", "60"],
-["Hvor mye er 20 % av 250?", "50", "72", "45", "40"],
-["Fem av 20 kaker er igjen. Hvor mange prosent er det?", "25 %", "20 %", "40 %", "15 %"],
-["Hvor mye er 30 % av 300?", "90", "72", "40", "45"],
-["Du sykler 24 km på to timer. Hva er snittfarten?", "12 km/t", "10 km/t", "24 km/t", "48 km/t"],
-// 400 poeng
-["Hvor mange kanter har en terning hvis hver kant telles én gang?", "12", "4", "6", "8"],
-["Hvor mange hjørner har en kube?", "8", "6", "10", "12"],
-["Hvor mange flater har et tetraeder?", "4", "3", "5", "6"],
-["Hvor mange sider har en regulær sekskant?", "6", "5", "7", "8"],
-["Hvor mange grader er det til sammen i de indre vinklene i en femkant?", "540", "360", "450", "720"],
-["Hvor mange diagonaler har en femkant?", "5", "3", "4", "6"],
-["Hvor mange grader er hver vinkel i en likesidet trekant?", "60", "45", "90", "120"],
-["Hvor mange grader er det i en kvart omdreining?", "90", "45", "120", "180"],
-// 500 poeng
+["Hva er 15 % av 360?", "54", "48", "56", "60"],
+["En pris er 240 kr etter 20 % rabatt. Hva var førprisen?", "300 kr", "288 kr", "320 kr", "280 kr"],
+["Hva er 75 % av 144?", "108", "96", "112", "104"],
+["Hva blir 2,5 % av 800?", "20", "25", "40", "16"],
+["En pris stiger fra 80 til 100 kroner. Hvor stor er økningen i prosent?", "25 %", "20 %", "15 %", "30 %"],
+["En av fem har rød lue. Av dem har halvparten også skjerf. Hvor mange prosent har begge deler?", "10 %", "5 %", "15 %", "20 %"],
+["Hva er 30 % av 30 % av 1000?", "90", "60", "300", "180"],
+["Du sykler 24 km på 80 minutter. Hva er snittfarten?", "18 km/t", "16 km/t", "20 km/t", "22 km/t"],
+["Hvor mange kanter har et regulært oktaeder?", "12", "8", "16", "24"],
+["Et prisme har en sekskant som grunnflate. Hvor mange hjørner har prismet?", "12", "6", "8", "18"],
+["Hvor mange flater har et regulært ikosaeder?", "20", "12", "8", "16"],
+["En regulær mangekant har en indre vinkel på 120 grader. Hvor mange sider har den?", "6", "8", "5", "12"],
+["Hvor stor er vinkelsummen i en sjukant?", "900 grader", "720 grader", "1080 grader", "1260 grader"],
+["Hvor mange diagonaler har en sekskant?", "9", "6", "12", "15"],
+["En rettvinklet trekant har kateter på 5 og 12. Hva er hypotenusen?", "13", "14", "15", "17"],
+["Et hjul dreier 135 grader. Hvilken brøkdel av én hel omdreining er det?", "3/8", "3/4", "5/12", "2/5"],
 ["Du kaster to vanlige terninger. Hva er sannsynligheten for at summen blir 7?", "1/6", "1/12", "1/9", "1/3"],
 ["En vare øker 20 % i pris og settes så ned 20 %. Hva har skjedd med prisen totalt?", "Ned 4 %", "Uendret", "Opp 4 %", "Ned 8 %"],
 ["Fem personer håndhilser én gang på hver av de andre. Hvor mange håndtrykk blir det?", "10", "15", "20", "25"],
@@ -938,9 +830,17 @@ const bank = {
 ["Hva er det minste positive heltallet som er delelig med både 6, 8 og 9?", "72", "48", "54", "144"],
 ["Hva blir summen av alle heltallene fra 1 til og med 20?", "210", "200", "220", "190"],
 ["Et kvadrat får dobbelt så lange sider. Hvor mange ganger så stort blir arealet?", "4", "2", "6", "8"],
-["En pose har tre røde og to blå kuler. Du trekker to uten å legge tilbake. Hva er sjansen for to blå?", "1/10", "2/5", "1/5", "4/25"]
+["En pose har tre røde og to blå kuler. Du trekker to uten å legge tilbake. Hva er sjansen for to blå?", "1/10", "2/5", "1/5", "4/25"],
+["Hvor mange ulike rekkefølger kan fire ulike bøker stå i?", "24", "30", "21", "20"],
+["Hvor mange ulike par kan velges blant åtte personer?", "28", "25", "12", "21"],
+["Hvor mange ulike grupper på tre kan velges blant seks personer?", "20", "60", "12", "48"],
+["Hvor mange ulike trekk på to kort med rekkefølge kan gjøres fra seks forskjellige kort uten tilbakelegging?", "30", "24", "25", "40"],
+["Hvor mange ulike trebokstavskoder kan lages av A, B og C med gjentakelse?", "27", "21", "60", "18"],
+["Hvor mange ulike måter kan fem personer sitte rundt et rundt bord når rotasjoner regnes som like?", "24", "25", "27", "32"],
+["Hvor mange ulike diagonaler har en åttekant?", "20", "18", "25", "32"],
+["Hvor mange ulike femsifrede koder kan lages av bare 1 og 2 med gjentakelse?", "32", "18", "24", "12"]
 ]};
-const finals = [
+const finals=[
 ["Litteratur", "Hvem skrev «En julefortelling» om Ebenezer Scrooge?", "Charles Dickens", "Mark Twain", "Oscar Wilde", "Roald Dahl"],
 ["Juleballett", "Hvem komponerte musikken til balletten «Nøtteknekkeren»?", "Pjotr Tsjajkovskij", "Edvard Grieg", "Igor Stravinskij", "Frédéric Chopin"],
 ["Juleevangeliet", "I hvilken by ble Jesus født ifølge Lukasevangeliet?", "Betlehem", "Nasaret", "Jerusalem", "Jeriko"],
@@ -980,5 +880,4 @@ const finals = [
 ["Flagg", "Hvilket land har verdens eneste nasjonalflagg som ikke er firkantet?", "Nepal", "Sveits", "Vatikanstaten", "Bhutan"],
 ["Oppfinnelser", "Hvem er kjent for å ha funnet opp dynamitten?", "Alfred Nobel", "Thomas Edison", "Nikola Tesla", "James Watt"],
 ["Astronomi", "Hvilken planet i solsystemet har høyest gjennomsnittstemperatur på overflaten?", "Venus", "Merkur", "Mars", "Jorda"],
-["Julebakst", "Hvilken gass får en gjærdeig til å heve seg?", "Karbondioksid", "Oksygen", "Nitrogen", "Hydrogen"]
-];
+["Julebakst", "Hvilken gass får en gjærdeig til å heve seg?", "Karbondioksid", "Oksygen", "Nitrogen", "Hydrogen"]];

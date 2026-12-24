@@ -151,9 +151,9 @@ function dialog(title,body,confirm='',action=''){
   popup.showModal();tick();
 }
 function rules(){
-  dialog('Spilleregler',`<p><b>Kom i gang</b><br>Skriv inn navn på 2–8 spillere eller lag og velg fem temaer. Første navn begynner. Trykk på et valgt tema for å bytte det ut.</p>
+  dialog('Spilleregler',`<p><b>Kom i gang · 16+</b><br>Skriv inn navn på 2–8 spillere eller lag og velg fem temaer. Første navn begynner. Trykk på et valgt tema for å bytte det ut.</p>
   <p><b>Velg rute og svar</b><br>Skriv A, B, C eller D og trykk Svar eller Enter. Du har 30 sekunder per forsøk. Klokken går også når du åpner en meny.</p>
-  <p><b>Poeng og stjeling</b><br>Rett svar gir poeng og neste valg. Feil svar eller utløpt tid trekker poeng. De andre får ett forsøk hver i turrekkefølge. Hvis alle bommer, velger spilleren etter den som åpnet ruten.</p>
+  <p><b>Poeng og stjeling</b><br>Rett svar gir poeng. Dere velger én rute hver etter tur. Feil svar eller utløpt tid trekker poeng. De andre får ett forsøk hver i turrekkefølge. Neste rute velges alltid av spilleren etter den som åpnet ruten, uansett hvem som svarte rett.</p>
   <p><b>Julegaven</b><br>Én rute skjuler en gave. Sats fra 1 poeng til hele poengsummen din. Du kan alltid satse opptil 500. Andre kan stjele for rutens vanlige verdi.</p>
   <p><b>Finale</b><br>Alle satser skjult før spørsmålet vises. Samme grense som for Julegaven, men du kan også satse 0. Svar skjult etter tur. Rett gir innsatsen i pluss og feil gir den i minus. Ved lik toppscore deles seieren.</p>
   <p><b>Angre og starte på nytt</b><br>Angre fjerner den siste poengendringen og lar turen stå. I finalen gjelder det alle innsatsene samlet. Hvert tema har 40 spørsmål, åtte per poengnivå. Ingen spørsmål gjentas samme kveld. En ny spilledag starter kl. 06.00. Nettleseren husker hvilke spørsmål dere har sett og trekker nye først, også neste kveld. Når alle er brukt på et nivå, kommer det eldste tilbake først.</p>

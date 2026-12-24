@@ -124,7 +124,7 @@ function answer(g,letter,seen) {
   if(correct || g.attempts===g.players.length) {
     current(g).used=true;
     g.phase='result';
-    if(!correct) g.turn=(g.owner+1)%g.players.length;
+    g.turn=(g.owner+1)%g.players.length;
   } else {
     g.phase='miss';
     g.turn=next(g);
