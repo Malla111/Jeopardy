@@ -187,3 +187,40 @@ dialog p b,#modalTime{color:var(--gold)}
  .lobby:has(label:nth-child(3)) header{margin-bottom:2vh}
  .lobby:has(label:nth-child(3)) .topic{padding-block:.52em}
 }
+
+/* Tjue temaer på én skjerm */
+.art.extra:before{width:500%;height:250%;background-image:url(tema.webp);left:calc(var(--col)* -100%);top:calc(var(--row)* -119% - 6%)}
+.art.extra{clip-path:inset(0 1%)}
+#setup .topic{flex-direction:row;justify-content:flex-start;text-align:left;padding:.38em .55em;gap:.55em;min-width:0}
+#setup .topic b{position:static;margin-left:auto;flex:none}
+#setup .topic small{font-size:.7em;margin-left:auto}
+#setup .topic span:not(.art){overflow-wrap:anywhere}
+#setup .topics{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,1.12vh,14px)}
+@media(min-width:951px){
+ .lobby{width:min(80vw,138vh,1550px);min-width:0}
+ .lobby header,.lobby:has(label:nth-child(3)) header{margin-bottom:2.1vh}
+ .lobby h1,.lobby:has(label:nth-child(3)) h1{font-size:min(6.6vw,9.5vh)}
+ #setup{padding:2.6vh 2.1vw}
+ #setup .fields{margin:1.25vh 0 1.75vh;padding-bottom:1.75vh}
+ #setup .fields label{padding:.3em .65em}
+ #setup .topics{margin-top:1.4vh}
+ #setup .topic{font-size:min(1.29vw,2.24vh);min-height:6.65vh}
+ #setup .topic .art{font-size:min(3.1vw,5vh)}
+ #setup .cta{margin-top:2.25vh}
+ #setup:has(label:nth-child(3)) .topic{min-height:6vh}
+ #setup:has(label:nth-child(3)) .topic .art{font-size:min(2.82vw,4.2vh)}
+ #setup:has(label:nth-child(3)) .fields{row-gap:1vh}
+}
+@media(min-width:701px) and (max-width:950px){
+ #setup .topics{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #setup .topic{font-size:1rem}
+ #setup .topic .art{font-size:2.15rem}
+}
+@media(max-width:700px){
+ #setup .topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #setup .topic{padding:.5em .34em;gap:.32em;font-size:.91rem}
+ #setup .topic .art{font-size:1.85rem}
+ #setup .topic b{position:absolute;top:-4px;right:-3px}
+ #setup .topic:disabled{flex-wrap:wrap}
+ #setup .line{flex-wrap:wrap}
+}

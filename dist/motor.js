@@ -20,10 +20,41 @@ function evening(date=new Date()) {
   d.setHours(d.getHours()-6);
   return [d.getFullYear(),d.getMonth()+1,d.getDate()].join('-');
 }
-function available(seen) {
-  return themes.filter(t=>[0,2,4,6,8].every(i=>bank[t].slice(i,i+2).some(row=>!seen.includes(row[0]))));
+const perLevel=bank[themes[0]].length/5;
+function pool(topic,level){
+  return bank[topic].slice(level*perLevel,(level+1)*perLevel);
 }
-function start(names, topics, seen=[]) {
+function available(seen) {
+  const used=new Set(seen);
+  return themes.filter(t=>[0,1,2,3,4].every(i=>pool(t,i).some(row=>!used.has(row[0]))));
+}
+// Trekk blant usette først. Etter en full runde kommer den eldste oppgaven først.
+function draw(rows,field,used,recency){
+  const options=rows.filter(r=>!used.has(r[field]));
+  const fresh=options.filter(r=>!recency.has(r[field]));
+  return fresh.length?choice(fresh):options.sort((a,b)=>recency.get(a[field])-recency.get(b[field]))[0];
+}
+function remember(past,seen){
+  const recent=new Set(seen);
+  return past.filter(q=>!recent.has(q)).concat(seen);
+}
+// Prioriter temaer med flest ubrukte nivåer igjen, deretter de minst spilte.
+function randomTopics(seen,past=[],prior=[]){
+  const played=new Set(seen), known=new Set(past);
+  const weighted=shuffle(available(seen)).map(t=>{
+    const left=Math.min(...[0,1,2,3,4].map(i=>pool(t,i).filter(r=>!played.has(r[0])).length));
+    return {t,left,history:bank[t].filter(r=>known.has(r[0])).length};
+  });
+  weighted.sort((a,b)=>b.left-a.left||a.history-b.history);
+  const result=weighted.slice(0,5).map(v=>v.t);
+  if(result.length===5&&result.every(t=>prior.includes(t))&&weighted.length>5){
+    const alt=weighted.find(v=>!prior.includes(v.t)&&v.left===weighted[4].left);
+    if(alt)result[4]=alt.t;
+  }
+  return shuffle(result);
+}
+function start(names, topics, seen=[],past=[]) {
+  const used=new Set(seen), recency=new Map(past.map((q,i)=>[q,i]));
   names=names.map(n=>n.trim());
   if(names.length<2 || names.length>8 || names.some(n=>!n || n.length>20)) throw Error('Fyll inn navn på alle spillerne.');
   if(new Set(names.map(n=>n.toLocaleLowerCase('nb'))).size!==names.length) throw Error('Alle må ha forskjellige navn.');
@@ -31,10 +62,10 @@ function start(names, topics, seen=[]) {
   const gift=Math.floor(Math.random()*25);
   const cells=Array.from({length:25},(_,i)=>{
     const level=Math.floor(i/5), topic=topics[i%5];
-    const row=choice(bank[topic].slice(level*2,level*2+2).filter(r=>!seen.includes(r[0])));
+    const row=draw(pool(topic,level),0,used,recency);
     return {topic, value:(level+1)*100, gift:i===gift, used:false, ...makeQuestion(row)};
   });
-  const f=choice(finals.filter(r=>!seen.includes(r[1])));
+  const f=draw(finals,1,used,recency);
   if(!f) throw Error('Alle finalespørsmålene er brukt i kveld.');
   return {phase:'board',topics,cells,players:names.map((name,id)=>({id,name,score:0})),turn:0,
     final:{topic:f[0],...makeQuestion(f.slice(1))},undo:null};

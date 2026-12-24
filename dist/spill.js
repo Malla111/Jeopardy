@@ -21,6 +21,10 @@ const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${keys[k]}"/
 function art(i) {
   return `<span class="art a${i}" aria-hidden="true" style="--x:${i%4};--y:${Math.floor(i/4)}"></span>`;
 }
+function themeArt(i){
+  if(i<10)return art(i);
+  return `<span class="art extra" aria-hidden="true" style="--col:${i%5};--row:${i<15?0:1}"></span>`;
+}
 const face=i=>art([10,11,12,13,9,14,0,2][i]);
 const btn=(action,label,cl='',attrs='')=>`<button type="button" class="${cl}" data-act="${action}" ${attrs}>${label}</button>`;
 const cta=label=>btn('next',label,'cta');
@@ -29,6 +33,7 @@ const storageKey='julequiz.nb.5';
 let saved={},canSave=true;
 try{saved=JSON.parse(localStorage.getItem(storageKey)||'{}')}catch{canSave=false}
 let g=saved.g||null, names=saved.names||['',''], day=saved.day||evening(), seen=saved.seen||[];
+let past=saved.past||[];
 let chosen=saved.chosen||themes.slice(0,5);
 let noteTimer;
 function note(txt){
@@ -37,11 +42,12 @@ function note(txt){
 }
 function save(){
   if(!canSave) return;
-  try{localStorage.setItem(storageKey,JSON.stringify({g,names,day,seen,chosen}))}
+  try{localStorage.setItem(storageKey,JSON.stringify({g,names,day,seen,chosen,past}))}
   catch{canSave=false;note('Lagring er blokkert. Hold fanen åpen i kveld.')}
 }
 function refreshDay(){
   if(day===evening()) return;
+  past=remember(past,seen);
   day=evening();seen=[];
 }
 function toolsBar(){
@@ -52,28 +58,28 @@ function tileList(){
   const allowed=available(seen);
   return themes.map((t,i)=>{
     const on=chosen.includes(t),off=!allowed.includes(t);
-    return btn('theme',art(i)+`<span>${t}</span>`+(off?'<small>Brukt opp</small>':on?'<b>'+icon('ok')+'</b>':''),'topic',`data-i="${i}" aria-pressed="${on}" ${off?'disabled':''}`)
+    return btn('theme',themeArt(i)+`<span>${t}</span>`+(off?'<small>Tomt</small>':on?'<b>'+icon('ok')+'</b>':''),'topic',`data-i="${i}" aria-pressed="${on}" ${off?'disabled':''}`)
   }).join('');
 }
 function lobby(){
   refreshDay();
   const allowed=available(seen);
   chosen=chosen.filter(t=>allowed.includes(t));
-  const exhausted=allowed.length<5;
+  const exhausted=allowed.length<5||finals.every(r=>seen.includes(r[1]));
   return `<main class="lobby">
   <header>${brand}${toolsBar()}</header>
   <form id="setup" class="panel">
     <div class="line"><h2>${icon('users')}Spillere <small>${names.length} / 8</small></h2>${btn('add',icon('plus')+'Legg til spiller','small',names.length===8?'disabled':'')}</div>
     <div class="fields">${names.map((n,i)=>`<label>${face(i)}<input autocomplete="off" spellcheck="false" data-n="${i}" maxlength="20" value="${esc(n)}" placeholder="Spiller ${i+1}" aria-label="Navn på spiller eller lag ${i+1}">${names.length>2?btn('remove',icon('x'),'remove',`aria-label="Fjern spiller ${i+1}" data-i="${i}"`):''}</label>`).join('')}</div>
-    <div class="line"><h2>${icon('grid')}Velg temaer <small id="count">${chosen.length} / 5</small></h2>${btn('random',icon('dice')+'Tilfeldige temaer','small',exhausted?'disabled':'')}</div>
+    <div class="line"><h2>${icon('grid')}Velg 5 temaer <small id="count">${chosen.length} / 5</small></h2>${btn('random',icon('dice')+'Tilfeldige temaer','small',exhausted?'disabled':'')}</div>
     <div class="topics">${tileList()}</div>
-    ${exhausted?'<p>Det er færre enn fem ledige temaer igjen i kveld. Nye spørsmål blir tilgjengelige kl. 06.00.</p>':'<button class="cta">Start spillet '+icon('go')+'</button>'}
+    ${exhausted?'<p>Det er ikke nok ubrukte spørsmål til et nytt brett i kveld. Neste spilledag starter kl. 06.00.</p>':'<button class="cta">Start spillet '+icon('go')+'</button>'}
   </form></main>`;
 }
 function board(){
   const p=g.players[g.turn], number=g.cells.filter(c=>c.used).length;
   return `<div class="line turn"><h2>${face(p.id)}<span>${esc(p.name)} velger rute</span></h2><span>${number} av 25 spilt</span></div>
-  <section class="board">${g.topics.map(t=>`<div>${art(themes.indexOf(t))}<span>${t}</span></div>`).join('')}
+  <section class="board">${g.topics.map(t=>`<div>${themeArt(themes.indexOf(t))}<span>${t}</span></div>`).join('')}
   ${g.cells.map((c,i)=>btn('pick',c.used?icon('ok'):c.value,'cell',`data-i="${i}" aria-label="${c.topic}, ${c.value} poeng${c.used?', brukt':''}" ${c.used?'disabled':''}`)).join('')}</section>
   <div class="strip">${g.players.map(a=>`<div class="${a===p?'active':''}">${face(a.id)}<span>${esc(a.name)}</span><b>${format(a.score)}</b></div>`).join('')}</div>`;
 }
@@ -150,7 +156,8 @@ function rules(){
   <p><b>Poeng og stjeling</b><br>Rett svar gir poeng og neste valg. Feil svar eller utløpt tid trekker poeng. De andre får ett forsøk hver i turrekkefølge. Hvis alle bommer, velger spilleren etter den som åpnet ruten.</p>
   <p><b>Julegaven</b><br>Én rute skjuler en gave. Sats fra 1 poeng til hele poengsummen din. Du kan alltid satse opptil 500. Andre kan stjele for rutens vanlige verdi.</p>
   <p><b>Finale</b><br>Alle satser skjult før spørsmålet vises. Samme grense som for Julegaven, men du kan også satse 0. Svar skjult etter tur. Rett gir innsatsen i pluss og feil gir den i minus. Ved lik toppscore deles seieren.</p>
-  <p><b>Angre og starte på nytt</b><br>Angre fjerner den siste poengendringen og lar turen stå. I finalen gjelder det alle innsatsene samlet. Brukte spørsmål huskes i denne nettleseren frem til kl. 06.00. Hvert tema rekker til to fulle spill per kveld.</p>`);
+  <p><b>Angre og starte på nytt</b><br>Angre fjerner den siste poengendringen og lar turen stå. I finalen gjelder det alle innsatsene samlet. Hvert tema har 40 spørsmål, åtte per poengnivå. Ingen spørsmål gjentas samme kveld. En ny spilledag starter kl. 06.00. Nettleseren husker hvilke spørsmål dere har sett og trekker nye først, også neste kveld. Når alle er brukt på et nivå, kommer det eldste tilbake først.</p>
+  <p><b>Tilfeldige temaer</b><br>Vi gir sjeldnere spilte temaer forrang. 20 temaer gir opptil 32 hele spill uten gjentakelser. Finalen har 40 egne spørsmål.</p>`);
 }
 function updateTiles(){
   $('#count').textContent=chosen.length+' / 5';$('.topics').innerHTML=tileList();save();
@@ -180,10 +187,8 @@ document.addEventListener('click',async e=>{
       updateTiles();$('[data-act="theme"][data-i="'+i+'"]').focus({preventScroll:true});return;
     }
     case 'random':{
-      const allowed=available(seen);
-      const old=chosen;
-      chosen=shuffle(allowed).slice(0,5);
-      if(allowed.length>5&&chosen.every(t=>old.includes(t))) chosen[0]=choice(allowed.filter(t=>!old.includes(t)));
+      refreshDay();
+      chosen=randomTopics(seen,past,chosen);
       $('#notice').textContent='';updateTiles();return;
     }
     case 'pick':pick(g,i,seen);break;
@@ -192,7 +197,7 @@ document.addEventListener('click',async e=>{
     case 'restart':
       if(g.phase!=='winner'){dialog('Nytt spill?', '<p>Dette avslutter spillet. Navnene beholdes, og spørsmål dere har sett, forblir brukt i kveld.</p>','Nytt spill','restartYes');return}
     case 'restartYes':
-      g=null;refreshDay();chosen=shuffle(available(seen)).slice(0,5);break;
+      g=null;refreshDay();chosen=randomTopics(seen,past,chosen);break;
     case 'undo':
       dialog('Angre siste poeng?',g.phase==='winner'?'<p>Fjern poengendringene fra finalen for alle og beregn vinneren på nytt?</p>':'<p>Fjern '+sign(g.undo[0].amount)+' poeng for '+esc(g.players[g.undo[0].id].name)+'? Turen og spillets gang blir som før.</p>','Angre','undoYes');return;
     case 'undoYes':undo(g);break;
@@ -219,7 +224,7 @@ document.addEventListener('submit',e=>{
   switch(e.target.id){
     case 'setup':
       refreshDay();
-      try{g=start(names,chosen,seen)}catch(err){
+      try{g=start(names,chosen,seen,past)}catch(err){
         note(err.message);const n=names.findIndex(n=>!n.trim());if(n>=0)$('[data-n="'+n+'"]').focus();return
       }break;
     case 'answerForm':
