@@ -5,6 +5,7 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 const format=n=>n.toLocaleString('nb-NO');
 const sign=n=>(n>0?'+':'')+format(n);
 const keys={
+ sound:'M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14',
  plus:'M12 5v14M5 12h14',x:'M6 6l12 12M18 6L6 18',ok:'M4 12l5 5L20 6',go:'M6 4l13 8-13 8Z',
  expand:'M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5',shrink:'M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5',
  rules:'M12 21c-3-2-6-2-10-2V4c4 0 7 0 10 2 3-2 6-2 10-2v15c-4 0-7 0-10 2ZM12 6v15',
@@ -56,7 +57,7 @@ function refreshDay(){
 }
 function toolsBar(){
   const full=document.fullscreenElement;
-  return `<div class="tools">${g?btn('scores',icon('cup')+'Poengtavle'):''}${btn('rules',icon('rules')+'Spilleregler')}${document.fullscreenEnabled?btn('full',icon(full?'shrink':'expand'),'square','aria-label="'+(full?'Avslutt fullskjerm':'Fullskjerm')+'"'):''}</div>`;
+  return `<div class="tools">${g?btn('scores',icon('cup')+'Poengtavle'):''}${btn('audio',icon('sound')+'<span>Lyd</span>','audioBtn','aria-label="Lyd"')}${btn('rules',icon('rules')+'Spilleregler')}${document.fullscreenEnabled?btn('full',icon(full?'shrink':'expand'),'square','aria-label="'+(full?'Avslutt fullskjerm':'Fullskjerm')+'"'):''}</div>`;
 }
 let page=0;
 function pages(){
@@ -163,6 +164,7 @@ function render(){
     ${g.phase==='board'?board():'<section class="panel stage">'+stage()+'</section>'}
     <footer>${btn('undo',icon('undo')+'Angre siste poeng','',g.undo?'':'disabled')}${g.phase==='winner'?'':btn('restart',icon('repeat')+'Nytt spill')}</footer></main>`;
   save();
+  sound.phase(g);
   if(g?.phase==='winner'&&!g.finalUndone) celebrate();
   if($('#letter')||$('#stake')) ($('#letter')||$('#stake')).focus({preventScroll:true});
   window.scrollTo(0,0);
@@ -176,9 +178,10 @@ function rules(){
   dialog('Spilleregler',`<p><b>Kom i gang · 16+</b><br>Skriv inn navn på 2–8 spillere eller lag og velg fem temaer. Første navn begynner. Trykk på et valgt tema for å bytte det ut.</p>
   <p><b>Velg rute og svar</b><br>Skriv A, B, C eller D og trykk Svar eller Enter. Du har 30 sekunder per forsøk. Klokken går også når du åpner en meny.</p>
   <p><b>Poeng og stjeling</b><br>Rett svar gir poeng. Dere velger én rute hver etter tur. Feil svar eller utløpt tid trekker poeng. De andre kan prøve å stjele etter tur. Velg «Stå over» for å beholde poengene og den vanlige turen din. Nedtellingen starter først når du velger «Prøv å stjele». Neste rute velges alltid av spilleren etter den som åpnet ruten, uansett hvem som svarte rett.</p>
+  <p><b>Lyd</b><br>Julemusikken starter når spillet begynner. Knappen Lyd lar deg justere musikk og lydeffekter hver for seg. Valgene huskes på denne enheten.</p>
   <p><b>Julegaven</b><br>Én rute skjuler en gave. Sats fra 1 poeng til hele poengsummen din. Du kan alltid satse opptil 500. Andre kan stjele for rutens vanlige verdi.</p>
   <p><b>Finale</b><br>Alle satser skjult før spørsmålet vises. Samme grense som for Julegaven, men du kan også satse 0. Svar skjult etter tur. Rett gir innsatsen i pluss og feil gir den i minus. Ved lik toppscore deles seieren.</p>
-  <p><b>Angre og starte på nytt</b><br>Angre fjerner den siste poengendringen og lar turen stå. I finalen gjelder det alle innsatsene samlet. Hvert tema har 40 spørsmål, åtte per poengnivå. Ingen spørsmål gjentas samme kveld. En ny spilledag starter kl. 06.00. Nettleseren husker hvilke spørsmål dere har sett og trekker nye først, også neste kveld. Når alle er brukt på et nivå, kommer det eldste tilbake først.</p>
+  <p><b>Angre og starte på nytt</b><br>Angre fjerner den siste poengendringen og lar turen stå. I finalen gjelder det alle innsatsene samlet. Hvert tema har 44 spørsmål, åtte for 100 poeng og ni på hvert av de fire andre nivåene. Ingen spørsmål gjentas samme kveld. En ny spilledag starter kl. 06.00. Nettleseren husker hvilke spørsmål dere har sett og trekker nye først, også neste kveld. Når alle er brukt på et nivå, kommer det eldste tilbake først.</p>
   <p><b>Tilfeldige temaer</b><br>Vi gir sjeldnere spilte temaer forrang. 45 temaer gir opptil 72 hele spill uten gjentakelser. Finalen har 72 egne spørsmål. De fem eksperttemaene er merket med ★ og er ekstra krevende allerede fra 100 poeng. Du kan blande dem med vanlige temaer.</p>`);
 }
 function updateTiles(){
@@ -197,6 +200,8 @@ document.addEventListener('click',async e=>{
     case 'full':
       try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}
       catch{note('Bruk F11 for fullskjerm.')}return;
+    case 'audio':sound.panel();return;
+    case 'listen':sound.preview();return;
     case 'rules':rules();return;
     case 'close':popup.close();return;
     case 'scores':dialog('Poengtavle',scores());return;
@@ -270,6 +275,7 @@ function tick(){
   const ms=g.deadline-Date.now();
   if(ms<=0){answer(g,'',seen);render();return}
   const s=Math.ceil(ms/1000);
+  sound.second(s);
   $('#time').textContent=s;
   $('.timer').classList.toggle('bad',s<=5);
   $('.track div').style.width=ms/300+'%';

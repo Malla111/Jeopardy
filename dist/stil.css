@@ -255,3 +255,18 @@ dialog p b,#modalTime{color:var(--gold)}
  .offer button{font-size:1.05rem;padding:.65em .9em}
  .fase-miss .verdict{font-size:2.4rem}
 }
+.audioRow{display:grid;grid-template-columns:11em minmax(4rem,1fr) 4em;align-items:center;column-gap:1rem;margin:1.6rem auto;font-size:1.15rem}
+.audioRow label{display:flex;gap:.55em;align-items:center;cursor:pointer}
+.audioRow input{width:100%;padding:0;cursor:pointer;accent-color:var(--gold);height:1.5em}
+.audioRow input[type=checkbox]{width:1.24em;height:1.24em}
+.audioRow output{text-align:right;color:var(--gold);font-variant-numeric:tabular-nums}
+@media(max-width:1100px){
+ .lobby .tools{font-size:.8rem;right:1.5vw}
+}
+@media(max-width:700px){
+ .audioRow{grid-template-columns:1fr 4em;font-size:1rem;row-gap:.55em}
+ .audioRow label{grid-column:1/-1}
+ .play .tools .audioBtn span{display:none}
+ .play .tools .audioBtn svg{display:block!important}
+ .play header{flex-wrap:wrap;gap:.4em}
+}

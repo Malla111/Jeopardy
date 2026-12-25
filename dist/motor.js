@@ -20,9 +20,9 @@ function evening(date=new Date()) {
   d.setHours(d.getHours()-6);
   return [d.getFullYear(),d.getMonth()+1,d.getDate()].join('-');
 }
-const perLevel=bank[themes[0]].length/5;
+const boundaries=[0,8,17,26,35,44];
 function pool(topic,level){
-  return bank[topic].slice(level*perLevel,(level+1)*perLevel);
+  return bank[topic].slice(boundaries[level],boundaries[level+1]);
 }
 function available(seen) {
   const used=new Set(seen);

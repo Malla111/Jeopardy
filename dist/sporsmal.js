@@ -1916,3 +1916,280 @@ finals.push(...[["Tidligere landsnavn", "Hvilket nåværende land ble tidligere 
 ["Grunnstoffer", "Hvilket grunnstoff er oppkalt etter Lise Meitner?", "Meitnerium", "Fermium", "Lawrencium", "Curium"],
 ["Grunnstoffer", "Hvilket grunnstoff er oppkalt etter Dmitrij Mendelejev?", "Mendelevium", "Nobelium", "Fermium", "Bohrium"],
 ["Grunnstoffer", "Hvilket grunnstoff er oppkalt etter Ernest Lawrence?", "Lawrencium", "Meitnerium", "Curium", "Nobelium"]]);
+
+// Ett ekstra spørsmål per nivå fra 200 til 500. Behold første nivå med åtte.
+const tillegg={
+"Jul i Norge":[
+["Hvilken dato er det luciadag?", "13. desember", "12. desember", "6. desember", "21. desember"],
+["Hva kalles gudstjenesten som tradisjonelt holdes tidlig første juledag?", "Ottesang", "Aftensang", "Vesper", "Tolvmesse"],
+["Hva heter gården i «Jul på Månetoppen» som rødnissene bor på?", "Tuftegården", "Skomakergården", "Huseby gård", "Tirilltoppen"],
+["Hvem skrev fortellingen «Karens jul»?", "Amalie Skram", "Camilla Collett", "Sigrid Undset", "Cora Sandel"]
+],
+"Julefilmer":[
+["Hvilken by bor familien McCallister i en forstad til i «Alene hjemme»?", "Chicago", "Boston", "Seattle", "Philadelphia"],
+["Hvem spiller Grinchen i filmen fra 2000?", "Jim Carrey", "Eddie Murphy", "Robin Williams", "Mike Myers"],
+["Hvilket varehus jobber Kris Kringle for i «Miracle on 34th Street» fra 1947?", "Macy’s", "Harrods", "Sears", "Bloomingdale’s"],
+["Hvem spilte George Baileys kone Mary i «It’s a Wonderful Life»?", "Donna Reed", "Grace Kelly", "Ingrid Bergman", "Judy Garland"]
+],
+"Julemusikk":[
+["Hvilken artist ga ut albumet «Merry Christmas» med «All I Want for Christmas Is You» i 1994?", "Mariah Carey", "Whitney Houston", "Céline Dion", "Britney Spears"],
+["Hvilken britisk artist ga ut «Step Into Christmas» i 1973?", "Elton John", "David Bowie", "Rod Stewart", "Paul McCartney"],
+["Hvilken norsk artist ga ut julealbumet «Desemberbarn» sammen med Rikard Wolff?", "Kari Bremnes", "Sissel Kyrkjebø", "Anne Grete Preus", "Silje Nergaard"],
+["Hvem skrev teksten til «Stille Nacht» på tysk?", "Joseph Mohr", "Franz Schubert", "Johann Wolfgang von Goethe", "Michael Haydn"]
+],
+"Jul i verden":[
+["Hva er en italiensk panettone?", "Et søtt, gjærhevet brød", "Krydret pølse", "Varm drikk", "Mandelpudding"],
+["Hva heter den svenske TV-tradisjonen med Disney-figurer klokken 15 på julaften, i kortform?", "Kalle Anka", "Musse Pigg", "Piff och Puff", "Långben"],
+["I hvilket land setter mange ut lykter under «Día de las Velitas» 7. desember?", "Colombia", "Portugal", "Argentina", "Chile"],
+["Hva er en katalansk «Tió de Nadal»?", "En dekorert vedkubbe", "En stråbukk", "Et fyrverkeri", "En krans av kongler"]
+],
+"Geografi":[
+["Hvilket land grenser både til Spania og Frankrike i Pyreneene?", "Andorra", "Monaco", "San Marino", "Liechtenstein"],
+["Hvilken elv renner gjennom Bagdad?", "Tigris", "Eufrat", "Jordan", "Indus"],
+["Hva er verdens dypeste innsjø?", "Bajkal", "Tanganyikasjøen", "Victoriasjøen", "Titicacasjøen"],
+["Hvilket av disse landene krysses både av ekvator og Steinbukkens vendekrets?", "Brasil", "Kenya", "Indonesia", "Argentina"]
+],
+"Historie":[
+["Hvilken sivilisasjon bygde byen Tenochtitlán?", "Aztekerne", "Inkaene", "Olmekerne", "Fønikerne"],
+["Hva het skipet Charles Darwin seilte med fra 1831 til 1836?", "Beagle", "Endeavour", "Bounty", "Discovery"],
+["Hvilken statsleder innførte reformene glasnost og perestrojka?", "Mikhail Gorbatsjov", "Boris Jeltsin", "Nikita Khrusjtsjov", "Leonid Bresjnev"],
+["Hvilket land trakk seg ut av første verdenskrig ved freden i Brest-Litovsk?", "Russland", "Romania", "Bulgaria", "Østerrike-Ungarn"]
+],
+"Natur":[
+["Hva kaller vi bergarter som dannes når magma eller lava størkner?", "Magmatiske bergarter", "Sedimentære bergarter", "Metamorfe bergarter", "Organiske sedimenter"],
+["Hvilket lag i atmosfæren inneholder mesteparten av ozonlaget?", "Stratosfæren", "Troposfæren", "Mesosfæren", "Termosfæren"],
+["Hva kalles samliv mellom to arter der begge har nytte av det?", "Mutualisme", "Parasittisme", "Kommensalisme", "Predasjon"],
+["Hva kalles grenseflaten mellom jordskorpen og mantelen?", "Moho", "Gutenberggrensen", "Termoklinen", "Magnetopausen"]
+],
+"Sport":[
+["Hvilken farge har ledertrøyen i Giro d’Italia?", "Rosa", "Gul", "Rød", "Grønn"],
+["Hvor mange kilometer sykler man i en standard olympisk triatlon?", "40", "20", "60", "90"],
+["Hva er høyest mulig poengsum med tre piler i vanlig dart?", "180", "170", "171", "150"],
+["Hvilken øvelse kommer først på andre dag av tikamp i friidrett for menn?", "110 meter hekk", "Stavsprang", "Diskos", "Spydkast"]
+],
+"Verdensrommet":[
+["Hvilken dvergplanet ligger i asteroidebeltet mellom Mars og Jupiter?", "Ceres", "Pluto", "Eris", "Makemake"],
+["Hva heter galaksen som også kalles M31?", "Andromedagalaksen", "Sombrerogalaksen", "Trekantgalaksen", "Malstrømgalaksen"],
+["Hva kalles punktet i en planets bane der den er nærmest sola?", "Perihel", "Aphel", "Perigeum", "Apogeum"],
+["Hvilken romsonde satte ut landingsfartøyet Philae på en komet?", "Rosetta", "Cassini", "Galileo", "Voyager 2"]
+],
+"Mat og drikke":[
+["Hva er hovedingrediensen i surdeig sammen med vann?", "Mel", "Sukker", "Melk", "Egg"],
+["Hvilken nøtt er hovedingrediens i klassisk italiensk gianduja ved siden av sjokolade?", "Hasselnøtt", "Pistasj", "Valnøtt", "Pekannøtt"],
+["Hva er aquafaba i en vegansk marengsoppskrift?", "Kokevann fra belgvekster", "Kokosmelk", "Riseddik", "Limejuice"],
+["Hva måler Scoville-skalaen opprinnelig?", "Styrken i chili", "Syrligheten i eddik", "Sødmen i druer", "Bitterheten i kaffe"]
+],
+"Norge":[
+["Hvor møttes riksforsamlingen som utarbeidet Grunnloven i 1814?", "Eidsvoll", "Christiania", "Drammen", "Moss"],
+["Hvor mange representanter hadde Stortinget i perioden 2021–2025?", "169", "165", "179", "175"],
+["Hvilket fylke ligger nasjonalparken Jomfruland i?", "Telemark", "Vestfold", "Agder", "Østfold"],
+["Hvem var Norges første statsminister etter unionsoppløsningen i 1905?", "Christian Michelsen", "Johan Sverdrup", "Gunnar Knudsen", "Fridtjof Nansen"]
+],
+"Film og TV":[
+["Hvem spiller hovedrollen som Paul Atreides i «Dune» fra 2021?", "Timothée Chalamet", "Tom Holland", "Austin Butler", "Oscar Isaac"],
+["Hvilken film har et fiktivt hotell som heter Overlook Hotel?", "Ondskapens hotell", "Psycho", "The Grand Budapest Hotel", "Vertigo"],
+["Hvem regisserte «Parasitt» fra 2019?", "Bong Joon-ho", "Park Chan-wook", "Akira Kurosawa", "Ang Lee"],
+["Hvilken film vant den første Oscar-prisen for beste animasjonsfilm i 2002?", "Shrek", "Monsterbedriften", "Istid", "Oppdrag Nemo"]
+],
+"Musikk":[
+["Hvor mange halvtonetrinn er det i en oktav i vanlig vestlig temperering?", "12", "7", "8", "10"],
+["Hva betyr «ritardando»?", "Gradvis langsommere", "Gradvis sterkere", "Gradvis raskere", "Gradvis svakere"],
+["Hvilket blåseinstrument har dobbelt rørblad?", "Obo", "Klarinett", "Saksofon", "Tverrfløyte"],
+["Hvor mange kryss har E-dur som faste fortegn?", "4", "3", "5", "6"]
+],
+"Dyr":[
+["Hvilket pattedyr kan fly aktivt ved hjelp av vingeslag?", "Flaggermus", "Flygeekorn", "Sukkerflyger", "Skjermflyger"],
+["Hvilket av disse dyrene har en lang, klebrig tunge, pigger på ryggen og lever av maur og termitter i Australia?", "Maurpiggsvin", "Piggsvin", "Pangolin", "Beltedyr"],
+["Hvilken av disse artene er et pungdyr?", "Tasmansk djevel", "Surikat", "Oter", "Grevling"],
+["Hvilket dyr er en aye-aye, også kalt fingerdyr?", "En lemur", "En gnager", "En flaggermus", "En spissmus"]
+],
+"Fotball":[
+["Hvilket landslag vant herre-VM i fotball i 2022 etter straffespark mot Frankrike?", "Argentina", "Brasil", "Kroatia", "Spania"],
+["Hvem var manager da Arsenal gikk ubeseiret gjennom Premier League i 2003/04?", "Arsène Wenger", "José Mourinho", "Alex Ferguson", "Rafael Benítez"],
+["Hvilken klubb vant mot Milan i Mesterliga-finalen for menn i Istanbul i 2005?", "Liverpool", "Manchester United", "Chelsea", "Porto"],
+["Hvem vant den første Gullballen for menn i 1956?", "Stanley Matthews", "Alfredo Di Stéfano", "Raymond Kopa", "Ferenc Puskás"]
+],
+"Spill":[
+["Hvor mange poeng gir en yatzy i den klassiske skandinaviske utgaven uten bonus?", "50", "25", "40", "100"],
+["Hvilken ressurs trenger du i tillegg til hvete for å bygge en by i grunnspillet Catan?", "Malm", "Ull", "Leire", "Tømmer"],
+["I hvilket spill brukes uttrykket «grand slam» om å melde og vinne alle 13 stikkene?", "Bridge", "Blackjack", "Canasta", "Rummy"],
+["Hva heter sjakkåpningen som begynner med 1. e4 c5?", "Siciliansk forsvar", "Fransk forsvar", "Caro-Kann", "Skandinavisk forsvar"]
+],
+"Språk":[
+["Hva er preteritum av «å skjære» på bokmål?", "Skar", "Skjærte", "Skåret", "Skjer"],
+["Hva kaller vi en direkte sammenligning uten «som», for eksempel «tiden er en tyv»?", "Metafor", "Ironi", "Allitterasjon", "Overdrivelse"],
+["Hvilket av disse ordene er en subjunksjon?", "Fordi", "Gjennom", "Men", "Eller"],
+["Hvilket språklig virkemiddel finner vi i uttrykket «øredøvende stillhet»?", "Oksymoron", "Anafor", "Onomatopoetikon", "Besjeling"]
+],
+"Kroppen":[
+["Hvilket organ produserer insulin?", "Bukspyttkjertelen", "Leveren", "Milten", "Skjoldbruskkjertelen"],
+["Hva heter den største pulsåren i menneskekroppen?", "Aorta", "Hulvenen", "Portvenen", "Lungevenen"],
+["Hvilken del av hjernen spiller en særlig viktig rolle for koordinasjon og balanse?", "Lillehjernen", "Hypofysen", "Hippocampus", "Amygdala"],
+["Hva heter de små funksjonelle enhetene i nyrene som filtrerer blod og danner urin?", "Nefroner", "Alveoler", "Nevroner", "Osteoner"]
+],
+"Teknologi":[
+["Hvor mange biter er det i en moderne byte?", "8", "4", "16", "32"],
+["Hvilken enhet brukes for å angi oppdateringsfrekvensen på en skjerm?", "Hertz", "Piksler", "Candela", "Watt"],
+["Hvilket tallsystem bruker sifrene 0–9 og bokstavene A–F?", "Heksadesimalt", "Binært", "Oktalt", "Desimalt"],
+["Hva blir det binære tallet 101101 i titallssystemet?", "45", "41", "51", "53"]
+],
+"Tall og logikk":[
+["Hva er det minste positive heltallet som er delelig med både 6 og 15?", "30", "60", "90", "21"],
+["Et tall tredobles og deretter legges 7 til. Svaret blir 64. Hva var tallet?", "19", "17", "21", "23"],
+["En far er i dag fire ganger så gammel som sin sønn. Om 12 år er han dobbelt så gammel. Hvor gammel er sønnen nå?", "6 år", "8 år", "10 år", "12 år"],
+["Et tosifret tall har tverrsum 11. Bytter du om sifrene, blir tallet 27 større. Hva var det opprinnelige tallet?", "47", "38", "56", "74"]
+],
+"Hovedsteder":[
+["Hvilken europeisk hovedstad ligger ved elven Liffey?", "Dublin", "London", "Madrid", "Berlin"],
+["Hva heter hovedstaden i Vietnam?", "Hanoi", "Ho Chi Minh-byen", "Phnom Penh", "Vientiane"],
+["Hvilket land har Muskat som hovedstad?", "Oman", "Jemen", "Qatar", "Bahrain"],
+["Hva heter hovedstaden i Bhutan?", "Thimpu", "Katmandu", "Dhaka", "Malé"]
+],
+"Landemerker":[
+["I hvilken amerikansk delstat ligger Golden Gate Bridge?", "California", "Florida", "Nevada", "Washington"],
+["I hvilken by ligger tempelet Kinkaku-ji, Den gylne paviljong?", "Kyoto", "Tokyo", "Osaka", "Hiroshima"],
+["Hvem tegnet operahuset i Sydney?", "Jørn Utzon", "Oscar Niemeyer", "Alvar Aalto", "Arne Jacobsen"],
+["Hvilken romersk keiser lot bygge amfiteateret Colosseum på 70-tallet e.Kr., før sønnen fullførte det?", "Vespasian", "Trajan", "Nero", "Hadrian"]
+],
+"Øyer og hav":[
+["Hvilket hav ligger Maldivene i?", "Indiahavet", "Stillehavet", "Atlanterhavet", "Nordishavet"],
+["Hvilken øy deler Haiti og Den dominikanske republikk?", "Hispaniola", "Jamaica", "Cuba", "Puerto Rico"],
+["Hvilket land tilhører Påskeøya politisk?", "Chile", "Peru", "Ecuador", "New Zealand"],
+["Hvilken øy er delt mellom Indonesia, Malaysia og Brunei?", "Borneo", "Sumatra", "Ny-Guinea", "Sulawesi"]
+],
+"Norske steder":[
+["I hvilken by ligger bydelen Storhaug og fotballstadionet i Jåttåvågen?", "Stavanger", "Bergen", "Haugesund", "Kristiansund"],
+["På hvilken øy ligger Ålesund lufthavn?", "Vigra", "Giske", "Godøya", "Valderøya"],
+["Hvilken kommune på Jæren er kjent for surfestrendene Bore og Orre?", "Klepp", "Sola", "Hå", "Randaberg"],
+["Hva heter den høyest beliggende jernbanestasjonen på Bergensbanen?", "Finse", "Myrdal", "Haugastøl", "Ustaoset"]
+],
+"Økonomi":[
+["Hva måler konsumprisindeksen i Norge?", "Prisutviklingen for varer og tjenester husholdninger kjøper", "Verdien av all norsk eksport", "Utviklingen i lønnsnivået", "Samlet skatt fra bedriftene"],
+["En investering øker fra 8 000 til 9 200 kr. Hvor stor er avkastningen?", "15 %", "12 %", "13 %", "18 %"],
+["Hva er bruttofortjenesten i prosent av salgsprisen når innkjøpsprisen er 600 kr og salgsprisen er 1 000 kr, begge uten mva.?", "40 %", "60 %", "66,7 %", "25 %"],
+["Hva er internrenten til et prosjekt som koster 100 kr i dag og gir 121 kr om to år uten andre kontantstrømmer?", "10 %", "11 %", "10,5 %", "21 %"]
+],
+"Kunst":[
+["Hvem malte serien med vannliljer i hagen sin i Giverny?", "Claude Monet", "Édouard Manet", "Paul Cézanne", "Henri Matisse"],
+["Hvilken kunstretning forbindes særlig med Andy Warhol og Roy Lichtenstein?", "Popkunst", "Kubisme", "Futurisme", "Impresjonisme"],
+["Hva heter den japanske kunstneren bak «Den store bølgen ved Kanagawa»?", "Katsushika Hokusai", "Utagawa Hiroshige", "Yayoi Kusama", "Kitagawa Utamaro"],
+["Hvilket kunstnerfellesskap grunnla Vasilij Kandinskij og Franz Marc i München i 1911?", "Der Blaue Reiter", "Die Brücke", "De Stijl", "Bauhaus"]
+],
+"Litteratur":[
+["Hva heter skolen til Harry Potter i norsk oversettelse?", "Galtvort", "Durmstrang", "Smygard", "Griffing"],
+["Hvem skrev «Stolthet og fordom»?", "Jane Austen", "Emily Brontë", "Mary Shelley", "Virginia Woolf"],
+["Hvilken norsk forfatter fikk Nobelprisen i litteratur i 2023?", "Jon Fosse", "Dag Solstad", "Karl Ove Knausgård", "Vigdis Hjorth"],
+["Hva heter fortelleren i «Moby Dick» på originalspråket?", "Ishmael", "Ahab", "Queequeg", "Starbuck"]
+],
+"Mytologi":[
+["Hvilket dyr er Sleipner?", "En hest", "En ulv", "En ravn", "En geit"],
+["Hvem er mor til Akilles i gresk mytologi?", "Thetis", "Hera", "Leto", "Afrodite"],
+["Hvilken egyptisk gud forbindes med balsamering og fremstilles med sjakalhode?", "Anubis", "Horus", "Thot", "Ra"],
+["Hvilken av de tre nornene ved Yggdrasil forbindes med det som skal skje?", "Skuld", "Urd", "Verdande", "Frigg"]
+],
+"Rock og pop":[
+["Hvilken artist ga ut «Blinding Lights»?", "The Weeknd", "Bruno Mars", "Drake", "Post Malone"],
+["Hva het rockebandet Dave Grohl startet etter Nirvana?", "Foo Fighters", "Green Day", "Pearl Jam", "Soundgarden"],
+["Hvem produserte Michael Jacksons «Thriller»-album sammen med Jackson?", "Quincy Jones", "Rick Rubin", "Brian Eno", "Phil Spector"],
+["Hva het Joy Division-albumet fra 1979 med svarte og hvite pulsarbølger på omslaget?", "Unknown Pleasures", "Closer", "Power, Corruption & Lies", "Movement"]
+],
+"TV-serier":[
+["Hvilken serie handler om familiene Dunphy, Pritchett og Tucker?", "Modern Family", "Friends", "Gilmore Girls", "Full House"],
+["Hva heter den fiktive byen der «Gilmore Girls» hovedsakelig foregår?", "Stars Hollow", "Tree Hill", "Riverdale", "Sunnydale"],
+["Hvem spiller rollen som Noora i den norske serien «Skam»?", "Josefine Frida Pettersen", "Lisa Teige", "Iman Meskini", "Ulrikke Falch"],
+["Hva heter politietterforskeren spilt av Sofie Gråbøl i «Forbrydelsen»?", "Sarah Lund", "Saga Norén", "Katrine Ries Jensen", "Dicte Svendsen"]
+],
+"OL":[
+["Hvilken norsk vinterolympier vant åtte gull i langrenn mellom 2002 og 2018?", "Marit Bjørgen", "Therese Johaug", "Bente Skari", "Vibeke Skofterud"],
+["I hvilken olympisk idrett tok Norge gull for kvinner både i Beijing 2008 og London 2012 i finaler mot henholdsvis Russland og Montenegro?", "Håndball", "Fotball", "Basketball", "Volleyball"],
+["Hvem tente OL-ilden i Sydney i 2000?", "Cathy Freeman", "Ian Thorpe", "Kylie Minogue", "Dawn Fraser"],
+["Hvilken friidrettsøvelse vant amerikaneren James Connolly i Athen i 1896 som de moderne lekenes første olympiske mester?", "Tresteg", "Stavsprang", "100 meter", "Diskos"]
+],
+"Bil og motor":[
+["Hvilken motortype bruker normalt kompresjonsvarme for å antenne drivstoffet uten tennplugg?", "Dieselmotor", "Bensinmotor med gnisttenning", "Elektrisk motor", "Dampmaskin"],
+["Hva måles i newtonmeter når man beskriver en bilmotor?", "Dreiemoment", "Effekt", "Slagvolum", "Turtall"],
+["Hva heter de fire taktene i en vanlig firetaktsmotor, med innsug først?", "Innsug, kompresjon, arbeid, eksos", "Innsug, arbeid, kompresjon, eksos", "Innsug, eksos, arbeid, kompresjon", "Innsug, kompresjon, eksos, arbeid"],
+["Hvilken tysk ingeniør ga navn til rotasjonsmotoren brukt i Mazda RX-7?", "Felix Wankel", "Rudolf Diesel", "Gottlieb Daimler", "Karl Benz"]
+],
+"Planter":[
+["Hva kalles det grønne fargestoffet som fanger lys i fotosyntesen?", "Klorofyll", "Melanin", "Hemoglobin", "Karoten"],
+["Hvilket av disse er botanisk sett et bær?", "Banan", "Jordbær", "Bringebær", "Eple"],
+["Hvilken plantegruppe formerer seg med sporer og har ekte røtter og ledningsvev?", "Bregner", "Mosene", "Bartrær", "Gras"],
+["Hva kalles samlivet mellom sopphyfer og planterøtter?", "Mykorrhiza", "Fotosyntese", "Plasmolyse", "Guttasjon"]
+],
+"Livet i havet":[
+["Hva bruker tannhvaler når de orienterer seg ved hjelp av lyd som reflekteres fra omgivelsene?", "Ekkolokalisering", "Fotosyntese", "Termoregulering", "Bioluminescens"],
+["Hva kalles det lysrike øvre vannlaget der fotosyntese kan overstige respirasjon?", "Den eufotiske sonen", "Den afotiske sonen", "Den hadale sonen", "Den abyssale sonen"],
+["Hvilket pigment gir mange blekkspruter blått blod?", "Hemocyanin", "Hemoglobin", "Klorofyll", "Myoglobin"],
+["Hva er en otolitt hos en fisk?", "En ørestein", "En skjelltype", "En gjellebue", "En finnestråle"]
+],
+"Verdensmat":[
+["Hvilken rett består tradisjonelt av ris med safran og stammer fra Valencia?", "Paella", "Risotto alla milanese", "Biryani", "Jambalaya"],
+["Hvilken japansk buljong lages i en klassisk variant av kombu og tørkede bonitoflak?", "Dashi", "Pho", "Tom yum", "Consommé"],
+["Hva er det franske navnet på en bukett urter som kokes med og tas ut før servering?", "Bouquet garni", "Mirepoix", "Beurre manié", "Bain-marie"],
+["Hva heter den nordafrikanske krydderblandingen der navnet betyr omtrent «butikkens beste»?", "Ras el hanout", "Garam masala", "Herbes de Provence", "Shichimi togarashi"]
+],
+"Verdensspråk":[
+["Hvilket språk er offisielt i Brasil på føderalt nivå?", "Portugisisk", "Spansk", "Fransk", "Italiensk"],
+["Hvilket av disse språkene er nærmest beslektet med estisk?", "Finsk", "Litauisk", "Latvisk", "Russisk"],
+["Hva heter skriftsystemet som brukes for standard hindi?", "Devanagari", "Hangul", "Katakana", "Kyrillisk"],
+["Hvilket europeisk språk regnes som et språkisolat?", "Baskisk", "Albansk", "Ungarsk", "Maltesisk"]
+],
+"Forkortelser":[
+["Hva står bokstavene i «BNP» for i samfunnsøkonomi?", "Bruttonasjonalprodukt", "Bruttonasjonalpris", "Beregnet nettoproduksjon", "Brutto næringsproduksjon"],
+["Hva står siste bokstav i NATO for på engelsk?", "Organization", "Operation", "Office", "Order"],
+["Hva står S for i satellittsystemet GPS på engelsk?", "System", "Satellite", "Signal", "Service"],
+["Hva står den første A-en i NASA for på engelsk?", "Aeronautics", "American", "Astronomy", "Aerospace"]
+],
+"Årstall":[
+["Hvilket år ble den første iPhonen presentert av Steve Jobs?", "2007", "2005", "2009", "2010"],
+["Når ble euroen introdusert som sedler og mynter i de første eurolandene?", "2002", "1999", "2000", "2004"],
+["Hvilket år ble Suezkanalen åpnet for skipstrafikk?", "1869", "1859", "1889", "1914"],
+["Hvilket år sto sjøslaget ved Trafalgar?", "1805", "1798", "1812", "1815"]
+],
+"Hverdagsmatte":[
+["En oppskrift til 6 personer bruker 450 g mel. Hvor mye trengs til 10 personer?", "750 g", "675 g", "800 g", "900 g"],
+["En bil bruker 0,65 liter per mil. Hvor mange liter bruker den på 240 km?", "15,6", "14,4", "16,2", "17,6"],
+["En tank er tre femdeler full. Etter påfyll av 18 liter er den ni tideler full. Hvor stor er tanken?", "60 liter", "54 liter", "72 liter", "90 liter"],
+["Du kjører like langt i 60 og 90 km/t. Hva blir gjennomsnittsfarten uten pauser?", "72 km/t", "75 km/t", "70 km/t", "78 km/t"]
+],
+"Mål og enheter":[
+["Hvor mange liter vann rommer en kube med innvendige sider på 50 cm?", "125", "250", "500", "25"],
+["Hvor mange meter i sekundet tilsvarer 108 km/t?", "30", "25", "36", "40"],
+["Hvor mange kilowattimer er 18 megajoule?", "5", "3,6", "6,48", "50"],
+["Hvor mange pascal tilsvarer én standardatmosfære nøyaktig?", "101 325", "100 000", "101 000", "98 066,5"]
+],
+"Kjemi":[
+["Hva er pH i en ideell løsning av 0,001 mol/L saltsyre ved 25 °C?", "3", "2", "4", "11"],
+["Hvilket kvantetall avgjør om en orbital er av typen s, p, d eller f?", "Bikvantetallet ℓ", "Hovedkvantetallet n", "Det magnetiske kvantetallet mℓ", "Spinnkvantetallet ms"],
+["Hva er bindingsordenen til O₂⁺ i molekylorbitalteori?", "2,5", "1,5", "2", "3"],
+["Hva er det totale antallet stereoisomerer for vinsyre når mesoformen tas med?", "3", "2", "4", "5"]
+],
+"Matematikk":[
+["Hva er determinanten til matrisen med radene (3, 5) og (2, 7)?", "11", "31", "19", "−11"],
+["Hva er den største egenverdien til matrisen med radene (4, 1) og (1, 4)?", "5", "4", "3", "8"],
+["Hva er restleddet når polynomet x⁵ + 2x² − 1 deles på x − 2?", "39", "35", "31", "41"],
+["Hva er verdien av gammafunksjonen Γ(5/2)?", "3√π/4", "√π/2", "15√π/8", "3π/4"]
+],
+"Fysikk":[
+["Hvilken av disse elementærpartiklene formidler den sterke kjernekraften mellom kvarker?", "Gluonet", "Fotonet", "W-bosonet", "Higgsbosonet"],
+["Hva er Lorentz-faktoren ved en hastighet på 0,8 ganger lyshastigheten?", "5/3", "4/3", "5/4", "3/2"],
+["En ideell Carnot-maskin arbeider mellom 600 K og 240 K. Hva er virkningsgraden?", "60 %", "40 %", "36 %", "67 %"],
+["Hva er forholdet mellom varmekapasitetene Cp og Cv for en ideell enatomig gass uten eksiterte indre frihetsgrader?", "5/3", "7/5", "4/3", "3/2"]
+],
+"Antikken":[
+["Hvilken filosof underviste Aleksander den store i ungdommen?", "Aristoteles", "Platon", "Sokrates", "Epikur"],
+["Hvilken reformator i Athen forbindes med inndelingen i ti nye fyler omkring 508 f.Kr.?", "Kleisthenes", "Solon", "Perikles", "Drakon"],
+["Hvem var romersk medkonsul med Julius Caesar i 59 f.Kr.?", "Marcus Calpurnius Bibulus", "Marcus Antonius", "Marcus Tullius Cicero", "Gnaeus Pompeius Magnus"],
+["Hvilket dynasti styrte Pergamon da kongeriket ble testamentert til Roma i 133 f.Kr.?", "Attalidene", "Seleukidene", "Ptolemeerne", "Antigonidene"]
+],
+"Klassisk musikk":[
+["Hvilken komponist skrev variasjonsverket «Goldbergvariasjonene»?", "Johann Sebastian Bach", "Domenico Scarlatti", "Georg Friedrich Händel", "Georg Philipp Telemann"],
+["Hvilket instrument er solist i Mozarts konsert K. 622?", "Klarinett", "Obo", "Fagott", "Fløyte"],
+["Hvilken komponist skrev strykekvartetten «Døden og piken» D 810?", "Franz Schubert", "Robert Schumann", "Johannes Brahms", "Felix Mendelssohn"],
+["Hvilken komponist fullførte den mest kjente tidlige versjonen av Mozarts ufullendte rekviem?", "Franz Xaver Süssmayr", "Antonio Salieri", "Johann Nepomuk Hummel", "Carl Czerny"]
+]
+};
+for(const [tema,ekstra] of Object.entries(tillegg)){
+  ekstra.forEach((rad,i)=>bank[tema].splice(16+9*i,0,rad));
+}
