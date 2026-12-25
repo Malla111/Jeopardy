@@ -21,7 +21,11 @@ const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${keys[k]}"/
 function art(i) {
   return `<span class="art a${i}" aria-hidden="true" style="--x:${i%4};--y:${Math.floor(i/4)}"></span>`;
 }
+const glyphs=['🏛️','🗽','🌍','🏔️','💵','🎨','📚','⚡','🎸','🎬','🥇','🚘','🌿','🐋','🍜','🌐','💬','📆','📐','🛠️','🧪','📈','⚙️','🏺','🎼'];
+const expert=t=>themes.indexOf(t)>=40;
+const topicName=t=>(expert(t)?'★ ':'')+t;
 function themeArt(i){
+  if(i>=20)return `<span class="art glyph" aria-hidden="true">${glyphs[i-20]}</span>`;
   if(i<10)return art(i);
   return `<span class="art extra" aria-hidden="true" style="--col:${i%5};--row:${i<15?0:1}"></span>`;
 }
@@ -54,9 +58,19 @@ function toolsBar(){
   const full=document.fullscreenElement;
   return `<div class="tools">${g?btn('scores',icon('cup')+'Poengtavle'):''}${btn('rules',icon('rules')+'Spilleregler')}${document.fullscreenEnabled?btn('full',icon(full?'shrink':'expand'),'square','aria-label="'+(full?'Avslutt fullskjerm':'Fullskjerm')+'"'):''}</div>`;
 }
+let page=0;
+function pages(){
+  return ['Klassikere','Nye temaer','★ Ekspert'].map((label,i)=>btn('page',label,'',`data-i="${i}" aria-pressed="${i===page}"`)).join('')+
+    (page===2?btn('experts','Velg alle fem','',themes.slice(40).every(t=>available(seen).includes(t))?'':'disabled'):'');
+}
+function selection(){
+  return chosen.map(t=>btn('deselect',topicName(t)+icon('x'),'',
+    `data-i="${themes.indexOf(t)}" aria-label="Fjern ${t}"`)).join('')||'<span>Velg fem temaer på tvers av fanene.</span>';
+}
 function tileList(){
   const allowed=available(seen);
   return themes.map((t,i)=>{
+    if(Math.floor(i/20)!==page)return "";
     const on=chosen.includes(t),off=!allowed.includes(t);
     return btn('theme',themeArt(i)+`<span>${t}</span>`+(off?'<small>Tomt</small>':on?'<b>'+icon('ok')+'</b>':''),'topic',`data-i="${i}" aria-pressed="${on}" ${off?'disabled':''}`)
   }).join('');
@@ -72,14 +86,16 @@ function lobby(){
     <div class="line"><h2>${icon('users')}Spillere <small>${names.length} / 8</small></h2>${btn('add',icon('plus')+'Legg til spiller','small',names.length===8?'disabled':'')}</div>
     <div class="fields">${names.map((n,i)=>`<label>${face(i)}<input autocomplete="off" spellcheck="false" data-n="${i}" maxlength="20" value="${esc(n)}" placeholder="Spiller ${i+1}" aria-label="Navn på spiller eller lag ${i+1}">${names.length>2?btn('remove',icon('x'),'remove',`aria-label="Fjern spiller ${i+1}" data-i="${i}"`):''}</label>`).join('')}</div>
     <div class="line"><h2>${icon('grid')}Velg 5 temaer <small id="count">${chosen.length} / 5</small></h2>${btn('random',icon('dice')+'Tilfeldige temaer','small',exhausted?'disabled':'')}</div>
+    <div class="tabs">${pages()}</div>
     <div class="topics">${tileList()}</div>
+    <div class="picks"><div id="selection">${selection()}</div>${btn('clear','Tøm valg','small')}</div>
     ${exhausted?'<p>Det er ikke nok ubrukte spørsmål til et nytt brett i kveld. Neste spilledag starter kl. 06.00.</p>':'<button class="cta">Start spillet '+icon('go')+'</button>'}
   </form></main>`;
 }
 function board(){
   const p=g.players[g.turn], number=g.cells.filter(c=>c.used).length;
   return `<div class="line turn"><h2>${face(p.id)}<span>${esc(p.name)} velger rute</span></h2><span>${number} av 25 spilt</span></div>
-  <section class="board">${g.topics.map(t=>`<div>${themeArt(themes.indexOf(t))}<span>${t}</span></div>`).join('')}
+  <section class="board">${g.topics.map(t=>`<div>${themeArt(themes.indexOf(t))}<span>${topicName(t)}</span></div>`).join('')}
   ${g.cells.map((c,i)=>btn('pick',c.used?icon('ok'):c.value,'cell',`data-i="${i}" aria-label="${c.topic}, ${c.value} poeng${c.used?', brukt':''}" ${c.used?'disabled':''}`)).join('')}</section>
   <div class="strip">${g.players.map(a=>`<div class="${a===p?'active':''}">${face(a.id)}<span>${esc(a.name)}</span><b>${format(a.score)}</b></div>`).join('')}</div>`;
 }
@@ -90,7 +106,7 @@ function question(final){
   const q=final?g.final:current(g),p=g.players[g.turn];
   return `<div class="line"><div class="who">${face(p.id)}${esc(p.name)}</div><span class="timer">${icon('time')}<b id="time">30</b> s</span></div>
   <div class="track"><div></div></div>
-  <div class="kicker">${final?'Finale · ':g.attempts?'Stjeling · ':q.gift?'Julegaven · ':''}${q.topic}${final?'':' · '+format(g.value)+' poeng'}</div>
+  <div class="kicker">${final?'Finale · ':g.attempts?'Stjeling · ':q.gift?'Julegaven · ':''}${topicName(q.topic)}${final?'':' · '+format(g.value)+' poeng'}</div>
   <h2>${q.text}</h2>
   <div class="answers">${q.answers.map((a,i)=>final?`<div><b>${letters[i]}</b>${a}</div>`:btn('option',`<b>${letters[i]}</b>${a}`,'',`data-letter="${letters[i]}"`)).join('')}</div>
   <form id="answerForm"><label for="letter">${final?icon('lock')+' Skjult svar':'Ditt svar'}</label><input id="letter" type="${final?'password':'text'}" aria-label="Svar med A, B, C eller D" autocapitalize="characters" placeholder="" autocomplete="off" spellcheck="false"><button class="cta">Svar ${icon('ok')}</button></form>
@@ -106,12 +122,18 @@ function bet(final){
 function result(){
   const miss=g.phase==='miss', l=g.last, q=current(g), p=g.players[l.id];
   const done=g.cells.every(c=>c.used);
-  return `<div class="kicker">${q.topic} · ${esc(p.name)}</div>
-  <h2 class="verdict ${l.correct?'good':'bad'}">${l.correct?'RETT':'FEIL'}</h2>
-  <div class="change">${l.letter?'Svar '+l.letter:'Tiden er ute'} · ${l.undone?'Poeng angret':sign(l.amount)+' poeng'}</div>
-  ${miss?'':`<p>${q.text}</p><div class="solution">${q.key} · ${q.answers[letters.indexOf(q.key)]}</div>`}
-  <p>${miss?esc(g.players[g.turn].name)+' kan stjele for '+g.value+' poeng.':done?'Brettet er ferdig!':esc(g.players[g.turn].name)+' velger neste rute.'}</p>
-  ${cta(miss?'Prøv å stjele':done?'Til finalen':'Til brettet')}`;
+  const passed=g.passed!=null;
+  const name=esc(g.players[g.turn].name);
+  return `<div class="kicker">${topicName(q.topic)} · ${passed?esc(g.players[g.passed].name):esc(p.name)}</div>
+  ${passed?'<h2>Sto over · 0 poeng</h2>':`<h2 class="verdict ${l.correct?'good':'bad'}">${l.correct?'RETT':'FEIL'}</h2>
+  <div class="change">${l.letter?'Svar '+l.letter:'Tiden er ute'} · ${l.undone?'Poeng angret':sign(l.amount)+' poeng'}</div>`}
+  <p>${q.text}</p>
+  ${miss?`<div class="offer"><strong>${name}, vil du stjele for ${g.value} poeng?</strong>
+    <p class="hint">Står du over, beholder du poengene og den vanlige turen din.</p>
+    <div>${btn('pass','Stå over')}${cta('Prøv å stjele')}</div></div>`:
+    `<div class="solution">${q.key} · ${q.answers[letters.indexOf(q.key)]}</div>
+    <p>${done?'Brettet er ferdig!':name+' velger neste rute.'}</p>
+    ${cta(done?'Til finalen':'Til brettet')}`}`;
 }
 function stage(){
   const p=g.players[g.turn];
@@ -153,13 +175,14 @@ function dialog(title,body,confirm='',action=''){
 function rules(){
   dialog('Spilleregler',`<p><b>Kom i gang · 16+</b><br>Skriv inn navn på 2–8 spillere eller lag og velg fem temaer. Første navn begynner. Trykk på et valgt tema for å bytte det ut.</p>
   <p><b>Velg rute og svar</b><br>Skriv A, B, C eller D og trykk Svar eller Enter. Du har 30 sekunder per forsøk. Klokken går også når du åpner en meny.</p>
-  <p><b>Poeng og stjeling</b><br>Rett svar gir poeng. Dere velger én rute hver etter tur. Feil svar eller utløpt tid trekker poeng. De andre får ett forsøk hver i turrekkefølge. Neste rute velges alltid av spilleren etter den som åpnet ruten, uansett hvem som svarte rett.</p>
+  <p><b>Poeng og stjeling</b><br>Rett svar gir poeng. Dere velger én rute hver etter tur. Feil svar eller utløpt tid trekker poeng. De andre kan prøve å stjele etter tur. Velg «Stå over» for å beholde poengene og den vanlige turen din. Nedtellingen starter først når du velger «Prøv å stjele». Neste rute velges alltid av spilleren etter den som åpnet ruten, uansett hvem som svarte rett.</p>
   <p><b>Julegaven</b><br>Én rute skjuler en gave. Sats fra 1 poeng til hele poengsummen din. Du kan alltid satse opptil 500. Andre kan stjele for rutens vanlige verdi.</p>
   <p><b>Finale</b><br>Alle satser skjult før spørsmålet vises. Samme grense som for Julegaven, men du kan også satse 0. Svar skjult etter tur. Rett gir innsatsen i pluss og feil gir den i minus. Ved lik toppscore deles seieren.</p>
   <p><b>Angre og starte på nytt</b><br>Angre fjerner den siste poengendringen og lar turen stå. I finalen gjelder det alle innsatsene samlet. Hvert tema har 40 spørsmål, åtte per poengnivå. Ingen spørsmål gjentas samme kveld. En ny spilledag starter kl. 06.00. Nettleseren husker hvilke spørsmål dere har sett og trekker nye først, også neste kveld. Når alle er brukt på et nivå, kommer det eldste tilbake først.</p>
-  <p><b>Tilfeldige temaer</b><br>Vi gir sjeldnere spilte temaer forrang. 20 temaer gir opptil 32 hele spill uten gjentakelser. Finalen har 40 egne spørsmål.</p>`);
+  <p><b>Tilfeldige temaer</b><br>Vi gir sjeldnere spilte temaer forrang. 45 temaer gir opptil 72 hele spill uten gjentakelser. Finalen har 72 egne spørsmål. De fem eksperttemaene er merket med ★ og er ekstra krevende allerede fra 100 poeng. Du kan blande dem med vanlige temaer.</p>`);
 }
 function updateTiles(){
+  $('.tabs').innerHTML=pages();$('#selection').innerHTML=selection();
   $('#count').textContent=chosen.length+' / 5';$('.topics').innerHTML=tileList();save();
 }
 function selectLetter(c){
@@ -179,6 +202,10 @@ document.addEventListener('click',async e=>{
     case 'scores':dialog('Poengtavle',scores());return;
     case 'add':if(names.length<8)names.push('');render();$('[data-n="'+(names.length-1)+'"]').focus();return;
     case 'remove':if(names.length>2)names.splice(i,1);render();return;
+    case 'page':page=i;updateTiles();return;
+    case 'clear':chosen=[];updateTiles();return;
+    case 'experts':chosen=themes.slice(40);updateTiles();return;
+    case 'deselect':chosen=chosen.filter(t=>t!==themes[i]);updateTiles();return;
     case 'theme':{
       const t=themes[i];$('#notice').textContent='';
       if(chosen.includes(t)) chosen=chosen.filter(x=>x!==t);
@@ -193,6 +220,7 @@ document.addEventListener('click',async e=>{
     }
     case 'pick':pick(g,i,seen);break;
     case 'option':selectLetter(b.dataset.letter);$('#letter').focus();return;
+    case 'pass':passSteal(g);break;
     case 'next':advance(g,seen);break;
     case 'restart':
       if(g.phase!=='winner'){dialog('Nytt spill?', '<p>Dette avslutter spillet. Navnene beholdes, og spørsmål dere har sett, forblir brukt i kveld.</p>','Nytt spill','restartYes');return}

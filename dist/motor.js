@@ -87,7 +87,7 @@ function openQuestion(g,seen) {
 }
 function pick(g,i,seen) {
   if(g.phase!=='board'||!g.cells[i]||g.cells[i].used) return;
-  g.index=i;g.owner=g.turn;g.attempts=0;g.last=null;
+  g.index=i;g.owner=g.turn;g.attempts=0;g.last=null;g.passed=null;
   g.value=current(g).value;
   if(current(g).gift) g.phase='gift';
   else openQuestion(g,seen);
@@ -120,6 +120,15 @@ function answer(g,letter,seen) {
   p.score+=amount;
   g.undo=[{id:p.id,amount}];
   g.last={id:p.id,letter,correct,amount};
+  g.passed=null;
+  finishAttempt(g,correct);
+}
+function passSteal(g){
+  if(g.phase!=='miss') return;
+  g.passed=g.turn;
+  finishAttempt(g,false);
+}
+function finishAttempt(g,correct){
   g.attempts++;
   if(correct || g.attempts===g.players.length) {
     current(g).used=true;

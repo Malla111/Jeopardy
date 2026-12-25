@@ -224,3 +224,34 @@ dialog p b,#modalTime{color:var(--gold)}
  #setup .topic:disabled{flex-wrap:wrap}
  #setup .line{flex-wrap:wrap}
 }
+.art.glyph:before{display:none}
+.art.glyph{display:inline-grid;place-content:center;line-height:1;overflow:visible;transform:scale(.82)}
+.tabs,.picks,#selection,.offer>div{display:flex;gap:.45em;align-items:center;flex-wrap:wrap}
+.tabs,.picks{margin-top:1.2vh}
+.tabs button,.picks button{font-size:.88rem;padding:.37em .75em}
+.tabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#103729}
+.tabs [data-act=experts],.picks [data-act=clear]{margin-left:auto}
+#selection button{background:#17513f;border-color:#cdb67b70;gap:.35em;font-size:.82rem}
+#selection svg{width:1em;height:1em;color:var(--gold)}
+#selection{flex:1}
+.offer{font-size:1.35rem;overflow-wrap:anywhere}
+.offer strong{color:var(--gold)}
+.offer>div{justify-content:center;margin-top:2vh}
+.offer button{margin:0;font-size:1.22rem;padding:.7em 1.35em}
+.fase-miss .verdict{font-size:min(7vw,9vh)}
+@media(min-width:951px){
+ #setup .topics{margin-top:1vh;gap:.85vh}
+ #setup .topic{min-height:5.75vh;padding-block:.25em}
+ #setup .topic .art,#setup:has(label:nth-child(3)) .topic .art{font-size:4.1vh}
+ #setup .cta{margin-top:1.45vh}
+ .tabs,.picks{font-size:2.05vh}
+ .tabs button,.picks button,#selection button{font-size:inherit}
+ #setup:has(label:nth-child(5)) .topic{min-height:5.2vh}
+ #setup:has(label:nth-child(5)) .fields{margin-block:.75vh;padding-bottom:.9vh}
+}
+@media(max-width:700px){
+ .tabs button,.picks button,#selection button{font-size:.8rem;padding:.4em .55em}
+ .tabs [data-act=experts]{margin-left:0}
+ .offer button{font-size:1.05rem;padding:.65em .9em}
+ .fase-miss .verdict{font-size:2.4rem}
+}
